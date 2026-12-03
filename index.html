@@ -251,6 +251,10 @@
     ::selection { color: var(--accent-ink); background: var(--accent); }
     a { color: inherit; text-decoration: none; }
     button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
     img { display: block; max-width: 100%; height: auto; }
     
     .shell { width: min(100%, var(--max)); margin: 0 auto; padding-inline: var(--pad); }
@@ -370,22 +374,22 @@
     }
 
     /* Section Foundations */
-    .section { padding-block: clamp(72px, 8.5vw, 120px); border-bottom: 1px solid var(--line); }
+    .section { padding-block: clamp(56px, 6.5vw, 88px); border-bottom: 1px solid var(--line); }
     .eyebrow {
-      margin: 0 0 16px; font: 700 0.74rem/1 var(--mono); letter-spacing: 0.14em;
+      margin: 0 0 12px; font: 700 0.74rem/1 var(--mono); letter-spacing: 0.14em;
       text-transform: uppercase; color: var(--accent); display: flex; align-items: center; gap: 8px;
     }
     .eyebrow::before {
       content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
     }
-    .section-heading { max-width: 860px; margin-bottom: clamp(36px, 5vw, 60px); }
+    .section-heading { max-width: 820px; margin-bottom: clamp(28px, 3.5vw, 42px); }
     .section-heading h2 {
-      margin-bottom: 16px; font: 800 clamp(2.1rem, 4vw, 4rem)/1.1 var(--display);
-      letter-spacing: -0.04em; text-wrap: balance;
+      margin-bottom: 12px; font: 800 clamp(1.9rem, 3.6vw, 3.2rem)/1.12 var(--display);
+      letter-spacing: -0.035em; text-wrap: balance;
     }
     .section-heading p {
-      max-width: 720px; margin-bottom: 0; font-size: clamp(1.02rem, 1.4vw, 1.22rem);
-      color: var(--muted); line-height: 1.65;
+      max-width: 680px; margin-bottom: 0; font-size: clamp(0.98rem, 1.3vw, 1.12rem);
+      color: var(--muted); line-height: 1.6;
     }
     .accent { color: var(--accent); }
 
@@ -484,34 +488,34 @@
       display: inline-flex; align-items: center; gap: 4px; margin-top: 2px;
     }
     .hr-item {
-      padding: 18px; border-radius: var(--radius-md); background: var(--paper-deep);
-      border: 1px solid var(--line);
+      padding: 16px 0 0; border-radius: 0; background: transparent;
+      border: 0; border-top: 2px solid var(--line);
     }
     .hr-label {
-      font: 700 0.75rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
+      font: 700 0.72rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
       letter-spacing: 0.08em; margin-bottom: 8px;
     }
     .hr-val {
-      font: 700 1.05rem/1.3 var(--display); color: var(--ink); margin-bottom: 6px;
+      font: 700 1.02rem/1.3 var(--display); color: var(--ink); margin-bottom: 6px;
     }
     .hr-sub {
-      font-size: 0.88rem; color: var(--muted); line-height: 1.5; margin: 0;
+      font-size: 0.88rem; color: var(--muted); line-height: 1.55; margin: 0;
     }
 
     /* 02 VIDEO SHOWCASE */
     .video-showcase {
-      padding-block: clamp(60px, 7vw, 104px); border-bottom: 1px solid var(--line);
+      padding-block: clamp(52px, 6vw, 84px); border-bottom: 1px solid var(--line);
       background: var(--paper);
     }
     .video-frame {
-      position: relative; width: min(100%, 960px); margin: 0 auto;
+      position: relative; width: min(100%, 920px); margin: 0 auto;
       border: 1px solid var(--line); background: #000; border-radius: var(--radius-lg);
       overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 16 / 9;
     }
     .video-frame video { width: 100%; height: 100%; display: block; object-fit: cover; }
 
     /* 03 SOCIAL PROOF */
-    .social-proof { padding-block: clamp(36px, 4.5vw, 56px); border-bottom: 1px solid var(--line); }
+    .social-proof { padding-block: clamp(32px, 4vw, 48px); border-bottom: 1px solid var(--line); }
     .social-proof .eyebrow { margin-bottom: 20px; justify-content: center; color: var(--muted); }
     .shops-frame { position: relative; width: min(100%, 860px); margin: 0 auto; }
     .shops-frame img {
@@ -522,12 +526,17 @@
 
     /* 04 MERGED: KẾ HOẠCH & QUY TRÌNH TRIỂN KHAI (5-PHASE UNIFIED) */
     .planning-section {
-      background: var(--paper-deep); padding-block: clamp(72px, 8.5vw, 120px);
+      background: var(--paper-deep); padding-block: clamp(56px, 6.5vw, 88px);
       border-bottom: 1px solid var(--line);
     }
     .unified-framework-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px; margin-top: 36px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px; margin-top: 28px;
+    }
+    @media (min-width: 1120px) {
+      .unified-framework-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
     }
     .unified-step-card {
       background: var(--paper-card); border: 1px solid var(--line); border-radius: var(--radius-md);
@@ -618,19 +627,19 @@
       margin-bottom: 8px;
     }
     .car-badge.challenge {
-      background: rgba(229, 68, 39, 0.12);
-      color: #ff5e42;
-      border: 1px solid rgba(229, 68, 39, 0.28);
+      background: var(--paper-deep);
+      color: var(--ink);
+      border: 1px solid var(--line);
     }
     .car-badge.action {
-      background: rgba(59, 130, 246, 0.12);
-      color: #60a5fa;
-      border: 1px solid rgba(59, 130, 246, 0.28);
+      background: var(--paper-deep);
+      color: var(--muted);
+      border: 1px solid var(--line);
     }
     .car-badge.result {
-      background: rgba(46, 189, 89, 0.12);
-      color: #2ebd59;
-      border: 1px solid rgba(46, 189, 89, 0.28);
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(229, 68, 39, 0.25);
     }
     .car-text {
       font-size: 0.92rem;
@@ -689,7 +698,13 @@
       font: 600 0.72rem/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em;
     }
     .case-visual-preview {
-      display: flex; flex-direction: column; justify-content: center; gap: 14px;
+      display: grid; grid-template-columns: 1fr; align-content: center; gap: 12px;
+    }
+    .case-visual-preview.two-up {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    @media (max-width: 640px) {
+      .case-visual-preview.two-up { grid-template-columns: 1fr; }
     }
     .blueprint-preview-box {
       border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden;
@@ -730,7 +745,7 @@
     }
     .tab-btn {
       background: var(--paper-deep); border: 1px solid var(--line); color: var(--muted);
-      padding: 8px 18px; border-radius: 999px; cursor: pointer; font-family: var(--mono);
+      min-height: 40px; padding: 8px 18px; border-radius: 999px; cursor: pointer; font-family: var(--mono);
       font-size: 0.82rem; font-weight: 600; transition: all 0.2s ease;
     }
     .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
@@ -1415,16 +1430,9 @@
                   </div>
                 </div>
               </div>
-
-              <div style="margin-top: 16px;">
-                <button class="case-preview-btn" onclick="openBlueprint('Screenshots/mockup_testing_matrix.svg', 'Ma trận thử nghiệm 12 góc nội dung với ngân sách kiểm soát')">
-                  <span>&#128065; Xem sơ đồ thử nghiệm nội dung</span>
-                  <span>&rarr;</span>
-                </button>
-              </div>
             </div>
 
-            <div class="case-visual-preview">
+            <div class="case-visual-preview two-up">
               <div class="blueprint-preview-box" onclick="openBlueprint('Screenshots/mockup_testing_matrix.svg', 'Ma trận thử nghiệm 12 góc nội dung với ngân sách kiểm soát')" title="Bấm để phóng to">
                 <img src="Screenshots/mockup_testing_matrix.svg" alt="Ma trận thử nghiệm nội dung" width="800" height="450" loading="lazy">
               </div>
@@ -1464,13 +1472,6 @@
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div style="margin-top: 16px;">
-                <button class="case-preview-btn" onclick="openBlueprint('Screenshots/mockup_dashboard.svg', 'Mẫu bảng theo dõi chi phí và doanh thu theo chiến dịch')">
-                  <span>&#128065; Xem mẫu bảng theo dõi</span>
-                  <span>&rarr;</span>
-                </button>
               </div>
             </div>
 
@@ -1512,16 +1513,9 @@
                   </div>
                 </div>
               </div>
-
-              <div style="margin-top: 16px;">
-                <button class="case-preview-btn" onclick="openBlueprint('Screenshots/mockup_automation.svg', 'Quy trình chuyển thông tin khách hàng cho bộ phận Sales')">
-                  <span>&#128065; Xem quy trình xử lý khách</span>
-                  <span>&rarr;</span>
-                </button>
-              </div>
             </div>
 
-            <div class="case-visual-preview">
+            <div class="case-visual-preview two-up">
               <div class="blueprint-preview-box" onclick="openBlueprint('Screenshots/mockup_automation.svg', 'Quy trình chuyển thông tin khách hàng cho bộ phận Sales')" title="Bấm để phóng to">
                 <img src="Screenshots/mockup_automation.svg" alt="Quy trình chuyển khách cho Sales" width="800" height="400" loading="lazy">
               </div>
@@ -1573,26 +1567,6 @@
           <h2>Báo cáo từ các chiến dịch đã chạy</h2>
           <p>Ảnh chụp từ tài khoản quảng cáo của các nhãn hàng và ngành dịch vụ tôi từng trực tiếp phụ trách.</p>
         </header>
-
-        <!-- Aggregated Performance Metrics Ribbon -->
-        <div class="ads-metric-ribbon">
-          <div class="metric-ribbon-card">
-            <div class="big-num">2.5+ TỶ</div>
-            <div class="desc">Ngân sách quảng cáo đã trực tiếp quản lý</div>
-          </div>
-          <div class="metric-ribbon-card">
-            <div class="big-num">3.0x &ndash; 4.5x</div>
-            <div class="desc">Doanh thu mang về trên chi phí quảng cáo</div>
-          </div>
-          <div class="metric-ribbon-card">
-            <div class="big-num">15+ DỰ ÁN</div>
-            <div class="desc">Doanh nghiệp và nhãn hàng đã đồng hành</div>
-          </div>
-          <div class="metric-ribbon-card">
-            <div class="big-num">7 NGÀNH</div>
-            <div class="desc">Thời trang, Spa, F&amp;B, Ô tô, Du lịch, Gia dụng</div>
-          </div>
-        </div>
 
         <!-- Industry Filter Tabs -->
         <div class="industry-tabs">
