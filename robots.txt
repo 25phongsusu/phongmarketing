@@ -3,4 +3,40 @@ Allow: /
 Disallow: /_scheduled/
 Disallow: /scripts/
 
+# Explicit AI search & answer engine crawlers
+User-agent: GPTBot
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
 Sitemap: https://phongpham-marketing.online/sitemap.xml

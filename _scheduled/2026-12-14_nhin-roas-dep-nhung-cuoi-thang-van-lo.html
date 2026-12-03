@@ -113,6 +113,55 @@
       <h2>4. Đừng quên kiểm tra tỷ lệ khách cũ quay lại mua lần 2</h2>
       <p>Một số ngành có biên lợi nhuận đơn đầu tiên khá mỏng (như mỹ phẩm, thực phẩm bổ sung, đồ dùng cho thú cưng) chấp nhận hòa vốn hoặc lỗ nhẹ ở đơn đầu tiên nếu khách quay lại mua lần 2, lần 3 mà không tốn thêm tiền quảng cáo kéo lại. Tuy nhiên, chiến lược này chỉ an toàn khi bạn đo được chính xác tỷ lệ mua lại sau 30–60 ngày — nếu chưa có hệ thống chăm sóc khách cũ qua Zalo OA hoặc tin nhắn nhắc lịch mua lại, tuyệt đối đừng chạy dưới điểm hòa vốn ROAS.</p>
 
+      <section class="calc-widget" aria-label="Công cụ tính ROAS hòa vốn và CPA mục tiêu">
+        <h3>Công cụ tính nhanh: ROAS hòa vốn &amp; Chi phí Ads tối đa</h3>
+        <p class="calc-sub">Nhập giá bán, biên lãi gộp trước quảng cáo và tỷ lệ chốt đơn để biết ngay ngưỡng hòa vốn trước khi bật chiến dịch.</p>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="calc-aov">Giá bán trung bình (VNĐ)</label>
+            <input id="calc-aov" type="number" min="1000" step="10000" value="500000">
+          </div>
+          <div class="calc-field">
+            <label for="calc-margin">Biên lãi gộp trước Ads (%)</label>
+            <input id="calc-margin" type="number" min="1" max="95" step="1" value="40">
+          </div>
+          <div class="calc-field">
+            <label for="calc-close">Tỷ lệ chốt đơn (%)</label>
+            <input id="calc-close" type="number" min="1" max="100" step="1" value="20">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
+          <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
+          <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+        </div>
+        <script>
+          (function () {
+            var aov = document.getElementById("calc-aov");
+            var margin = document.getElementById("calc-margin");
+            var closeR = document.getElementById("calc-close");
+            var outRoas = document.getElementById("out-roas");
+            var outCpa = document.getElementById("out-cpa");
+            var outCpl = document.getElementById("out-cpl");
+            if (!aov || !margin || !closeR) return;
+            function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
+            function recalc() {
+              var vAov = Math.max(1000, parseFloat(aov.value) || 0);
+              var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
+              var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
+              var roas = 1 / vMargin;
+              var cpa = vAov * vMargin;
+              var cpl = cpa * vClose;
+              outRoas.textContent = roas.toFixed(2);
+              outCpa.textContent = fmt(cpa);
+              outCpl.textContent = fmt(cpl);
+            }
+            [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
+            recalc();
+          })();
+        </script>
+      </section>
+
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
         <ul>

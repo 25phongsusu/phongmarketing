@@ -113,6 +113,57 @@
       <h2>4. Bốn bước phối hợp giữa Marketing và Sales để giảm CAC bền vững</h2>
       <p>Khi đã tính ra con số chi phí trên mỗi khách mua hàng (CAC), việc tiếp theo không phải là ép đội Ads giảm giá tin nhắn bằng mọi giá. Hãy ngồi lại với bộ phận Sales mỗi thứ Hai đầu tuần, chọn ra 20 khách hàng chưa chốt được từ tuần trước và chia thành 2 nhóm: nhóm khách sai tệp ngay từ đầu (hỏi nhầm dịch vụ, không đủ ngân sách) để Marketing sửa nội dung lọc lại, và nhóm khách đúng nhu cầu nhưng ngại giá hoặc chậm phản hồi để Sales tinh chỉnh lại kịch bản chăm sóc. Cả hai bên cùng nhích thêm 5% hiệu quả ở mỗi khâu là chi phí trên mỗi đơn đã giảm đi đáng kể.</p>
 
+      <section class="calc-widget" aria-label="Công cụ tính ROAS hòa vốn và CPA mục tiêu">
+        <h3>Công cụ tính nhanh: ROAS hòa vốn &amp; Chi phí Ads tối đa</h3>
+        <p class="calc-sub">Nhập giá bán, biên lãi gộp trước quảng cáo và tỷ lệ chốt đơn để biết ngay ngưỡng hòa vốn trước khi bật chiến dịch.</p>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="calc-aov">Giá bán trung bình (VNĐ)</label>
+            <input id="calc-aov" type="number" min="1000" step="10000" value="500000">
+          </div>
+          <div class="calc-field">
+            <label for="calc-margin">Biên lãi gộp trước Ads (%)</label>
+            <input id="calc-margin" type="number" min="1" max="95" step="1" value="40">
+          </div>
+          <div class="calc-field">
+            <label for="calc-close">Tỷ lệ chốt đơn (%)</label>
+            <input id="calc-close" type="number" min="1" max="100" step="1" value="20">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
+          <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
+          <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+        </div>
+        <script>
+          (function () {
+            var aov = document.getElementById("calc-aov");
+            var margin = document.getElementById("calc-margin");
+            var closeR = document.getElementById("calc-close");
+            var outRoas = document.getElementById("out-roas");
+            var outCpa = document.getElementById("out-cpa");
+            var outCpl = document.getElementById("out-cpl");
+            if (!aov || !margin || !closeR) return;
+            function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
+            function recalc() {
+              var vAov = Math.max(1000, parseFloat(aov.value) || 0);
+              var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
+              var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
+              var roas = 1 / vMargin;
+              var cpa = vAov * vMargin;
+              var cpl = cpa * vClose;
+              outRoas.textContent = roas.toFixed(2);
+              outCpa.textContent = fmt(cpa);
+              outCpl.textContent = fmt(cpl);
+            }
+            [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
+            recalc();
+          })();
+        </script>
+      </section>
+
+      <p class="source-note">Tham chiếu chuyên môn: Phương pháp tính chi phí thu hút khách hàng (CAC) và đối chiếu hiệu quả từng tầng phễu theo tài liệu Google Analytics & HubSpot Revenue Operations.</p>
+
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
         <ul>

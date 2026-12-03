@@ -110,6 +110,55 @@
       <h2>4. Mẹo cài sẵn bộ cột xem nhanh trên Trình quản lý quảng cáo</h2>
       <p>Mặc định khi mới mở Meta Ads Manager hoặc TikTok Ads Manager, hệ thống hiển thị rất nhiều cột ít dùng khiến người mới hoa mắt. Bạn nên bấm vào mục <strong>Tùy chỉnh cột (Customize Columns)</strong>, lưu thành một bộ cột cố định theo thứ tự từ trái sang phải đúng hành trình mua: <em>Số tiền đã chi tiêu &rarr; Lượt hiển thị &rarr; CPM &rarr; CTR (tất cả &amp; liên kết) &rarr; CPC &rarr; Kết quả (Tin nhắn/Lead/Đơn) &rarr; Chi phí trên mỗi kết quả (CPA) &rarr; Giá trị chuyển đổi &rarr; ROAS</em>. Sắp xếp theo đúng dòng chảy này giúp bạn nhìn lướt 10 giây là phát hiện ngay chiến dịch đang đắt ở khâu kéo người xem hay khâu chốt đơn.</p>
 
+      <section class="calc-widget" aria-label="Công cụ tính ROAS hòa vốn và CPA mục tiêu">
+        <h3>Công cụ tính nhanh: ROAS hòa vốn &amp; Chi phí Ads tối đa</h3>
+        <p class="calc-sub">Nhập giá bán, biên lãi gộp trước quảng cáo và tỷ lệ chốt đơn để biết ngay ngưỡng hòa vốn trước khi bật chiến dịch.</p>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="calc-aov">Giá bán trung bình (VNĐ)</label>
+            <input id="calc-aov" type="number" min="1000" step="10000" value="500000">
+          </div>
+          <div class="calc-field">
+            <label for="calc-margin">Biên lãi gộp trước Ads (%)</label>
+            <input id="calc-margin" type="number" min="1" max="95" step="1" value="40">
+          </div>
+          <div class="calc-field">
+            <label for="calc-close">Tỷ lệ chốt đơn (%)</label>
+            <input id="calc-close" type="number" min="1" max="100" step="1" value="20">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
+          <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
+          <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+        </div>
+        <script>
+          (function () {
+            var aov = document.getElementById("calc-aov");
+            var margin = document.getElementById("calc-margin");
+            var closeR = document.getElementById("calc-close");
+            var outRoas = document.getElementById("out-roas");
+            var outCpa = document.getElementById("out-cpa");
+            var outCpl = document.getElementById("out-cpl");
+            if (!aov || !margin || !closeR) return;
+            function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
+            function recalc() {
+              var vAov = Math.max(1000, parseFloat(aov.value) || 0);
+              var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
+              var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
+              var roas = 1 / vMargin;
+              var cpa = vAov * vMargin;
+              var cpl = cpa * vClose;
+              outRoas.textContent = roas.toFixed(2);
+              outCpa.textContent = fmt(cpa);
+              outCpl.textContent = fmt(cpl);
+            }
+            [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
+            recalc();
+          })();
+        </script>
+      </section>
+
       <p class="source-note">Tham chiếu kỹ thuật: Các định nghĩa hiển thị, CTR và chi phí trên kết quả tuân theo chuẩn báo cáo của Meta Ads Manager và Google Ads Help Center.</p>
 
       <section class="related-posts">
