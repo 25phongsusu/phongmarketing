@@ -74,16 +74,47 @@
     </aside>
 
     <article class="prose">
-      <p>Nhiều bạn mới vào nghề chỉ tập trung học viết bài hay bấm nút chạy quảng cáo mà bỏ qua Google Sheets. Đến lúc đi làm thật, phải tự ghép bảng chi phí từ 3 kênh với bảng chốt đơn của phòng Kinh doanh mới thấy lúng túng vì phải cộng đếm bằng tay.</p>
+      <p>Nhiều bạn chọn học Marketing vì nghĩ ngành này thiên về sáng tạo, quay dựng và viết lách nên "đỡ phải đụng tới con số và bảng tính". Nhưng chỉ sau 2 tuần đi làm chính thức, gần như bạn nào cũng nhận ra: mọi báo cáo ngân sách tuần, bảng theo dõi lịch đăng bài, danh sách khách hàng tiềm năng từ quảng cáo và đối soát doanh thu cuối tháng đều nằm trên <strong>Google Sheets hoặc Excel</strong>.</p>
+      <p>Bạn không cần học lập trình VBA hay những hàm tài chính quá phức tạp. Chỉ cần nắm chắc <strong>6 nhóm hàm cơ bản</strong> dưới đây là xử lý gọn hơn 80% công việc số liệu hằng ngày của một Junior hoặc Performance Marketer.</p>
 
-      <h2>Năm công cụ trong Google Sheets tôi dùng gần như mỗi ngày</h2>
+      <h2>1. Sáu hàm Google Sheets / Excel Marketer dùng nhiều nhất</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Hàm hay dùng</th><th>Công dụng thực tế trong Marketing</th><th>Ví dụ tình huống áp dụng</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>SUM / SUMIFS</strong></td><td>Cộng tổng tiền hoặc tổng đơn theo nhiều điều kiện (kênh, ngày, sản phẩm).</td><td>Tính tổng chi phí Meta Ads riêng cho dòng sản phẩm A trong tháng 12.</td></tr>
+            <tr><td><strong>COUNTIF / COUNTIFS</strong></td><td>Đếm số lượng tin nhắn, số khách đạt điều kiện (đã nghe máy, đã chốt).</td><td>Đếm xem trong 120 số điện thoại tuần này có bao nhiêu số trạng thái "Đã cọc".</td></tr>
+            <tr><td><strong>IF / IFERROR</strong></td><td>Gắn nhãn tự động Đạt / Vượt ngưỡng CPA và tránh hiển thị lỗi <code>#DIV/0!</code>.</td><td>Nếu CPA &le; 80.000đ thì hiện "Đạt", ngược lại hiện "Cần tối ưu".</td></tr>
+            <tr><td><strong>XLOOKUP / VLOOKUP</strong></td><td>Ghép dữ liệu giữa hai bảng (bảng chi phí Ads và bảng chốt đơn từ Sales).</td><td>Kéo cột doanh thu thật từ bảng kế toán về cạnh cột chi phí từng chiến dịch.</td></tr>
+            <tr><td><strong>Pivot Table</strong></td><td>Tóm tắt bảng dữ liệu vài nghìn dòng thành báo cáo gọn trong 30 giây.</td><td>Thống kê nhanh số lead và tỷ lệ chốt theo từng nhân viên Sales hoặc từng ngày.</td></tr>
+            <tr><td><strong>SPLIT / CONCATENATE</strong></td><td>Tách chuỗi UTM hoặc tự động tạo hàng loạt link gắn UTM sạch sẽ.</td><td>Ghép link trang đích + <code>utm_source</code> + <code>utm_campaign</code> cho 10 mẫu quảng cáo.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Tại sao Google Sheets thường được ưu tiên hơn file Excel offline ở phòng Marketing?</h2>
+      <p>Ở công ty có nhiều bộ phận phối hợp (Content, Ads, Design, Sales), gửi file Excel qua lại dễ sinh ra 5–6 phiên bản "Bao_cao_final_v3.xlsx" khác số nhau. Dùng Google Sheets cho phép đội chạy Ads cập nhật chi phí đầu vào mỗi sáng, đội Sales cập nhật trạng thái gọi khách ngay trong ngày trên cùng một đường link trực tuyến, giúp người quản lý nhìn ra hiệu quả thực tế theo thời gian thực mà không cần đợi tổng hợp thủ công.</p>
+
+      <h2>3. Quy tắc đặt cấu trúc bảng tính sạch để không bị loạn công thức</h2>
       <ul>
-        <li>SUMIFS: Dùng để cộng tổng tiền đã tiêu hoặc tổng doanh thu theo từng điều kiện (ví dụ: tổng tiền quảng cáo riêng của TikTok trong tháng 11).</li>
-        <li>COUNTIFS: Dùng để đếm xem mỗi mẫu bài quảng cáo mang về bao nhiêu khách hợp lệ hoặc bao nhiêu đơn đã chốt.</li>
-        <li>VLOOKUP hoặc XLOOKUP: Dùng để ghép thông tin trạng thái chốt đơn từ bảng của đội Sales sang bảng theo dõi chiến dịch dựa theo số điện thoại khách hàng.</li>
-        <li>IFERROR: Bọc bên ngoài các phép chia (như chia chi phí cho số đơn hàng) để khi chiến dịch chưa có đơn, bảng không hiện lỗi #DIV/0! nhìn rối mắt.</li>
-        <li>Pivot Table: Tóm tắt bảng dữ liệu hàng nghìn dòng khách hàng thành một bảng tổng hợp theo ngày hoặc theo sản phẩm chỉ trong vài cú nhấp chuột.</li>
+        <li><strong>Một dòng là một bản ghi chuẩn:</strong> Không gộp ô (Merge cells) ở vùng chứa dữ liệu thô vì sẽ làm Pivot Table và hàm <code>SUMIFS</code> không đọc được.</li>
+        <li><strong>Nhập ngày tháng theo đúng định dạng chuẩn:</strong> Thống nhất một kiểu ngày (ví dụ <code>YYYY-MM-DD</code> hoặc định dạng Date chuẩn của bảng) để lọc theo tuần/tháng không bị sót.</li>
+        <li><strong>Tách sheet Dữ liệu thô (Raw Data) và sheet Báo cáo (Dashboard):</strong> Mọi công thức tổng hợp nên nằm ở tab Báo cáo riêng để tránh lỡ tay xóa công thức khi nhập liệu hằng ngày.</li>
       </ul>
+
+      <h2>4. Cách luyện nhanh bộ kỹ năng bảng tính trong 7 ngày mà không ngán</h2>
+      <p>Thay vì ngồi xem khóa học Excel dài 20 tiếng đầy những hàm kế toán ít dùng tới, bạn hãy tải thử một bảng xuất dữ liệu giả lập gồm 200 dòng (ngày chạy, tên chiến dịch, chi phí, số tin nhắn, số đơn, doanh thu) rồi tự giải 5 bài toán thực tế: tính tổng chi phí theo từng chiến dịch bằng <code>SUMIFS</code>, lọc ra top 3 ngày đắt đơn nhất bằng bộ lọc, dựng 1 bảng Pivot Table theo tuần, và vẽ biểu đồ cột kết hợp đường cho thấy mối liên hệ giữa chi phí và doanh thu. Làm xong một bảng mẫu đó là bạn đã tự tin vượt qua hầu hết bài kiểm tra số liệu khi đi phỏng vấn.</p>
+
+      <section class="related-posts">
+        <h2>Bài viết liên quan cùng chủ đề</h2>
+        <ul>
+          <li><a href="cach-tinh-ty-le-chot-don-va-chi-phi-tren-moi-khach-hang.html">Cách tính tỷ lệ chốt đơn và chi phí thực tế trên mỗi khách hàng</a></li>
+          <li><a href="bao-cao-cong-viec-marketing-cho-sep-nhu-the-nao.html">Cách viết báo cáo công việc Marketing cuối tuần cho sếp</a></li>
+          <li><a href="ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html">Google Analytics 4 (GA4) dùng để làm gì và học phần nào trước?</a></li>
+        </ul>
+      </section>
     </article>
 
     <section class="article-cta">
