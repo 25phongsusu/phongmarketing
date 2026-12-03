@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blog chia sẻ kinh nghiệm Marketing thực tế của Phong Phạm dành cho Intern Marketing và Chủ doanh nghiệp SME: lập kế hoạch, ngân sách, Creative, CRO và đo lường.">
+  <meta name="keywords" content="blog marketing, kinh nghiệm intern marketing, marketing cho chủ sme, lập kế hoạch marketing, performance marketing, creative brief, cro">
+  <meta name="author" content="Phong Phạm">
+  <link rel="canonical" href="https://phongpham-marketing.online/blog/">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Blog Marketing Thực Chiến | Phong Phạm">
+  <meta property="og:description" content="Ghi chép thực tế về lập kế hoạch, tối ưu ngân sách, làm nội dung chuyển đổi và phối hợp Marketing - Sales.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://phongpham-marketing.online/blog/">
+  <meta property="og:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta name="theme-color" content="#eeece6">
+  <title>Blog Marketing Thực Chiến | Phong Phạm</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": "https://phongpham-marketing.online/blog/#blog",
+    "url": "https://phongpham-marketing.online/blog/",
+    "name": "Blog Marketing Thực Chiến - Phong Phạm",
+    "description": "Chia sẻ kinh nghiệm làm Marketing thực tế cho Intern Marketing và Chủ doanh nghiệp SME.",
+    "inLanguage": "vi",
+    "author": {
+      "@type": "Person",
+      "@id": "https://phongpham-marketing.online/#person",
+      "name": "Phong Phạm",
+      "url": "https://phongpham-marketing.online/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="../">Phong Phạm Marketing</a>
+      <nav class="nav-links" aria-label="Điều hướng blog">
+        <a href="../">Portfolio</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="./" class="active">Blog</a>
+      </nav>
+      <a class="nav-cta" href="../#contact">Liên hệ &rarr;</a>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="blog-hero">
+      <p class="eyebrow">Ghi chép thực chiến &bull; 5 Trụ cột nội dung</p>
+      <h1>Chia sẻ chuyện làm Marketing rõ ràng và thực tế.</h1>
+      <p>Tổng hợp bài viết dành cho các bạn Intern Marketing muốn nắm quy trình đi làm thật, và các chủ doanh nghiệp SME cần kiểm soát ngân sách quảng cáo theo doanh thu.</p>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="Lọc theo chủ đề">
+      <button class="filter-btn active" onclick="filterPillar('all', event)">Tất cả</button>
+      <button class="filter-btn" onclick="filterPillar('nen-tang', event)">1. Nền tảng &amp; Quy trình</button>
+      <button class="filter-btn" onclick="filterPillar('ngan-sach', event)">2. Ngân sách &amp; Doanh thu</button>
+      <button class="filter-btn" onclick="filterPillar('case-study', event)">3. Case Study</button>
+      <button class="filter-btn" onclick="filterPillar('creative-cro', event)">4. Creative &amp; Trang đích</button>
+      <button class="filter-btn" onclick="filterPillar('do-luong-sales', event)">5. Đo lường &amp; Sales</button>
+    </div>
+
+    <div class="blog-grid" id="blog-grid">
+      <!-- BLOG_CARDS_START -->
+      <article class="blog-card" data-pillar="nen-tang">
+        <div>
+          <div class="card-meta">
+            <span class="pillar-tag">Nền tảng &amp; Quy trình</span>
+            <span class="audience-tag">Cho Intern Marketing</span>
+          </div>
+          <h2><a href="lap-ke-hoach-marketing-1-trang-giay.html">Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy</a></h2>
+          <p>Nhiều bạn mới đi làm hay viết kế hoạch dài 30 slide nhưng đọc xong vẫn không biết ngày mai bắt đầu từ đâu. Đây là cách tôi rút gọn mọi thứ vào một trang A4 để làm việc với sếp và team.</p>
+        </div>
+        <div class="card-footer">
+          <span>2026-12-03</span>
+          <a class="read-more" href="lap-ke-hoach-marketing-1-trang-giay.html">Đọc bài &rarr;</a>
+        </div>
+      </article>
+      <!-- BLOG_CARDS_END -->
+    </div>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Phong Phạm &bull; Nhân sự Digital &amp; Performance Marketing</span>
+      <a href="../">Quay lại Portfolio &rarr;</a>
+    </div>
+  </footer>
+
+  <script>
+    function filterPillar(pillar, event) {
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      if (event && event.currentTarget) event.currentTarget.classList.add('active');
+      document.querySelectorAll('.blog-card').forEach(card => {
+        if (pillar === 'all' || card.dataset.pillar === pillar) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
+</body>
+</html>

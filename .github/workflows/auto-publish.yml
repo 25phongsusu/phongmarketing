@@ -1,0 +1,37 @@
+name: Auto Publish Scheduled Blog Posts
+
+on:
+  schedule:
+    # Runs at 09:15 AM (UTC+7 / Vietnam) every Monday, Wednesday, and Friday
+    - cron: '15 2 * * 1,3,5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish scheduled posts due today
+        run: python scripts/publish_scheduled.py
+
+      - name: Commit and push published posts
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add blog/ _scheduled/ sitemap.xml llms.txt
+            git commit -m "chore(blog): auto-publish scheduled post(s)"
+            git push
+          else
+            echo "No scheduled posts due today."
+          fi
