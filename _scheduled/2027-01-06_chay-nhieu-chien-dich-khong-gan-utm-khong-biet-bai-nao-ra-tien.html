@@ -78,17 +78,47 @@
     </aside>
 
     <article class="prose">
-      <p>Khi chạy nhiều kênh cùng lúc — vừa có bài viết tự nhiên trên Fanpage, vừa có 3 nhóm Meta Ads, lại thêm 2 video TikTok Ads cùng trỏ về một Landing Page — nếu bạn chỉ dán mỗi đường dẫn gốc của trang web thì cuối tuần mở GA4 lên sẽ thấy rất khó phân biệt.</p>
-      <p>Nhìn trên bảng khách hàng cũng vậy: thấy 40 số điện thoại đổ về, bạn Sales chốt được 8 đơn, nhưng hỏi ngược lại 8 đơn đó đến từ video TikTok hay bài ảnh Facebook thì cả team chịu thua.</p>
+      <p>Khi doanh nghiệp bắt đầu chạy song song nhiều kênh cùng một lúc — vừa chạy Facebook Ads trỏ về Landing Page, vừa gắn link trên mô tả video TikTok, lại vừa đặt link trong bài viết SEO và gửi tin nhắn Zalo cho khách cũ — rất nhiều đội ngũ gặp chung một cảnh dở khóc dở cười: cuối tháng thấy web có 50 đơn hàng, nhưng không ai biết chính xác 50 đơn đó đến từ bài viết nào hay video nào.</p>
+      <p>Không biết kênh nào thực sự ra tiền đồng nghĩa với việc tháng sau bạn vẫn phải chia tiền theo cảm tính. Giải pháp cực kỳ đơn giản và miễn phí cho việc này là gắn <strong>tham số UTM</strong> vào mọi đường link trước khi đăng hoặc chạy quảng cáo.</p>
 
-      <h2>Chỉ cần thống nhất 3 tham số UTM dễ nhớ</h2>
-      <p>Đừng đặt tên UTM phức tạp kiểu viết tắt khó đọc. Hãy dùng chữ thường không dấu, nối bằng dấu gạch dưới:</p>
-      <ul>
-        <li>utm_source: Nguồn chạy (ví dụ: facebook, tiktok, google).</li>
-        <li>utm_campaign: Tên chiến dịch hoặc sản phẩm (ví dụ: combo_thang_12).</li>
-        <li>utm_content: Tên mẫu nội dung (ví dụ: video_bang_gia, anh_so_sanh).</li>
-      </ul>
-      <p>Trên Meta Ads hay TikTok Ads đều có sẵn ô gắn tham số URL động để bạn không phải gõ tay từng bài. Nếu dùng Landing Page có form đăng ký, hãy cài đặt để form tự lưu luôn mấy thông tin UTM này vào cột ẩn của Google Sheets. Nhờ vậy cuối tuần đối chiếu với Sales, bạn biết chính xác mẫu bài nào mang về khách mua thật mà giữ lại.</p>
+      <h2>1. Hiểu nhanh UTM là gì trong 30 giây</h2>
+      <p><strong>UTM (Urchin Tracking Module)</strong> là vài đoạn chữ ngắn gắn sau dấu chấm hỏi <code>?</code> ở cuối đường link website của bạn. Nó hoàn toàn không làm thay đổi nội dung trang web khách nhìn thấy, nhưng khi khách bấm vào, công cụ đo lường như GA4 hay hệ thống CRM nhận form sẽ đọc được ngay khách đó đi từ nguồn nào, hình thức gì và tên chiến dịch nào.</p>
+
+      <h2>2. Bảng quy chuẩn 4 tham số UTM người mới chỉ cần nhớ</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tham số UTM</th><th>Trả lời câu hỏi gì?</th><th>Quy ước đặt tên sạch (viết thường, không dấu)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>utm_source</code></td><td>Khách đến từ nền tảng nào?</td><td><code>facebook</code>, <code>tiktok</code>, <code>google</code>, <code>zalo</code></td></tr>
+            <tr><td><code>utm_medium</code></td><td>Khách đi qua loại kênh miễn phí hay trả phí?</td><td><code>cpc</code> (chạy Ads), <code>social</code> (bài tự nhiên), <code>bio</code> (link trang cá nhân)</td></tr>
+            <tr><td><code>utm_campaign</code></td><td>Tên chiến dịch hoặc đợt khuyến mãi nào?</td><td><code>khai_truong_t12</code>, <code>combo_tet_2027</code></td></tr>
+            <tr><td><code>utm_content</code></td><td>Phân biệt mẫu bài/video nào kéo khách?</td><td><code>video_hook_1</code>, <code>anh_bang_gia</code>, <code>koc_linh</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Ví dụ đường link hoàn chỉnh và cách tạo hàng loạt trên Google Sheets</h2>
+      <p>Thay vì gắn link trần <code>https://tenmien.vn/san-pham</code> cho mọi nơi, đường link chạy mẫu video số 1 trên Facebook Ads của bạn sẽ trông như sau: <code>https://tenmien.vn/san-pham?utm_source=facebook&amp;utm_medium=cpc&amp;utm_campaign=combo_t1&amp;utm_content=video_hook_1</code>.</p>
+      <p>Bạn có thể dùng công cụ miễn phí <em>Campaign URL Builder</em> của Google để tạo từng link lẻ, hoặc dùng hàm nối chuỗi trong Google Sheets để cả team dùng chung một chuẩn đặt tên duy nhất — tuyệt đối tránh việc bạn A viết <code>Facebook</code> (hoa chữ F), bạn B viết <code>fb</code> khiến báo cáo GA4 tách làm hai dòng khác nhau.</p>
+
+      <h2>4. Đừng quên bật lưu trường UTM ẩn trên Form Landing Page</h2>
+      <p>Nếu Landing Page của bạn có form đăng ký để lại số điện thoại, hãy bật tính năng tự động thu tham số UTM vào các trường ẩn (Hidden Fields) của form (các nền tảng như LadiPage đều hỗ trợ sẵn). Nhờ vậy, khi khách điền số đổ về Google Sheets của Sales, ngay bên cạnh số điện thoại của khách sẽ hiện luôn tên mẫu quảng cáo đã mang họ về, giúp đối chiếu doanh thu thật chuẩn xác 100%.</p>
+
+      <h2>5. Ba lỗi đặt UTM hay gặp khiến báo cáo GA4 bị gãy số</h2>
+      <p>Khi mới dùng UTM, có ba lỗi bạn cần tuyệt đối tránh: thứ nhất là <strong>gắn UTM cho các link nội bộ</strong> chuyển từ trang này sang trang khác ngay trong cùng website của bạn (sẽ làm đè mất nguồn gốc ban đầu từ Google hoặc Facebook); thứ hai là dùng khoảng trắng và tiếng Việt có dấu khiến đường link bị mã hóa ký tự lạ; và thứ ba là đặt sai chuẩn chữ hoa/chữ thường giữa các thành viên trong nhóm.</p>
+
+      <p class="source-note">Tham chiếu chính thức: Google Analytics Help (Campaigns and Traffic Sources) quy định <code>utm_source</code>, <code>utm_medium</code> và <code>utm_campaign</code> là các tham số chuẩn để phân loại nguồn phiên truy cập trong GA4.</p>
+
+      <section class="related-posts">
+        <h2>Bài viết liên quan cùng chủ đề</h2>
+        <ul>
+          <li><a href="ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html">Google Analytics 4 (GA4) dùng để làm gì và học phần nào trước?</a></li>
+          <li><a href="bang-excel-va-google-sheets-quan-trong-the-nao-voi-marketer.html">Người làm Marketing mới vào nghề cần biết hàm Google Sheets nào?</a></li>
+          <li><a href="chay-ads-tin-nhan-hay-chay-chuyen-doi-web-tot-hon.html">Nên chạy quảng cáo Tin nhắn hay Chuyển đổi về Web?</a></li>
+        </ul>
+      </section>
     </article>
 
     <section class="article-cta">

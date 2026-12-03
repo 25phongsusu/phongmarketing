@@ -113,14 +113,14 @@ def publish_due_posts(today_str: str) -> list[str]:
             llms = LLMS_TXT.read_text(encoding="utf-8")
             if url not in llms:
                 line = f"- {title}: {url}\n"
-                if "## Blog & Bài viết chuyên môn" in llms:
+                if "## Blog & Chia sẻ kiến thức (Kênh chính)" in llms:
                     llms = llms.replace(
-                        "## Blog & Bài viết chuyên môn\n",
-                        f"## Blog & Bài viết chuyên môn\n{line}",
+                        "## Blog & Chia sẻ kiến thức (Kênh chính)\n",
+                        f"## Blog & Chia sẻ kiến thức (Kênh chính)\n{line}",
                         1,
                     )
                 else:
-                    llms = llms.rstrip() + f"\n\n## Blog & Bài viết chuyên môn\n{line}"
+                    llms = llms.rstrip() + f"\n\n## Blog & Chia sẻ kiến thức (Kênh chính)\n{line}"
                 LLMS_TXT.write_text(llms, encoding="utf-8")
 
         published.append(slug)

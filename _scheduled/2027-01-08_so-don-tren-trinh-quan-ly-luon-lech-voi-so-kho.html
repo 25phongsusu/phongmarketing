@@ -78,17 +78,40 @@
     </aside>
 
     <article class="prose">
-      <p>Khi một công ty chạy cùng lúc Facebook, TikTok và thêm cả Google Search, chuyện cuối tuần cộng tổng số đơn báo trên các nền tảng lại thấy lớn hơn 30–40% so với số đơn thực xuất ở kho xảy ra rất thường xuyên. Nếu chủ doanh nghiệp không nắm được nguyên nhân, rất dễ mất niềm tin vào báo cáo của đội Marketing.</p>
+      <p>Vào mỗi buổi họp đối soát cuối tháng, cảnh tranh luận giữa phòng Marketing và bộ phận Kho/Kế toán xảy ra như cơm bữa: bạn chạy Ads mở Meta Ads Manager hoặc TikTok Ads lên đọc tổng kết tuần có 120 lượt mua hàng (Purchase), nhưng bảng xuất kho thực tế chỉ giao đi có 85 đơn. Chênh lệch tới gần 30% khiến sếp nghi ngờ báo cáo quảng cáo đang làm số ảo.</p>
+      <p>Thực tế, <strong>số liệu trên trình quản lý quảng cáo và số liệu kho thực tế gần như không bao giờ khớp nhau 100%</strong>. Hiểu rõ nguyên nhân kỹ thuật đằng sau độ lệch này giúp bạn giải thích minh bạch với sếp và biết cách chốt một bộ số chuẩn dùng chung cho cả công ty.</p>
 
-      <h2>Ba nguyên nhân phổ biến gây lệch số</h2>
-      <ul>
-        <li>Ghi nhận chồng chéo giữa các kênh: Sáng khách xem quảng cáo TikTok, tối về lướt Facebook thấy bài bám đuổi rồi bấm mua. Cả TikTok lẫn Facebook đều tự tính đơn hàng đó vào thành tích của mình.</li>
-        <li>Đo nhầm bước hoàn tất: Nhiều trang gắn sự kiện mua hàng ngay lúc khách bấm nút "Đặt ngay", nên khách bấm nhầm 2 lần hoặc chưa điền xong form vẫn bị tính là 1 đơn.</li>
-        <li>Đơn hủy trước khi giao: Trình quản lý đếm lúc khách vừa bấm đặt hàng trên web, nhưng qua khâu Sales gọi xác nhận lại có một phần khách đổi ý.</li>
-      </ul>
+      <h2>1. Bốn nguyên nhân kỹ thuật khiến Ads Manager đếm khác với sổ kho</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Nguyên nhân gây lệch số</th><th>Cơ chế xảy ra thực tế</th><th>Cách kiểm tra và hạn chế sai số</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1. Cài Pixel sai trang kích hoạt</strong></td><td>Sự kiện <code>Purchase</code> bắn ngay khi khách mở trang giỏ hàng hoặc bấm nút đặt lại nhiều lần (F5).</td><td>Chỉ bắn <code>Purchase</code> một lần duy nhất ở trang Cảm ơn kèm mã đơn hàng (<code>event_id</code>).</td></tr>
+            <tr><td><strong>2. Khác biệt khung quy đổi (Attribution)</strong></td><td>Meta có thể ghi nhận đơn phát sinh trong 7 ngày sau khi bấm hoặc 1 ngày sau khi xem quảng cáo.</td><td>Đối chiếu số theo cùng cửa sổ quy đổi (ví dụ chỉ xem <em>7-day click</em>) khi so với CRM.</td></tr>
+            <tr><td><strong>3. Đơn trùng, đơn hủy hoặc khách đặt thử</strong></td><td>Khách đặt 2 đơn liên tiếp rồi gọi tổng đài gộp làm 1 hoặc hủy đơn trước lúc kho đóng gói.</td><td>Lấy số liệu đơn hợp lệ từ CRM/Kho làm số chốt doanh thu chính thức, không dùng số thô của Ads.</td></tr>
+            <tr><td><strong>4. Chặn theo dõi từ trình duyệt / iOS</strong></td><td>Người dùng bật chặn theo dõi khiến Pixel không bắn được ngược lại, dẫn đến Ads đếm thiếu.</td><td>Triển khai thêm Conversions API (CAPI) và gắn tham số UTM vào đơn hàng trên web.</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-      <h2>Cách chốt số minh bạch giữa các bộ phận</h2>
-      <p>Nguyên tắc làm việc của tôi là tách rõ hai loại số liệu: số từ hệ thống quản lý đơn hàng (hoặc bảng đối soát kho) là căn cứ tính lãi lỗ thật và hiệu quả cuối cùng của cả tháng; còn số liệu trên trình quản lý quảng cáo kết hợp GA4 dùng để kiểm tra hàng ngày xem mẫu bài nào kéo khách vào web tốt hơn.</p>
+      <h2>2. Quy ước "Một nguồn sự thật" (Single Source of Truth) giữa Marketing và Kế toán</h2>
+      <p>Để không mất thời gian tranh cãi mỗi cuối tháng, hãy thống nhất ngay từ đầu tháng nguyên tắc làm việc sau: <strong>Trình quản lý quảng cáo dùng để so sánh tương đối giữa các mẫu Ads với nhau</strong> (mẫu A kéo đơn rẻ hơn mẫu B), còn <strong>sổ kho / phần mềm bán hàng (Sapo, KiotViet, Haravan, Google Sheets đối soát) mới là con số chính thức để tính lương thưởng, CPA thực tế và lời lỗ cuối tháng</strong>.</p>
+
+      <h2>3. Thiết lập bảng đối soát chênh lệch tuần trong 10 phút</h2>
+      <p>Mỗi thứ Hai đầu tuần, đặt 3 cột cạnh nhau trên một trang tính: <em>Số đơn báo trên Ads</em> &rarr; <em>Số đơn thực tế ghi nhận trên hệ thống bán hàng (gắn UTM/nguồn)</em> &rarr; <em>Số đơn giao thành công không bị hoàn</em>. Nếu tỷ lệ lệch giữa Ads và hệ thống đơn nằm trong khoảng ổn định 10–15% do độ trễ quy đổi, mọi thứ bình thường. Nhưng nếu bỗng dưng một tuần lệch vọt lên 40–50%, đó là tín hiệu phải kiểm tra ngay lại mã Pixel trên trang Cảm ơn xem có bị kích hoạt đúp hay không.</p>
+
+      <p class="source-note">Tham chiếu chính thức: Meta Business Help Center giải thích sự khác biệt giữa thời điểm chuyển đổi (Time of conversion) và thời điểm hiển thị quảng cáo (Time of impression) trong cửa sổ quy đổi mặc định 7-day click / 1-day view.</p>
+
+      <section class="related-posts">
+        <h2>Bài viết liên quan cùng chủ đề</h2>
+        <ul>
+          <li><a href="meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.html">Meta Pixel là gì và tại sao bắt buộc phải gắn lên Website?</a></li>
+          <li><a href="bao-cao-cong-viec-marketing-cho-sep-nhu-the-nao.html">Cách viết báo cáo công việc Marketing cuối tuần cho sếp</a></li>
+          <li><a href="cach-tinh-ty-le-chot-don-va-chi-phi-tren-moi-khach-hang.html">Cách tính tỷ lệ chốt đơn và chi phí thực tế trên mỗi khách hàng</a></li>
+        </ul>
+      </section>
     </article>
 
     <section class="article-cta">
