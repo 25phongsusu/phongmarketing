@@ -34,9 +34,13 @@ def strip_scheduled_meta(text: str) -> str:
 
 
 def build_card(slug: str, title: str, pillar: str, pillar_label: str, audience: str, excerpt: str, pub_date: str) -> str:
+    img_name = slug.replace(".html", ".webp")
     return (
         f'      <article class="blog-card" data-pillar="{html.escape(pillar)}">\n'
         f'        <div>\n'
+        f'          <a class="card-thumb" href="{slug}">\n'
+        f'            <img src="images/{img_name}" width="1200" height="630" alt="{html.escape(title)}" loading="lazy">\n'
+        f'          </a>\n'
         f'          <div class="card-meta">\n'
         f'            <span class="pillar-tag">{pillar_label}</span>\n'
         f'            <span class="audience-tag">{html.escape(audience)}</span>\n'
