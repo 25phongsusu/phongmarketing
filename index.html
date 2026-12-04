@@ -573,78 +573,65 @@
     .mix-title { font: 750 0.95rem/1.2 var(--display); color: var(--ink); }
     .mix-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.5; margin: 0; }
 
-    /* 05 MARKETING NĂNG LỰC CỐT LÕI (BENTO GRID) */
+    /* 05 MARKETING NĂNG LỰC CỐT LÕI (SWISS EDITORIAL GRID) */
     .capabilities-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 32px;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; margin-top: 28px;
+      border-top: 1px solid var(--line);
     }
     .cap-card {
-      border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--paper-card);
-      padding: clamp(26px, 3.5vw, 40px); display: flex; flex-direction: column; justify-content: space-between;
-      transition: border-color .3s, transform .25s;
+      border-bottom: 1px solid var(--line);
+      padding: clamp(22px, 2.6vw, 30px) clamp(16px, 2.5vw, 28px);
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: background-color .25s;
     }
-    .cap-card:hover { border-color: var(--accent); transform: translateY(-3px); }
+    .cap-card:nth-child(odd) { border-right: 1px solid var(--line); padding-left: 0; }
+    .cap-card:nth-child(even) { padding-right: 0; }
+    .cap-card:hover { background: rgba(255, 255, 255, 0.015); }
     .cap-header {
-      display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 18px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px;
     }
     .cap-num {
-      font: 700 0.75rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase;
-      padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); border: 1px solid rgba(229, 68, 39, 0.2);
+      font: 700 0.74rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase;
     }
     .cap-card h3 {
-      font: 750 clamp(1.3rem, 1.9vw, 1.65rem)/1.2 var(--display); letter-spacing: -0.02em; margin-bottom: 12px;
+      font: 750 clamp(1.18rem, 1.6vw, 1.4rem)/1.24 var(--display); letter-spacing: -0.02em; margin-bottom: 8px;
     }
     .cap-card p {
-      color: var(--muted); font-size: 0.94rem; line-height: 1.6; margin-bottom: 20px;
+      color: var(--muted); font-size: 0.92rem; line-height: 1.55; margin-bottom: 14px;
     }
     .cap-list {
-      margin: 0 0 20px; padding-left: 20px; color: var(--ink); font-size: 0.91rem; line-height: 1.6;
+      margin: 0 0 14px; padding-left: 18px; color: var(--ink); font-size: 0.9rem; line-height: 1.55;
     }
-    .cap-list li { margin-bottom: 8px; }
+    .cap-list li { margin-bottom: 6px; }
     .stack-tags {
-      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;
+      display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 14px;
     }
     .stack-tag {
-      padding: 5px 12px; border-radius: 999px; background: var(--paper-deep); border: 1px solid var(--line);
-      font: 600 0.76rem/1 var(--mono); color: var(--ink);
+      font: 600 0.75rem/1.3 var(--mono); color: var(--muted);
+    }
+    .stack-tag:not(:last-child)::after {
+      content: "•"; margin-left: 14px; opacity: 0.45;
     }
     .cap-highlight {
-      padding-top: 16px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between;
-      font: 700 0.8rem/1 var(--mono); color: var(--accent);
+      padding-top: 12px; border-top: 1px dashed var(--line); display: flex; align-items: center; justify-content: space-between;
+      font: 650 0.78rem/1.2 var(--mono); color: var(--accent); gap: 12px; flex-wrap: wrap;
     }
 
-    /* 06 CASE STUDIES (CAR FRAMEWORK: CHALLENGE - ACTION - RESULT) */
+    /* 06 CASE STUDIES (SWISS EDITORIAL SPLIT) */
     .car-block {
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .car-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font: 700 0.72rem/1 var(--mono);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: var(--radius-sm);
-      margin-bottom: 8px;
+      display: inline-flex; align-items: center; gap: 6px;
+      font: 700 0.7rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0; margin-bottom: 5px; background: transparent; border: none;
     }
-    .car-badge.challenge {
-      background: var(--paper-deep);
-      color: var(--ink);
-      border: 1px solid var(--line);
-    }
-    .car-badge.action {
-      background: var(--paper-deep);
-      color: var(--muted);
-      border: 1px solid var(--line);
-    }
-    .car-badge.result {
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid rgba(229, 68, 39, 0.25);
-    }
+    .car-badge.challenge { color: var(--ink); }
+    .car-badge.action { color: var(--muted); }
+    .car-badge.result { color: var(--accent); }
     .car-text {
       font-size: 0.92rem;
-      line-height: 1.6;
+      line-height: 1.58;
       color: var(--muted);
       margin: 0;
     }
@@ -665,32 +652,30 @@
       font-size: 0.92rem; color: var(--ink); font-weight: 550; line-height: 1.5; margin: 0;
     }
 
-    .cases-container { display: flex; flex-direction: column; gap: 28px; }
+    .cases-container { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line); }
     .star-case-card {
-      border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--paper-card);
-      padding: clamp(24px, 3.8vw, 42px); display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(24px, 3.5vw, 44px);
-      transition: border-color .3s;
+      border-bottom: 1px solid var(--line);
+      padding: clamp(26px, 3.2vw, 38px) 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(24px, 3.5vw, 44px);
     }
-    .star-case-card:hover { border-color: var(--accent); }
     .case-info { display: flex; flex-direction: column; justify-content: space-between; }
     .case-industry-tag {
-      font: 700 0.75rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em;
-      text-transform: uppercase; margin-bottom: 10px;
+      font: 700 0.74rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 8px;
     }
     .case-title {
-      font: 800 clamp(1.35rem, 2.1vw, 1.8rem)/1.18 var(--display); letter-spacing: -0.025em; margin-bottom: 18px;
+      font: 800 clamp(1.28rem, 1.9vw, 1.65rem)/1.2 var(--display); letter-spacing: -0.025em; margin-bottom: 16px;
     }
     .star-block {
       margin-bottom: 14px; font-size: 0.92rem; line-height: 1.6; color: var(--muted);
     }
     .star-block strong { color: var(--ink); font-weight: 700; }
     .star-metrics-ribbon {
-      margin-top: 18px; padding: 14px 18px; border-radius: var(--radius-md);
-      background: var(--paper-deep); border-left: 3px solid var(--accent);
-      display: flex; flex-wrap: wrap; gap: 18px; align-items: center;
+      margin-top: 10px; padding: 4px 0 4px 16px;
+      border-left: 2px solid var(--accent);
+      display: flex; flex-wrap: wrap; gap: 18px 28px; align-items: center;
     }
     .star-metric-chip {
-      display: flex; flex-direction: column; gap: 4px;
+      display: flex; flex-direction: column; gap: 3px;
     }
     .star-metric-chip .value {
       font: 800 1.25rem/1 var(--display); color: var(--accent);
@@ -708,11 +693,11 @@
       .case-visual-preview.two-up { grid-template-columns: 1fr; }
     }
     .blueprint-preview-box {
-      border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden;
-      background: var(--panel); cursor: pointer; transition: transform .25s ease, border-color .25s ease;
+      border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden;
+      background: transparent; cursor: pointer; transition: border-color .25s ease;
     }
     .blueprint-preview-box:hover {
-      transform: scale(1.02); border-color: var(--accent);
+      border-color: var(--accent);
     }
     .blueprint-preview-box img {
       width: 100%; height: auto; display: block; object-fit: contain;
@@ -1004,6 +989,8 @@
       .hero-copy { min-height: 68dvh; padding-inline: var(--pad); }
       .hero-visual { min-height: 60dvh; border-left: none; border-top: 1px solid var(--line); }
       .capabilities-grid { grid-template-columns: 1fr; }
+      .cap-card:nth-child(odd) { border-right: none; }
+      .cap-card { padding-inline: 0; }
       .star-case-card { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
