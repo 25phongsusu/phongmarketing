@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="Phong Phạm | Nhân sự Digital &amp; Performance Marketing tại TP.HCM">
   <meta name="twitter:description" content="Hồ sơ năng lực nhân sự Digital & Performance Marketing tại TP.HCM: hoạch định chiến dịch, định hướng nội dung và tối ưu hiệu suất quảng cáo.">
   <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
-  <meta name="theme-color" content="#eeece6">
+  <meta name="theme-color" content="#F4F2EB">
   <meta name="google-site-verification" content="lTKMDiacaAeJB_uYuGsrHRbMj8mnsbcBKoSW40uEiJc">
   <title>Phong Phạm | Nhân sự Digital &amp; Performance Marketing tại TP.HCM</title>
   
@@ -191,49 +191,30 @@
 
   <style>
     :root {
-      color-scheme: light dark;
-      --paper: #f4f2eb;
-      --paper-deep: #eae7dd;
-      --paper-card: #ffffff;
+      color-scheme: light;
+      --paper: #F4F2EB;
+      --paper-deep: #ECE9E0;
+      --paper-card: #FAF9F5;
       --ink: #141412;
-      --muted: #66645d;
-      --line: rgba(20, 20, 18, 0.12);
+      --muted: #5C5A54;
+      --line: #DFDCD2;
       --soft-line: rgba(20, 20, 18, 0.06);
-      --accent: #e54427;
-      --accent-ink: #ffffff;
-      --accent-soft: rgba(229, 68, 39, 0.09);
-      --panel: #e2dfd5;
-      --header: rgba(244, 242, 235, 0.88);
-      --shadow: rgba(40, 28, 20, 0.08);
-      --shadow-lg: 0 20px 48px -12px rgba(28, 20, 15, 0.12);
+      --accent: #B8462A;
+      --accent-ink: #FAF9F5;
+      --accent-soft: rgba(184, 70, 42, 0.08);
+      --panel: #ECE9E0;
+      --header: rgba(244, 242, 235, 0.92);
+      --shadow: rgba(20, 20, 18, 0.06);
+      --shadow-lg: 0 20px 48px -12px rgba(20, 20, 18, 0.10);
       --max: 1360px;
       --pad: clamp(20px, 4.5vw, 64px);
       --display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
       --body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
       --mono: "JetBrains Mono", Consolas, monospace;
       --radius-sm: 8px;
-      --radius-md: 16px;
-      --radius-lg: 24px;
-      --radius-xl: 32px;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --paper: #0f0f0e;
-        --paper-deep: #171715;
-        --paper-card: #1f1f1c;
-        --ink: #f4f2ec;
-        --muted: #a3a198;
-        --line: rgba(244, 242, 236, 0.13);
-        --soft-line: rgba(244, 242, 236, 0.07);
-        --accent: #ff5537;
-        --accent-ink: #0f0f0e;
-        --accent-soft: rgba(255, 85, 55, 0.14);
-        --panel: #262622;
-        --header: rgba(15, 15, 14, 0.88);
-        --shadow: rgba(0, 0, 0, 0.45);
-        --shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.6);
-      }
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -293,20 +274,20 @@
     .status-badge {
       display: inline-flex; align-items: center; gap: 6px;
       padding: 4px 10px; border-radius: 999px;
-      background: rgba(46, 189, 89, 0.12);
-      border: 1px solid rgba(46, 189, 89, 0.3);
+      background: rgba(31, 122, 68, 0.10);
+      border: 1px solid rgba(31, 122, 68, 0.28);
       font-family: var(--mono); font-size: 0.68rem; font-weight: 700;
-      color: #2ebd59; letter-spacing: 0.04em; text-transform: uppercase;
+      color: #1F7A44; letter-spacing: 0.04em; text-transform: uppercase;
     }
     .status-pulse {
-      width: 7px; height: 7px; border-radius: 50%; background: #2ebd59;
-      box-shadow: 0 0 0 0 rgba(46, 189, 89, 0.7);
+      width: 7px; height: 7px; border-radius: 50%; background: #1F7A44;
+      box-shadow: 0 0 0 0 rgba(31, 122, 68, 0.55);
       animation: pulse-green 2s infinite;
     }
     @keyframes pulse-green {
-      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 189, 89, 0.7); }
-      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(46, 189, 89, 0); }
-      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(46, 189, 89, 0); }
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(31, 122, 68, 0.55); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(31, 122, 68, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(31, 122, 68, 0); }
     }
 
     .desktop-nav {
@@ -322,13 +303,13 @@
     .desktop-nav a:hover::after, .desktop-nav a:focus-visible::after { right: 0; }
     
     .nav-cta-btn {
-      padding: 8px 18px; border-radius: 999px; background: var(--ink); color: var(--paper);
+      padding: 8px 18px; border-radius: 999px; background: #141412; color: #F4F2EB;
       font-family: var(--mono); font-size: 0.78rem; font-weight: 700;
-      letter-spacing: 0.02em; border: 1px solid var(--ink);
-      display: inline-flex; align-items: center; gap: 8px;
+      letter-spacing: 0.02em; border: 1px solid #141412;
+      display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
       transition: all 0.25s cubic-bezier(.16, 1, .3, 1);
     }
-    .nav-cta-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); transform: translateY(-1px); }
+    .nav-cta-btn:hover { background: #2b2a26; border-color: #2b2a26; color: #F4F2EB; transform: translateY(-1px); }
 
     .menu-button {
       display: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px;
@@ -349,30 +330,30 @@
     /* Button Architecture */
     .btn-primary {
       display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 14px;
-      padding: 6px 8px 6px 24px; border-radius: 999px; border: 1px solid var(--ink); background: var(--ink);
-      color: var(--paper); font-weight: 700; font-size: 0.95rem; text-decoration: none; white-space: nowrap;
+      padding: 6px 8px 6px 24px; border-radius: 999px; border: 1px solid #141412; background: #141412;
+      color: #F4F2EB; font-weight: 700; font-size: 0.95rem; text-decoration: none; white-space: nowrap;
       transition: transform .25s cubic-bezier(.16, 1, .3, 1), background .25s, color .25s, border-color .25s;
       cursor: pointer;
     }
     .btn-arrow-wrap {
-      width: 38px; height: 38px; border-radius: 50%; background: rgba(255, 255, 255, 0.15);
+      width: 38px; height: 38px; border-radius: 50%; background: rgba(244, 242, 235, 0.14);
       display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
       transition: transform .25s cubic-bezier(.16, 1, .3, 1), background .25s;
     }
     .btn-primary:hover {
-      background: var(--accent); color: var(--accent-ink); border-color: var(--accent); transform: translateY(-2px);
+      background: #2b2a26; color: #F4F2EB; border-color: #2b2a26; transform: translateY(-2px);
     }
     .btn-primary:hover .btn-arrow-wrap {
-      transform: translate(2px, -2px); background: rgba(255, 255, 255, 0.28);
+      transform: translate(2px, -2px); background: rgba(244, 242, 235, 0.24);
     }
     .btn-secondary {
       display: inline-flex; min-height: 52px; align-items: center; justify-content: center; gap: 10px;
-      padding: 0 24px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper-deep);
+      padding: 0 24px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper-card);
       color: var(--ink); font-weight: 700; font-size: 0.95rem; text-decoration: none; white-space: nowrap;
       transition: all .25s cubic-bezier(.16, 1, .3, 1);
     }
     .btn-secondary:hover {
-      border-color: var(--accent); color: var(--accent); background: var(--paper); transform: translateY(-2px);
+      border-color: var(--ink); color: var(--ink); background: var(--paper-deep); transform: translateY(-2px);
     }
 
     /* Section Foundations */
@@ -549,7 +530,7 @@
       transition: background-color .2s ease;
     }
     .unified-step-card:hover {
-      background: rgba(255, 255, 255, 0.015);
+      background: var(--paper-card);
     }
     .unified-step-num {
       font: 700 0.72rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
@@ -589,7 +570,7 @@
     }
     .cap-card:nth-child(odd) { border-right: 1px solid var(--line); padding-left: 0; }
     .cap-card:nth-child(even) { padding-right: 0; }
-    .cap-card:hover { background: rgba(255, 255, 255, 0.015); }
+    .cap-card:hover { background: var(--paper-card); }
     .cap-header {
       display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px;
     }
@@ -666,7 +647,7 @@
       color: var(--ink);
     }
     .case-status-banner {
-      background: var(--accent-soft); border: 1px solid rgba(229, 68, 39, 0.25);
+      background: var(--accent-soft); border: 1px solid rgba(184, 70, 42, 0.25);
       border-radius: var(--radius-md); padding: 18px 22px; margin-bottom: 32px;
       display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
     }
@@ -1923,7 +1904,7 @@
             </div>
             <div>
               <span class="car-badge result" style="margin-bottom: 3px; font-size: 0.68rem; padding: 3px 8px;">Result &bull; Kết quả</span>
-              <p style="font-size: 0.85rem; color: #2ebd59; font-weight: 600; margin: 0; line-height: 1.45;">Tỷ lệ chốt đơn tăng từ dưới 3% lên 8.5%, giảm 60% lượng tin nhắn ngoài tệp.</p>
+              <p style="font-size: 0.85rem; color: #1F7A44; font-weight: 600; margin: 0; line-height: 1.45;">Tỷ lệ chốt đơn tăng từ dưới 3% lên 8.5%, giảm 60% lượng tin nhắn ngoài tệp.</p>
             </div>
           </div>
 
@@ -1942,7 +1923,7 @@
             </div>
             <div>
               <span class="car-badge result" style="margin-bottom: 3px; font-size: 0.68rem; padding: 3px 8px;">Result &bull; Kết quả</span>
-              <p style="font-size: 0.85rem; color: #2ebd59; font-weight: 600; margin: 0; line-height: 1.45;">Theo dõi chính xác hơn 350 lượt khách đến quán mỗi tuần từ quảng cáo, giảm 25% chi phí tiếp cận.</p>
+              <p style="font-size: 0.85rem; color: #1F7A44; font-weight: 600; margin: 0; line-height: 1.45;">Theo dõi chính xác hơn 350 lượt khách đến quán mỗi tuần từ quảng cáo, giảm 25% chi phí tiếp cận.</p>
             </div>
           </div>
 
@@ -1961,7 +1942,7 @@
             </div>
             <div>
               <span class="car-badge result" style="margin-bottom: 3px; font-size: 0.68rem; padding: 3px 8px;">Result &bull; Kết quả</span>
-              <p style="font-size: 0.85rem; color: #2ebd59; font-weight: 600; margin: 0; line-height: 1.45;">Xác định được tệp học viên ổn định với tỷ lệ chuyển đổi tham gia khóa học đạt 12%.</p>
+              <p style="font-size: 0.85rem; color: #1F7A44; font-weight: 600; margin: 0; line-height: 1.45;">Xác định được tệp học viên ổn định với tỷ lệ chuyển đổi tham gia khóa học đạt 12%.</p>
             </div>
           </div>
         </div>
@@ -1980,7 +1961,7 @@
               <span style="font: 700 0.68rem/1 var(--mono); color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase;">Tài liệu chuyên sâu &bull; Full Deck</span>
               <h4 style="font: 800 1.1rem/1.2 var(--display); color: var(--ink); margin: 2px 0 0 0;">Xem chi tiết hơn nữa</h4>
             </div>
-            <button type="button" onclick="openAllCasePdfs()" style="font: 700 0.7rem/1 var(--mono); color: var(--accent); background: var(--accent-soft); border: 1px solid rgba(229, 68, 39, 0.3); padding: 5px 12px; border-radius: 999px; cursor: pointer; transition: all 0.2s;">
+            <button type="button" onclick="openAllCasePdfs()" style="font: 700 0.7rem/1 var(--mono); color: var(--accent); background: var(--accent-soft); border: 1px solid rgba(184, 70, 42, 0.3); padding: 5px 12px; border-radius: 999px; cursor: pointer; transition: all 0.2s;">
               Mở cả 2 PDF &nearr;
             </button>
           </div>
@@ -2039,7 +2020,7 @@
       <div class="contact-modal-core">
         <button class="contact-close-btn contact-close" aria-label="Đóng">&times;</button>
         
-        <div style="display: inline-block; padding: 6px 16px; border-radius: 999px; border: 1px solid rgba(46, 189, 89, 0.4); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; color: #2ebd59; background: rgba(46, 189, 89, 0.08); margin: 0 auto 20px auto;">
+        <div style="display: inline-block; padding: 6px 16px; border-radius: 999px; border: 1px solid rgba(31, 122, 68, 0.35); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; color: #1F7A44; background: rgba(31, 122, 68, 0.08); margin: 0 auto 20px auto;">
           Trực tiếp &bull; Nhanh chóng
         </div>
 
