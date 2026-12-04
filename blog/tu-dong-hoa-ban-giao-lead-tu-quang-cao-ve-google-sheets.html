@@ -79,10 +79,43 @@
 <body>
   <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../tools.html">MarTech Tools</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Tự động hóa bàn giao Lead</div>
     <span class="article-tag">Pillar 06 &bull; MarTech &amp; Automation</span>
@@ -170,5 +203,23 @@
       <a class="cta-btn" href="../tools.html">Mở MarTech Tools &rarr;</a>
     </section>
   </main>
+
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
