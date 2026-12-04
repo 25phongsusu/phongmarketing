@@ -37,14 +37,42 @@
         "inLanguage": "vi",
         "image": "https://phongpham-marketing.online/blog/images/chay-nhieu-chien-dich-khong-gan-utm-khong-biet-bai-nao-ra-tien.webp",
         "mainEntityOfPage": "https://phongpham-marketing.online/blog/chay-nhieu-chien-dich-khong-gan-utm-khong-biet-bai-nao-ra-tien.html",
-        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" }
+        "author": {
+          "@type": "Person",
+          "@id": "https://phongpham-marketing.online/#person",
+          "name": "Phong Phạm",
+          "url": "https://phongpham-marketing.online/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Phong Phạm Marketing",
+          "url": "https://phongpham-marketing.online/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://phongpham-marketing.online/portrait.png"
+          }
+        }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://phongpham-marketing.online/blog/" },
-          { "@type": "ListItem", "position": 3, "name": "Lỗi quên gắn UTM" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Portfolio",
+            "item": "https://phongpham-marketing.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://phongpham-marketing.online/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Lỗi quên gắn UTM"
+          }
         ]
       }
     ]
@@ -63,7 +91,7 @@
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Lỗi quên gắn UTM</div>
     <span class="article-tag">Pillar 05 &bull; Đo lường &amp; Sales</span>
     <h1>Chạy 5 bài quảng cáo cùng lúc mà quên gắn UTM: Cuối tháng không biết cắt bài nào</h1>
-    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: 06/01/2027 &bull; Dành cho: Intern Marketing</div>
+    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: <time datetime="2027-01-06">06/01/2027</time> &bull; Dành cho: Intern Marketing</div>
     <figure class="article-cover">
       <img src="images/chay-nhieu-chien-dich-khong-gan-utm-khong-biet-bai-nao-ra-tien.webp" width="1200" height="630" alt="Sơ đồ minh họa: Chạy 5 bài quảng cáo cùng lúc mà quên gắn UTM: Cuối tháng không biết cắt bài nào" loading="eager">
     </figure>
@@ -77,14 +105,25 @@
       </ul>
     </aside>
 
+        <nav class="toc-box" aria-label="Mục lục bài viết">
+      <div class="toc-title">Nội dung chính trong bài</div>
+      <ol>
+        <li><a href="#muc-1">1. Hiểu nhanh UTM là gì trong 30 giây</a></li>
+        <li><a href="#muc-2">2. Bảng quy chuẩn 4 tham số UTM người mới chỉ cần nhớ</a></li>
+        <li><a href="#muc-3">3. Ví dụ đường link hoàn chỉnh và cách tạo hàng loạt trên Google Sheets</a></li>
+        <li><a href="#muc-4">4. Đừng quên bật lưu trường UTM ẩn trên Form Landing Page</a></li>
+        <li><a href="#muc-5">5. Ba lỗi đặt UTM hay gặp khiến báo cáo GA4 bị gãy số</a></li>
+      </ol>
+    </nav>
+
     <article class="prose">
       <p>Khi doanh nghiệp bắt đầu chạy song song nhiều kênh cùng một lúc — vừa chạy Facebook Ads trỏ về Landing Page, vừa gắn link trên mô tả video TikTok, lại vừa đặt link trong bài viết SEO và gửi tin nhắn Zalo cho khách cũ — rất nhiều đội ngũ gặp chung một cảnh dở khóc dở cười: cuối tháng thấy web có 50 đơn hàng, nhưng không ai biết chính xác 50 đơn đó đến từ bài viết nào hay video nào.</p>
       <p>Không biết kênh nào thực sự ra tiền đồng nghĩa với việc tháng sau bạn vẫn phải chia tiền theo cảm tính. Giải pháp cực kỳ đơn giản và miễn phí cho việc này là gắn <strong>tham số UTM</strong> vào mọi đường link trước khi đăng hoặc chạy quảng cáo.</p>
 
-      <h2>1. Hiểu nhanh UTM là gì trong 30 giây</h2>
+      <h2 id="muc-1">1. Hiểu nhanh UTM là gì trong 30 giây</h2>
       <p><strong>UTM (Urchin Tracking Module)</strong> là vài đoạn chữ ngắn gắn sau dấu chấm hỏi <code>?</code> ở cuối đường link website của bạn. Nó hoàn toàn không làm thay đổi nội dung trang web khách nhìn thấy, nhưng khi khách bấm vào, công cụ đo lường như GA4 hay hệ thống CRM nhận form sẽ đọc được ngay khách đó đi từ nguồn nào, hình thức gì và tên chiến dịch nào.</p>
 
-      <h2>2. Bảng quy chuẩn 4 tham số UTM người mới chỉ cần nhớ</h2>
+      <h2 id="muc-2">2. Bảng quy chuẩn 4 tham số UTM người mới chỉ cần nhớ</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -99,14 +138,14 @@
         </table>
       </div>
 
-      <h2>3. Ví dụ đường link hoàn chỉnh và cách tạo hàng loạt trên Google Sheets</h2>
+      <h2 id="muc-3">3. Ví dụ đường link hoàn chỉnh và cách tạo hàng loạt trên Google Sheets</h2>
       <p>Thay vì gắn link trần <code>https://tenmien.vn/san-pham</code> cho mọi nơi, đường link chạy mẫu video số 1 trên Facebook Ads của bạn sẽ trông như sau: <code>https://tenmien.vn/san-pham?utm_source=facebook&amp;utm_medium=cpc&amp;utm_campaign=combo_t1&amp;utm_content=video_hook_1</code>.</p>
       <p>Bạn có thể dùng công cụ miễn phí <em>Campaign URL Builder</em> của Google để tạo từng link lẻ, hoặc dùng hàm nối chuỗi trong Google Sheets để cả team dùng chung một chuẩn đặt tên duy nhất — tuyệt đối tránh việc bạn A viết <code>Facebook</code> (hoa chữ F), bạn B viết <code>fb</code> khiến báo cáo GA4 tách làm hai dòng khác nhau.</p>
 
-      <h2>4. Đừng quên bật lưu trường UTM ẩn trên Form Landing Page</h2>
+      <h2 id="muc-4">4. Đừng quên bật lưu trường UTM ẩn trên Form Landing Page</h2>
       <p>Nếu Landing Page của bạn có form đăng ký để lại số điện thoại, hãy bật tính năng tự động thu tham số UTM vào các trường ẩn (Hidden Fields) của form (các nền tảng như LadiPage đều hỗ trợ sẵn). Nhờ vậy, khi khách điền số đổ về Google Sheets của Sales, ngay bên cạnh số điện thoại của khách sẽ hiện luôn tên mẫu quảng cáo đã mang họ về, giúp đối chiếu doanh thu thật chuẩn xác 100%.</p>
 
-      <h2>5. Ba lỗi đặt UTM hay gặp khiến báo cáo GA4 bị gãy số</h2>
+      <h2 id="muc-5">5. Ba lỗi đặt UTM hay gặp khiến báo cáo GA4 bị gãy số</h2>
       <p>Khi mới dùng UTM, có ba lỗi bạn cần tuyệt đối tránh: thứ nhất là <strong>gắn UTM cho các link nội bộ</strong> chuyển từ trang này sang trang khác ngay trong cùng website của bạn (sẽ làm đè mất nguồn gốc ban đầu từ Google hoặc Facebook); thứ hai là dùng khoảng trắng và tiếng Việt có dấu khiến đường link bị mã hóa ký tự lạ; và thứ ba là đặt sai chuẩn chữ hoa/chữ thường giữa các thành viên trong nhóm.</p>
 
       <p class="source-note">Tham chiếu chính thức: Google Analytics Help (Campaigns and Traffic Sources) quy định <code>utm_source</code>, <code>utm_medium</code> và <code>utm_campaign</code> là các tham số chuẩn để phân loại nguồn phiên truy cập trong GA4.</p>
@@ -120,6 +159,14 @@
         </ul>
       </section>
     </article>
+
+    <aside class="author-box" aria-label="Thông tin tác giả">
+      <img src="../portrait.png" width="56" height="56" alt="Ảnh chân dung Phong Phạm" loading="lazy">
+      <div>
+        <div class="author-name">Phong Phạm &bull; Digital &amp; Performance Marketing</div>
+        <p>Hơn 3 năm thực chiến lập kế hoạch, định hướng nội dung và quản lý hơn 2,5 tỷ VNĐ ngân sách quảng cáo đa kênh tại TP. Hồ Chí Minh. Xem <a href="../">hồ sơ năng lực</a> hoặc <a href="../privacy.html">quy chuẩn biên tập</a>.</p>
+      </div>
+    </aside>
 
     <section class="article-cta">
       <div><h3>Xem chứng chỉ &amp; năng lực đo lường GA4</h3><p>Tham khảo hồ sơ chuyên môn và các chứng chỉ đã hoàn thành trên Portfolio.</p></div>

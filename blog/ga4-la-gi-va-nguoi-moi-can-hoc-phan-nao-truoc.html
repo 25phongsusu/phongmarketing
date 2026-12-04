@@ -33,14 +33,42 @@
         "inLanguage": "vi",
         "image": "https://phongpham-marketing.online/blog/images/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.webp",
         "mainEntityOfPage": "https://phongpham-marketing.online/blog/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html",
-        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" }
+        "author": {
+          "@type": "Person",
+          "@id": "https://phongpham-marketing.online/#person",
+          "name": "Phong Phạm",
+          "url": "https://phongpham-marketing.online/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Phong Phạm Marketing",
+          "url": "https://phongpham-marketing.online/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://phongpham-marketing.online/portrait.png"
+          }
+        }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://phongpham-marketing.online/blog/" },
-          { "@type": "ListItem", "position": 3, "name": "GA4 cho người mới" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Portfolio",
+            "item": "https://phongpham-marketing.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://phongpham-marketing.online/blog/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "GA4 cho người mới"
+          }
         ]
       }
     ]
@@ -59,7 +87,7 @@
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / GA4 cho người mới</div>
     <span class="article-tag">Pillar 05 &bull; Đo lường &amp; Sales</span>
     <h1>Google Analytics 4 (GA4) dùng để làm gì và người mới nên xem phần nào trước?</h1>
-    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: 03/12/2026 &bull; Dành cho: Intern &amp; Người mới</div>
+    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: <time datetime="2026-12-03">03/12/2026</time> &bull; Dành cho: Intern &amp; Người mới</div>
     <figure class="article-cover">
       <img src="images/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.webp" width="1200" height="630" alt="3 màn hình báo cáo GA4 người mới cần xem trước" loading="eager">
     </figure>
@@ -73,15 +101,25 @@
       </ul>
     </aside>
 
+        <nav class="toc-box" aria-label="Mục lục bài viết">
+      <div class="toc-title">Nội dung chính trong bài</div>
+      <ol>
+        <li><a href="#muc-1">1. GA4 là gì và khác gì với công cụ báo cáo của Facebook/TikTok?</a></li>
+        <li><a href="#muc-2">2. Ba báo cáo người mới cần xem thành thạo trước</a></li>
+        <li><a href="#muc-3">3. Bốn chỉ số đơn giản giúp bạn phát hiện trang web đang gặp lỗi</a></li>
+        <li><a href="#muc-4">4. Đừng quên gắn thêm tham số UTM để GA4 phân biệt rõ từng mẫu quảng cáo</a></li>
+      </ol>
+    </nav>
+
     <article class="prose">
       <p>Mỗi khi doanh nghiệp có website hoặc Landing Page bán hàng, phần lớn tin tuyển dụng đều nhắc đến Google Analytics 4 (GA4). Nhiều bạn mới mở tài khoản GA4 lên thấy hàng loạt biểu đồ, thuật ngữ tiếng Anh như Sessions, Engaged Sessions, Events, Conversions rồi vội đóng tab vì thấy quá phức tạp.</p>
       <p>Thực ra, người mới làm Marketing không cần học hết mọi tính năng của GA4 trong tuần đầu. Bạn chỉ cần nắm đúng chức năng cốt lõi của công cụ này và xem thạo <strong>3 nhóm báo cáo nền tảng</strong> để trả lời được tiền quảng cáo hay bài viết đang kéo khách đi đâu.</p>
 
-      <h2>1. GA4 là gì và khác gì với công cụ báo cáo của Facebook/TikTok?</h2>
+      <h2 id="muc-1">1. GA4 là gì và khác gì với công cụ báo cáo của Facebook/TikTok?</h2>
       <p><strong>Google Analytics 4 (GA4)</strong> là công cụ đo lường miễn phí của Google gắn lên website/Landing Page để ghi nhận toàn bộ hành vi của khách truy cập: họ đến từ nguồn nào (Google tìm kiếm tự nhiên, quảng cáo Facebook, TikTok hay gõ thẳng tên miền), họ xem trang nào lâu nhất, đọc đến đâu và có bấm nút đặt hàng/gửi form hay không.</p>
       <p>Điểm quan trọng nhất khiến GA4 không thể thay thế bằng báo cáo trong Meta Ads là <strong>tính khách quan trên toàn website</strong>: khi chạy nhiều kênh cùng lúc, GA4 giúp bạn đối chiếu chéo xem lượng người vào thật trên web có khớp với số lượt nhấp mà trình quản lý quảng cáo báo về hay không.</p>
 
-      <h2>2. Ba báo cáo người mới cần xem thành thạo trước</h2>
+      <h2 id="muc-2">2. Ba báo cáo người mới cần xem thành thạo trước</h2>
       <div class="table-wrap">
         <table>
           <thead>
@@ -95,7 +133,7 @@
         </table>
       </div>
 
-      <h2>3. Bốn chỉ số đơn giản giúp bạn phát hiện trang web đang gặp lỗi</h2>
+      <h2 id="muc-3">3. Bốn chỉ số đơn giản giúp bạn phát hiện trang web đang gặp lỗi</h2>
       <ul>
         <li><strong>Users &amp; Sessions (Người dùng &amp; Phiên truy cập):</strong> Biết được lưu lượng khách vào web tăng hay giảm theo tuần.</li>
         <li><strong>Engagement rate (Tỷ lệ tương tác):</strong> Tỷ lệ phiên có tương tác (khách ở lại trên 10 giây, có hành động chuyển đổi hoặc xem từ 2 trang trở lên). Nếu tỷ lệ này xuống quá thấp ở một nguồn quảng cáo, có thể nội dung quảng cáo và trang đích đang lệch nhau.</li>
@@ -103,7 +141,7 @@
         <li><strong>Key events (Sự kiện chuyển đổi chính):</strong> Con số quan trọng nhất để đo tỷ lệ chuyển đổi (Conversion Rate = Số lần hoàn thành form / Tổng số phiên vào trang đích).</li>
       </ul>
 
-      <h2>4. Đừng quên gắn thêm tham số UTM để GA4 phân biệt rõ từng mẫu quảng cáo</h2>
+      <h2 id="muc-4">4. Đừng quên gắn thêm tham số UTM để GA4 phân biệt rõ từng mẫu quảng cáo</h2>
       <p>Nếu bạn chạy quảng cáo Facebook trỏ link về website mà không gắn thêm tham số <strong>UTM</strong> (như <code>?utm_source=facebook&amp;utm_medium=cpc&amp;utm_campaign=khuyen_mai_t12</code>), GA4 thường chỉ gom chung vào nhóm "Paid Social" hoặc thậm chí lẫn sang "Referral". Việc tập thói quen gắn UTM cho mọi đường link chạy quảng cáo giúp bạn mở báo cáo <em>Traffic Acquisition</em> trong GA4 là thấy rành mạch từng chiến dịch, từng mẫu bài viết kéo được bao nhiêu lượt xem thật và bao nhiêu đơn điền form.</p>
 
       <p class="source-note">Tham chiếu chính thức: Theo tài liệu Google Analytics Help về GA4 Metrics &amp; Engagement, "Engaged sessions" được tính khi phiên kéo dài hơn 10 giây, có ít nhất 1 Key Event hoặc xem từ 2 trang/màn hình trở lên.</p>
@@ -117,6 +155,14 @@
         </ul>
       </section>
     </article>
+
+    <aside class="author-box" aria-label="Thông tin tác giả">
+      <img src="../portrait.png" width="56" height="56" alt="Ảnh chân dung Phong Phạm" loading="lazy">
+      <div>
+        <div class="author-name">Phong Phạm &bull; Digital &amp; Performance Marketing</div>
+        <p>Hơn 3 năm thực chiến lập kế hoạch, định hướng nội dung và quản lý hơn 2,5 tỷ VNĐ ngân sách quảng cáo đa kênh tại TP. Hồ Chí Minh. Xem <a href="../">hồ sơ năng lực</a> hoặc <a href="../privacy.html">quy chuẩn biên tập</a>.</p>
+      </div>
+    </aside>
 
     <section class="article-cta">
       <div><h3>Xem chứng chỉ Google Analytics của tôi</h3><p>Tham khảo chứng chỉ GA4 và năng lực đo lường trên Portfolio chính.</p></div>
