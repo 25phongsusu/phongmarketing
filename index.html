@@ -619,6 +619,17 @@
     .proof-col p { font-size: 0.88rem; line-height: 1.5; color: var(--muted); margin: 0; }
     .proof-col a { font: 700 0.78rem/1 var(--mono); color: var(--accent); text-decoration: none; margin-top: 4px; display: inline-block; }
     .proof-col a:hover { text-decoration: underline; }
+    .martech-stack-bar {
+      margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--line);
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px;
+    }
+    .martech-group span {
+      display: block; font: 700 0.7rem/1.3 var(--mono); color: var(--accent);
+      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 4px;
+    }
+    .martech-group p {
+      margin: 0; font-size: 0.86rem; color: var(--ink); line-height: 1.5;
+    }
     @media (max-width: 860px) {
       .proof-strip-grid { grid-template-columns: 1fr; }
       .proof-col { padding-inline: 0; border-right: none !important; }
@@ -1041,11 +1052,11 @@
 
       <nav class="desktop-nav" aria-label="Điều hướng chính">
         <a href="#hr-summary">Tóm tắt</a>
-        <a href="#marketing-planning">Cách làm</a>
         <a href="#capabilities">Kỹ năng</a>
         <a href="#case-studies">Case Study</a>
         <a href="#real-data">Số liệu thật</a>
         <a href="blog/">Blog</a>
+        <a href="tools.html">MarTech Tools</a>
         <a href="#certifications">Chứng chỉ</a>
       </nav>
 
@@ -1066,6 +1077,7 @@
     <a href="#case-studies">Case Study</a>
     <a href="#real-data">Số liệu thật</a>
     <a href="blog/">Blog</a>
+    <a href="tools.html">MarTech Tools</a>
     <a href="#certifications">Chứng chỉ</a>
     <a href="#contact" class="accent">Liên hệ phỏng vấn &rarr;</a>
   </nav>
@@ -1322,26 +1334,44 @@
           </article>
         </div>
 
-        <div class="proof-strip reveal" aria-label="Sản phẩm tự triển khai thực tế">
+        <div class="proof-strip reveal" aria-label="MarTech Stack và sản phẩm tự triển khai">
           <div class="proof-strip-head">
-            <span class="eyebrow" style="margin: 0;">Sản phẩm tự triển khai thực tế trên website này</span>
-            <span style="font: 600 0.78rem/1.3 var(--mono); color: var(--muted);">Minh chứng trực tiếp cho năng lực SEO, GEO &amp; Automation</span>
+            <span class="eyebrow" style="margin: 0;">MarTech Stack &amp; Sản phẩm tự triển khai thực tế</span>
+            <span style="font: 600 0.78rem/1.3 var(--mono); color: var(--muted);">Ứng dụng công nghệ vào vận hành Marketing &amp; tự động hóa</span>
           </div>
           <div class="proof-strip-grid">
             <div class="proof-col">
-              <h4>Hệ thống Blog SEO &amp; GEO (21+ bài)</h4>
-              <p>Tự xây Topic Cluster 5 Pillar, sơ đồ WebP, Schema <code>BlogPosting</code>, <code>sitemap.xml</code> và <code>llms.txt</code>.</p>
+              <h4>Hệ thống Blog SEO &amp; GEO (24+ bài)</h4>
+              <p>Tự xây Topic Cluster 6 Pillar (gồm mảng MarTech &amp; Automation), sơ đồ WebP, Schema <code>BlogPosting</code>, <code>sitemap.xml</code> và <code>llms.txt</code>.</p>
               <a href="blog/">Xem chuyên mục Blog &rarr;</a>
             </div>
             <div class="proof-col">
-              <h4>Công cụ tính Break-even ROAS &amp; CPA</h4>
-              <p>Tiện ích tính nhanh ROAS hòa vốn, CPA và CPL tối đa dựa trên biên lãi gộp và tỷ lệ chốt.</p>
-              <a href="blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html">Mở công cụ tính &rarr;</a>
+              <h4>Bộ công cụ MarTech tương tác</h4>
+              <p>Tự xây trình tạo Link UTM sạch cho team (tự chuẩn hóa tiếng Việt) và máy tính Break-even ROAS / CPA dùng thử ngay trên web.</p>
+              <a href="tools.html">Mở bộ công cụ MarTech &rarr;</a>
             </div>
             <div class="proof-col">
               <h4>Pipeline tự động hóa xuất bản</h4>
-              <p>Thiết lập workflow Python + GitHub Actions tự động đăng bài hẹn lịch, cập nhật sitemap và chỉ mục AI.</p>
-              <a href="privacy.html">Xem quy chuẩn biên tập &rarr;</a>
+              <p>Thiết lập workflow Python + GitHub Actions tự động đăng bài hẹn lịch, cập nhật sitemap và chỉ mục AI không cần thao tác tay.</p>
+              <a href="blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html">Đọc bài MarTech thực chiến &rarr;</a>
+            </div>
+          </div>
+          <div class="martech-stack-bar">
+            <div class="martech-group">
+              <span>Kênh &amp; Phân phối</span>
+              <p>Meta Ads, TikTok Ads, Google Search (Cơ bản), SEO &amp; GEO</p>
+            </div>
+            <div class="martech-group">
+              <span>Trang đích &amp; Sáng tạo</span>
+              <p>LadiPage, CapCut, Canva, AI hỗ trợ Brief &amp; Biến thể</p>
+            </div>
+            <div class="martech-group">
+              <span>Đo lường (Cơ bản) &amp; Dữ liệu</span>
+              <p>GA4 (Cơ bản), Meta Pixel, UTM chuẩn hóa, Google Sheets</p>
+            </div>
+            <div class="martech-group">
+              <span>Vận hành &amp; Automation</span>
+              <p>Form-to-Sheet / Lead Alert, Python, GitHub Actions</p>
             </div>
           </div>
         </div>
@@ -1840,6 +1870,7 @@
       <span>Phong Phạm &bull; Nhân sự Digital &amp; Performance Marketing</span>
       <span>TP. Hồ Chí Minh</span>
       <a href="blog/" style="text-decoration: underline; text-underline-offset: 4px; color: var(--ink);">Blog kiến thức</a>
+      <a href="tools.html" style="text-decoration: underline; text-underline-offset: 4px; color: var(--ink);">MarTech Tools</a>
       <a href="privacy.html" style="text-decoration: underline; text-underline-offset: 4px; color: var(--ink);">Chính sách bảo mật &amp; Biên tập</a>
       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=phongpdt.work@gmail.com&su=Trao%20đổi%20về%20cơ%20hội%20hợp%20tác%20Marketing" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 4px; color: var(--ink);">
         phongpdt.work@gmail.com

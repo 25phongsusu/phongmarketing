@@ -24,6 +24,10 @@
 - Kết quả nổi bật khác: Thử nghiệm ma trận 12 kịch bản video ngắn giúp doanh thu tháng tăng 150% (Dịch vụ Ô tô); Tái cấu trúc thông điệp 4C đạt ROAS 3.5x và giảm tỷ lệ chi phí/doanh thu từ 32% xuống 22% (Thời trang bán lẻ); Chuẩn hóa lọc form và bàn giao Sales giảm 35% chi phí mỗi lịch hẹn (Thẩm mỹ & Spa).
 
 ## Blog & Chia sẻ kiến thức (Kênh chính)
+- Bộ công cụ MarTech tương tác (UTM Builder & Break-even ROAS Calculator): https://phongpham-marketing.online/tools.html
+- MarTech là gì? Người làm Marketing cần biết những công cụ nào để làm việc nhàn hơn?: https://phongpham-marketing.online/blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html
+- Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút: https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html
+- Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng: https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html
 - Trang tổng hợp Blog chia sẻ kiến thức Marketing (5 Pillar cho Intern Marketing & Chủ SME): https://phongpham-marketing.online/blog/
 - Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy: https://phongpham-marketing.online/blog/lap-ke-hoach-marketing-1-trang-giay.html
 
