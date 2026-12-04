@@ -75,7 +75,8 @@
           "Meta Ads",
           "TikTok Ads",
           "Google Ads (Cơ bản)",
-          "Google Analytics 4 (GA4)",
+          "SEO &amp; GEO (Nội dung tìm kiếm tự nhiên)",
+          "Google Analytics 4 (GA4 - Cơ bản)",
           "Phối hợp dữ liệu Marketing & Sales"
         ],
         "hasCredential": [
@@ -618,6 +619,30 @@
       padding-top: 12px; border-top: 1px dashed var(--line); display: flex; align-items: center; justify-content: space-between;
       font: 650 0.78rem/1.2 var(--mono); color: var(--accent); gap: 12px; flex-wrap: wrap;
     }
+    .proof-strip {
+      margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line);
+    }
+    .proof-strip-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px;
+    }
+    .proof-strip-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    }
+    .proof-col {
+      padding: 18px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    }
+    .proof-col:first-child { padding-left: 0; }
+    .proof-col:last-child { padding-right: 0; }
+    .proof-col:not(:last-child) { border-right: 1px solid var(--line); }
+    .proof-col h4 { font: 750 1rem/1.3 var(--display); margin: 0; color: var(--ink); }
+    .proof-col p { font-size: 0.88rem; line-height: 1.5; color: var(--muted); margin: 0; }
+    .proof-col a { font: 700 0.78rem/1 var(--mono); color: var(--accent); text-decoration: none; margin-top: 4px; display: inline-block; }
+    .proof-col a:hover { text-decoration: underline; }
+    @media (max-width: 860px) {
+      .proof-strip-grid { grid-template-columns: 1fr; }
+      .proof-col { padding-inline: 0; border-right: none !important; }
+      .proof-col:not(:last-child) { border-bottom: 1px solid var(--line); }
+    }
 
     /* 06 CASE STUDIES (SWISS EDITORIAL SPLIT) */
     .car-block {
@@ -1068,9 +1093,9 @@
     <section class="hero" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Phong Phạm &bull; Digital &amp; Performance Marketing &bull; TP. Hồ Chí Minh</p>
-        <h1 id="hero-title">Chuyên viên Performance &amp; Digital Marketing: Lập kế hoạch, định hướng nội dung và tối ưu <span class="accent">doanh thu thật</span>.</h1>
+        <h1 id="hero-title">Chuyên viên Digital &amp; Performance Marketing: Tăng trưởng đa kênh, tối ưu chuyển đổi và <span class="accent">doanh thu thật</span>.</h1>
         <p class="hero-lead">
-          Tôi là Phong Phạm, nhân sự Digital &amp; Performance Marketing tại TP.HCM với 3+ năm trực tiếp quản lý trên 2,5 tỷ đồng ngân sách qua 15+ dự án đa ngành. Thế mạnh của tôi là lập kế hoạch, định hướng nội dung, chạy Meta, TikTok, Google Ads (cơ bản) và tối ưu theo doanh thu thật.
+          Tôi là Phong Phạm (3+ năm kinh nghiệm, từng quản lý 2,5+ tỷ đồng qua 15+ dự án tại TP.HCM). Tôi kết hợp quảng cáo trả phí (Meta, TikTok, Google Ads cơ bản) với nền tảng SEO/GEO, tối ưu trang đích (CRO), đo lường cơ bản và quy trình phối hợp Sales để tăng trưởng bền vững thay vì phụ thuộc 100% vào tiền Ads.
         </p>
 
         <div class="hero-meta-bar">
@@ -1114,27 +1139,27 @@
 
           <div class="hr-grid">
             <div class="hr-item">
-              <div class="hr-label">01. Hoạch định</div>
-              <div class="hr-val">Chiến lược STP &amp; 4P/4C</div>
-              <p class="hr-sub">Chốt tệp khách mục tiêu, cơ cấu gói bán và ngân sách trước khi chạy.</p>
+              <div class="hr-label">01. Tăng trưởng đa kênh</div>
+              <div class="hr-val">Paid Ads &amp; Nền tảng SEO/GEO</div>
+              <p class="hr-sub">Kết hợp Meta, TikTok, Google Search cơ bản với cấu trúc nội dung tìm kiếm tự nhiên.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">02. Nội dung &amp; CRO</div>
-              <div class="hr-val">Creative Brief &amp; Landing Page</div>
-              <p class="hr-sub">Viết đề bài sản xuất theo số liệu; tự quay dựng hoặc làm LadiPage test nhanh.</p>
+              <div class="hr-label">02. Chuyển đổi &amp; Trang đích</div>
+              <div class="hr-val">CRO, Creative Brief &amp; LadiPage</div>
+              <p class="hr-sub">Định hướng nội dung theo số liệu và tối ưu bố cục di động, biểu mẫu lọc nhu cầu.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">03. Vận hành Ads</div>
-              <div class="hr-val">Meta, TikTok &amp; Google Ads (Cơ bản)</div>
-              <p class="hr-sub">Chạy chuyển đổi đa kênh và đọc hành vi sau nhấp trên GA4.</p>
+              <div class="hr-label">03. Ngân sách &amp; Đo lường</div>
+              <div class="hr-val">STP/4P/4C &amp; GA4 (Cơ bản)</div>
+              <p class="hr-sub">Tính ROAS hòa vốn, gắn UTM/Pixel cơ bản và đọc báo cáo phễu chuyển đổi.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">04. Phối hợp Sales</div>
-              <div class="hr-val">Đối soát Lead &amp; Doanh thu</div>
-              <p class="hr-sub">Kiểm tra chất lượng khách hàng đổ về và tỷ lệ chốt đơn thực tế.</p>
+              <div class="hr-label">04. Vận hành &amp; Giữ chân</div>
+              <div class="hr-val">Lead Flow, Sales &amp; Automation</div>
+              <p class="hr-sub">Đồng bộ lead nhanh về Sales, retargeting khách cũ và tự động hóa nội dung.</p>
             </div>
           </div>
 
@@ -1253,7 +1278,7 @@
         <header class="section-heading reveal">
           <p class="eyebrow">Kỹ năng chuyên môn</p>
           <h2>Năng lực của một nhân sự Digital &amp; Performance Marketing</h2>
-          <p>Trọng tâm là lập kế hoạch, định hướng nội dung chuyển đổi và quản trị ngân sách quảng cáo gắn với doanh thu.</p>
+          <p>Kết nối giữa kênh trả phí (Paid), kênh tìm kiếm tự nhiên (SEO/GEO), tối ưu trang đích (CRO) và dữ liệu bán hàng thực tế.</p>
         </header>
 
         <div class="capabilities-grid reveal">
@@ -1261,26 +1286,26 @@
           <article class="cap-card">
             <div>
               <div class="cap-header">
-                <span class="cap-num">01 / Hoạch định chiến lược</span>
+                <span class="cap-num">01 / Tăng trưởng đa kênh (Paid + Owned)</span>
               </div>
-              <h3>Lập kế hoạch theo STP &amp; 4C</h3>
+              <h3>Quản trị Ads đa kênh kết hợp nền tảng SEO &amp; GEO</h3>
               
               <ul class="cap-list">
-                <li>Khảo sát đối thủ và phân khúc khách hàng mục tiêu theo mô hình STP.</li>
-                <li>Xây dựng thông điệp bán hàng theo góc nhìn người mua (4C).</li>
-                <li>Dự trù ngân sách theo phễu, kiểm soát điểm hòa vốn và báo cáo tuần.</li>
+                <li>Vận hành chuyển đổi Meta Ads, TikTok Ads (khách mới &amp; retargeting) và Google Search cơ bản.</li>
+                <li>Xây dựng cấu trúc nội dung chuẩn SEO/GEO (Topic Cluster, Schema, <code>llms.txt</code>) giúp tăng trưởng tìm kiếm tự nhiên.</li>
+                <li>Giảm dần lệ thuộc 100% vào tiền quảng cáo bằng hệ thống bài viết giải đáp nhu cầu thật.</li>
               </ul>
 
               <div class="stack-tags">
-                <span class="stack-tag">STP</span>
-                <span class="stack-tag">4P / 4C</span>
-                <span class="stack-tag">Phân bổ ngân sách</span>
-                <span class="stack-tag">Báo cáo hiệu suất</span>
+                <span class="stack-tag">Meta &amp; TikTok Ads</span>
+                <span class="stack-tag">Google Ads (Cơ bản)</span>
+                <span class="stack-tag">SEO / GEO</span>
+                <span class="stack-tag">Topic Cluster</span>
               </div>
             </div>
             <div class="cap-highlight">
               <span>Giá trị mang lại</span>
-              <span>Đi đúng tệp &bull; Minh bạch ngân sách</span>
+              <span>Cân bằng Paid &amp; Organic &bull; Giảm lệ thuộc Ads</span>
             </div>
           </article>
 
@@ -1288,26 +1313,26 @@
           <article class="cap-card">
             <div>
               <div class="cap-header">
-                <span class="cap-num">02 / Creative &amp; Trang đích</span>
+                <span class="cap-num">02 / Chuyển đổi &amp; Trải nghiệm (CRO)</span>
               </div>
-              <h3>Định hướng Creative &amp; Tối ưu chuyển đổi (CRO)</h3>
+              <h3>Định hướng Creative &amp; Tối ưu trang đích</h3>
               
               <ul class="cap-list">
-                <li>Viết Creative Brief cho đội nội dung, dựng phim và triển khai A/B Testing.</li>
-                <li>Đọc chỉ số giữ chân 3s đầu, CTR để tối ưu bố cục Landing Page theo AIDA.</li>
-                <li>Có thể tự dựng video ngắn (CapCut, Premiere) và LadiPage mẫu khi cần test nhanh.</li>
+                <li>Viết Creative Brief cho đội Content/Design dựa trên chỉ số giữ chân 3 giây đầu và phản hồi khách thật.</li>
+                <li>Tối ưu Landing Page theo hành vi di động: thông điệp khớp quảng cáo, bảng giá minh bạch, biểu mẫu lọc khách.</li>
+                <li>Tự quay dựng video ngắn (CapCut, Premiere) và dựng LadiPage mẫu khi cần kiểm thử nhanh.</li>
               </ul>
 
               <div class="stack-tags">
+                <span class="stack-tag">CRO Landing Page</span>
                 <span class="stack-tag">Creative Brief</span>
                 <span class="stack-tag">A/B Testing</span>
-                <span class="stack-tag">Tối ưu trang đích</span>
                 <span class="stack-tag">CapCut / LadiPage</span>
               </div>
             </div>
             <div class="cap-highlight">
               <span>Giá trị mang lại</span>
-              <span>Nội dung bám sát số liệu &bull; Test nhanh</span>
+              <span>Tăng tỷ lệ chuyển đổi trên cùng lượng traffic</span>
             </div>
           </article>
 
@@ -1315,26 +1340,25 @@
           <article class="cap-card">
             <div>
               <div class="cap-header">
-                <span class="cap-num">03 / Quảng cáo đa kênh</span>
+                <span class="cap-num">03 / Chiến lược &amp; Đo lường cơ bản</span>
               </div>
-              <h3>Quản trị Meta Ads, TikTok Ads &amp; Google Ads (Cơ bản)</h3>
+              <h3>Hoạch định STP, 4P/4C &amp; Kiểm soát Unit Economics</h3>
               
               <ul class="cap-list">
-                <li>Vận hành chiến dịch chuyển đổi trên Meta Ads, TikTok Ads (khách mới &amp; retargeting).</li>
-                <li>Thiết lập Google Search Ads cơ bản cho nhóm từ khóa tìm kiếm trực tiếp.</li>
-                <li>Cài đặt và đọc báo cáo Google Analytics 4 (GA4) để đánh giá hành vi sau nhấp.</li>
+                <li>Khảo sát đối thủ, chọn tệp khách mục tiêu theo STP và thiết kế gói bán/combo theo góc nhìn người mua (4C).</li>
+                <li>Tính ngưỡng CPA mục tiêu và ROAS hòa vốn theo biên lãi gộp trước khi đổ ngân sách lớn.</li>
+                <li>Gắn UTM, Pixel cơ bản và đọc báo cáo GA4 (mức cơ bản) để phát hiện điểm nghẽn từng tầng phễu.</li>
               </ul>
 
               <div class="stack-tags">
-                <span class="stack-tag">Meta Ads</span>
-                <span class="stack-tag">TikTok Ads</span>
-                <span class="stack-tag">Google Ads (Cơ bản)</span>
-                <span class="stack-tag">GA4</span>
+                <span class="stack-tag">STP &amp; 4P / 4C</span>
+                <span class="stack-tag">Unit Economics</span>
+                <span class="stack-tag">GA4 &amp; UTM (Cơ bản)</span>
               </div>
             </div>
             <div class="cap-highlight">
               <span>Giá trị mang lại</span>
-              <span>Kiểm soát CAC &bull; Giữ ổn định ROAS</span>
+              <span>Đi đúng tệp &bull; Kiểm soát ngưỡng hòa vốn</span>
             </div>
           </article>
 
@@ -1342,27 +1366,51 @@
           <article class="cap-card">
             <div>
               <div class="cap-header">
-                <span class="cap-num">04 / Phối hợp liên phòng ban (Hỗ trợ)</span>
+                <span class="cap-num">04 / Vận hành Lead &amp; Automation</span>
               </div>
-              <h3>Đồng bộ dữ liệu Marketing &amp; Kinh doanh</h3>
+              <h3>Đồng bộ Sales, Giữ chân &amp; Tự động hóa quy trình</h3>
               
               <ul class="cap-list">
-                <li>Đối soát định kỳ với Sales để lọc tỷ lệ Lead chất lượng và lý do khách từ chối.</li>
-                <li>Gắn tracking chuyển đổi (Meta CAPI, Pixel) để hạn chế thất thoát dữ liệu đơn hàng.</li>
-                <li>Hỗ trợ đồng bộ Lead từ form quảng cáo về Google Sheets hoặc CRM để tư vấn kịp thời.</li>
+                <li>Đối soát định kỳ với Sales để lọc tỷ lệ Lead chất lượng, lý do khách từ chối và điều chỉnh thông điệp kịp thời.</li>
+                <li>Kết nối đồng bộ Lead từ form về Google Sheets / thông báo tức thì giúp Sales gọi lại trong 5 phút đầu.</li>
+                <li>Ứng dụng tự động hóa (Python, GitHub Actions) vào quản trị lịch xuất bản nội dung và báo cáo định kỳ.</li>
               </ul>
 
               <div class="stack-tags">
                 <span class="stack-tag">Đối soát Sales / CRM</span>
-                <span class="stack-tag">Đo lường chuyển đổi</span>
-                <span class="stack-tag">Đồng bộ Lead</span>
+                <span class="stack-tag">Remarketing giữ chân</span>
+                <span class="stack-tag">Automation</span>
               </div>
             </div>
             <div class="cap-highlight">
               <span>Giá trị mang lại</span>
-              <span>Khớp số liệu &bull; Giảm rớt khách hàng</span>
+              <span>Giảm rớt khách &bull; Tiết kiệm giờ vận hành</span>
             </div>
           </article>
+        </div>
+
+        <div class="proof-strip reveal" aria-label="Sản phẩm tự triển khai thực tế">
+          <div class="proof-strip-head">
+            <span class="eyebrow" style="margin: 0;">Hệ thống Digital tự xây (Proof of Work)</span>
+            <span style="font: 600 0.78rem/1.3 var(--mono); color: var(--muted);">Chứng minh năng lực SEO, GEO &amp; Automation ngay trên website này</span>
+          </div>
+          <div class="proof-strip-grid">
+            <div class="proof-col">
+              <h4>Blog SEO &amp; GEO (21+ bài)</h4>
+              <p>Tự thiết kế cấu trúc Topic Cluster 5 Pillar, sơ đồ WebP, Schema <code>BlogPosting</code>, <code>sitemap.xml</code> và <code>llms.txt</code>.</p>
+              <a href="blog/">Khám phá Blog &rarr;</a>
+            </div>
+            <div class="proof-col">
+              <h4>Máy tính ROAS &amp; CPA hòa vốn</h4>
+              <p>Tự xây công cụ tính nhanh ROAS hòa vốn, CPA và CPL tối đa cho chủ SME &amp; Marketer kiểm tra trước khi chạy Ads.</p>
+              <a href="blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html">Dùng thử công cụ &rarr;</a>
+            </div>
+            <div class="proof-col">
+              <h4>Tự động hóa xuất bản nội dung</h4>
+              <p>Xây pipeline Python + GitHub Actions tự động hẹn lịch đăng bài, cập nhật index, sitemap và file AI discovery.</p>
+              <a href="privacy.html">Xem quy chuẩn biên tập &rarr;</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
