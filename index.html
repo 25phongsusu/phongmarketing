@@ -532,34 +532,36 @@
     }
     .unified-framework-grid {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px; margin-top: 28px;
+      gap: 0; margin-top: 28px; border-top: 1px solid var(--line);
     }
     @media (min-width: 1120px) {
       .unified-framework-grid {
         grid-template-columns: repeat(5, 1fr);
       }
+      .unified-step-card:not(:last-child) {
+        border-right: 1px solid var(--line);
+      }
     }
     .unified-step-card {
-      background: var(--paper-card); border: 1px solid var(--line); border-radius: var(--radius-md);
-      padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
-      transition: transform .25s ease, border-color .25s ease;
+      border-bottom: 1px solid var(--line);
+      padding: 20px 18px; display: flex; flex-direction: column; justify-content: space-between;
+      transition: background-color .2s ease;
     }
     .unified-step-card:hover {
-      transform: translateY(-4px); border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.015);
     }
     .unified-step-num {
-      font: 700 0.74rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
-      letter-spacing: 0.1em; margin-bottom: 10px;
+      font: 700 0.72rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
+      letter-spacing: 0.1em; margin-bottom: 8px;
     }
     .unified-step-card h3 {
-      font: 750 1.1rem/1.25 var(--display); margin-bottom: 10px; color: var(--ink);
+      font: 750 1.05rem/1.25 var(--display); margin-bottom: 8px; color: var(--ink);
     }
     .unified-step-desc {
-      font-size: 0.9rem; color: var(--muted); line-height: 1.55; margin-bottom: 18px; flex-grow: 1;
+      font-size: 0.89rem; color: var(--muted); line-height: 1.52; margin-bottom: 14px; flex-grow: 1;
     }
     .unified-output-chip {
-      padding: 8px 12px; border-radius: var(--radius-sm); background: var(--paper-deep);
-      border-left: 3px solid var(--accent); font: 700 0.72rem/1.3 var(--mono); color: var(--accent);
+      padding-top: 8px; border-top: 1px dashed var(--line); font: 650 0.72rem/1.3 var(--mono); color: var(--accent);
       letter-spacing: 0.04em; text-transform: uppercase;
     }
 
@@ -1106,36 +1108,33 @@
             <span style="font-family: var(--mono); font-size: 0.75rem; color: var(--muted); font-weight: 600;">Dành cho tuyển dụng nhân sự Marketing &amp; Trưởng bộ phận</span>
           </div>
           
-          <h2 style="font: 800 clamp(1.6rem, 2.5vw, 2.2rem)/1.2 var(--display); letter-spacing: -0.03em; margin-bottom: 8px;">
+          <h2 style="font: 800 clamp(1.6rem, 2.5vw, 2.2rem)/1.2 var(--display); letter-spacing: -0.03em; margin-bottom: 18px;">
             Bốn đầu việc tôi đảm nhận trong đội ngũ Marketing
           </h2>
-          <p style="color: var(--muted); font-size: 0.95rem; margin: 0 0 20px 0;">
-            Các phần việc chính tôi trực tiếp phụ trách và phối hợp cùng các bộ phận liên quan:
-          </p>
 
           <div class="hr-grid">
             <div class="hr-item">
-              <div class="hr-label">01. Hoạch định &amp; Ngân sách</div>
+              <div class="hr-label">01. Hoạch định</div>
               <div class="hr-val">Chiến lược STP &amp; 4P/4C</div>
-              <p class="hr-sub">Nghiên cứu đối thủ, chọn tệp khách mục tiêu, cơ cấu gói bán và phân bổ ngân sách theo từng giai đoạn của phễu mua hàng.</p>
+              <p class="hr-sub">Chốt tệp khách mục tiêu, cơ cấu gói bán và ngân sách trước khi chạy.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">02. Định hướng Creative</div>
-              <div class="hr-val">Brief nội dung &amp; Tối ưu trang đích</div>
-              <p class="hr-sub">Lên đề bài sáng tạo cho đội Content/Design/Video dựa trên số liệu thật. Khi cần thử nghiệm nhanh, tôi có thể tự dựng video và trang đích.</p>
+              <div class="hr-label">02. Nội dung &amp; CRO</div>
+              <div class="hr-val">Creative Brief &amp; Landing Page</div>
+              <p class="hr-sub">Viết đề bài sản xuất theo số liệu; tự quay dựng hoặc làm LadiPage test nhanh.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">03. Vận hành Ads đa kênh</div>
+              <div class="hr-label">03. Vận hành Ads</div>
               <div class="hr-val">Meta, TikTok &amp; Google Ads (Cơ bản)</div>
-              <p class="hr-sub">Quản trị ngân sách trên Meta Ads và TikTok Ads, kết hợp Google Search Ads cơ bản. Kiểm soát chi phí ra đơn và đọc dữ liệu qua GA4.</p>
+              <p class="hr-sub">Chạy chuyển đổi đa kênh và đọc hành vi sau nhấp trên GA4.</p>
             </div>
 
             <div class="hr-item">
-              <div class="hr-label">04. Phối hợp Kinh doanh</div>
-              <div class="hr-val">Đối soát Lead &amp; Tỷ lệ chốt</div>
-              <p class="hr-sub">Làm việc sát với bộ phận Sales để kiểm tra chất lượng khách hàng đổ về, đối soát doanh thu thật và điều chỉnh thông điệp kịp thời.</p>
+              <div class="hr-label">04. Phối hợp Sales</div>
+              <div class="hr-val">Đối soát Lead &amp; Doanh thu</div>
+              <p class="hr-sub">Kiểm tra chất lượng khách hàng đổ về và tỷ lệ chốt đơn thực tế.</p>
             </div>
           </div>
 
@@ -1203,45 +1202,45 @@
             <div>
               <div class="unified-step-num">Bước 01</div>
               <h3>Khảo sát thị trường &amp; Đối thủ</h3>
-              <p class="unified-step-desc">Xem lại dữ liệu bán hàng cũ, khảo sát 3&ndash;5 đối thủ cùng phân khúc và tìm nhóm khách hàng có biên lợi nhuận tốt nhất.</p>
+              <p class="unified-step-desc">Đọc dữ liệu bán cũ và soi 3&ndash;5 đối thủ để chọn phân khúc có biên lãi tốt nhất.</p>
             </div>
-            <div class="unified-output-chip">Chân dung khách &bull; Điểm khác biệt</div>
+            <div class="unified-output-chip">Chân dung &bull; Điểm khác biệt</div>
           </article>
 
           <article class="unified-step-card">
             <div>
               <div class="unified-step-num">Bước 02</div>
               <h3>Hoạch định 4P &amp; Thông điệp</h3>
-              <p class="unified-step-desc">Thống nhất cơ cấu gói sản phẩm, chính sách ưu đãi, trải nghiệm tại điểm chuyển đổi và trục thông điệp chính.</p>
+              <p class="unified-step-desc">Chốt sản phẩm mồi, ưu đãi mở phễu, điểm nhận khách và góc thông điệp chính.</p>
             </div>
-            <div class="unified-output-chip">Cơ cấu 4P &bull; Trục thông điệp</div>
+            <div class="unified-output-chip">Gói bán &bull; Thông điệp</div>
           </article>
 
           <article class="unified-step-card">
             <div>
               <div class="unified-step-num">Bước 03</div>
               <h3>Phân bổ ngân sách &amp; KPI</h3>
-              <p class="unified-step-desc">Tính mức chi phí tối đa cho phép trên mỗi khách hàng. Dành 20% ngân sách thử nghiệm góc nội dung, 80% cho nhóm đạt KPI.</p>
+              <p class="unified-step-desc">Tính ngưỡng chi phí hòa vốn; tách 20% tiền test góc mới và 80% dồn cho nhóm thắng.</p>
             </div>
-            <div class="unified-output-chip">Bảng ngân sách &bull; Ngưỡng KPI</div>
+            <div class="unified-output-chip">Ngân sách &bull; Ngưỡng CPA</div>
           </article>
 
           <article class="unified-step-card">
             <div>
               <div class="unified-step-num">Bước 04</div>
               <h3>Điều phối nội dung &amp; Chạy Ads</h3>
-              <p class="unified-step-desc">Chuyển đề bài sáng tạo cho bộ phận sản xuất (hoặc tự dựng mẫu thử nhanh) rồi triển khai trên Meta, TikTok, Google Ads cơ bản.</p>
+              <p class="unified-step-desc">Sản xuất 3&ndash;5 biến thể mở đầu, bấm chạy kiểm thử đa kênh trong 72 giờ đầu.</p>
             </div>
-            <div class="unified-output-chip">Creative Brief &bull; Chiến dịch đa kênh</div>
+            <div class="unified-output-chip">Biến thể test &bull; Vận hành</div>
           </article>
 
           <article class="unified-step-card">
             <div>
               <div class="unified-step-num">Bước 05</div>
               <h3>Đo lường &amp; Đối soát Sales</h3>
-              <p class="unified-step-desc">Theo dõi chuyển đổi trên GA4 và đối chiếu tỷ lệ khách chốt thật với bộ phận Kinh doanh để cắt nhóm bài kém hiệu quả.</p>
+              <p class="unified-step-desc">Khớp số đơn thật cuối tuần với bộ phận bán hàng để tắt mẫu kém, nhân mẫu lãi.</p>
             </div>
-            <div class="unified-output-chip">Tối ưu chi phí &bull; Chất lượng Lead</div>
+            <div class="unified-output-chip">Lọc Lead &bull; Tối ưu doanh thu</div>
           </article>
         </div>
 
@@ -1265,7 +1264,6 @@
                 <span class="cap-num">01 / Hoạch định chiến lược</span>
               </div>
               <h3>Lập kế hoạch theo STP &amp; 4C</h3>
-              <p>Xây dựng kế hoạch chiến dịch rõ ràng trước khi phân bổ ngân sách.</p>
               
               <ul class="cap-list">
                 <li>Khảo sát đối thủ và phân khúc khách hàng mục tiêu theo mô hình STP.</li>
@@ -1293,7 +1291,6 @@
                 <span class="cap-num">02 / Creative &amp; Trang đích</span>
               </div>
               <h3>Định hướng Creative &amp; Tối ưu chuyển đổi (CRO)</h3>
-              <p>Kết nối dữ liệu quảng cáo với đội Content, Design để cải thiện tỷ lệ chuyển đổi.</p>
               
               <ul class="cap-list">
                 <li>Viết Creative Brief cho đội nội dung, dựng phim và triển khai A/B Testing.</li>
@@ -1321,7 +1318,6 @@
                 <span class="cap-num">03 / Quảng cáo đa kênh</span>
               </div>
               <h3>Quản trị Meta Ads, TikTok Ads &amp; Google Ads (Cơ bản)</h3>
-              <p>Trực tiếp vận hành ngân sách, theo dõi hiệu quả hàng ngày và kiểm soát chi phí mỗi đơn.</p>
               
               <ul class="cap-list">
                 <li>Vận hành chiến dịch chuyển đổi trên Meta Ads, TikTok Ads (khách mới &amp; retargeting).</li>
@@ -1349,7 +1345,6 @@
                 <span class="cap-num">04 / Phối hợp liên phòng ban (Hỗ trợ)</span>
               </div>
               <h3>Đồng bộ dữ liệu Marketing &amp; Kinh doanh</h3>
-              <p>Đảm bảo số liệu quảng cáo khớp với kết quả bán hàng thực tế của bộ phận Sales.</p>
               
               <ul class="cap-list">
                 <li>Đối soát định kỳ với Sales để lọc tỷ lệ Lead chất lượng và lý do khách từ chối.</li>
