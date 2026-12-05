@@ -423,12 +423,41 @@
 
     /* 01.5 HR QUICK-SCAN SNAPSHOT */
     .hr-snapshot-section {
-      background: var(--paper-deep); padding-block: clamp(48px, 6vw, 76px);
+      background: var(--paper-deep); padding-block: clamp(44px, 5.5vw, 68px);
       border-bottom: 1px solid var(--line);
     }
     .hr-snapshot-card {
       background: transparent; border: none; border-radius: 0;
       padding: 0; box-shadow: none;
+    }
+    .hr-quick-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 20px 28px; margin-top: 22px;
+    }
+    @media (max-width: 1024px) {
+      .hr-quick-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .hr-quick-grid { grid-template-columns: 1fr; }
+    }
+    .hr-quick-item {
+      padding: 16px 0 0; border-top: 1px solid var(--line);
+    }
+    .hr-quick-label {
+      font: 500 0.72rem/1 var(--mono); color: var(--accent); text-transform: uppercase;
+      letter-spacing: 0.08em; margin-bottom: 8px;
+    }
+    .hr-quick-val {
+      font: 600 1.05rem/1.35 var(--display); color: var(--ink); margin-bottom: 6px;
+    }
+    .hr-quick-sub {
+      font-size: 0.875rem; color: var(--muted); line-height: 1.55; margin: 0;
+    }
+
+    /* 03 THE WAY I WORK */
+    .way-work-section {
+      background: var(--paper); padding-block: clamp(56px, 6.5vw, 84px);
+      border-bottom: 1px solid var(--line);
     }
     .hr-grid {
       display: grid; grid-template-columns: repeat(2, 1fr);
@@ -491,10 +520,10 @@
       font-size: 0.9375rem; color: var(--muted); line-height: 1.65; margin: 0;
     }
 
-    /* 02 VIDEO SHOWCASE */
+    /* 04 VIDEO SHOWCASE */
     .video-showcase {
       padding-block: clamp(52px, 6vw, 84px); border-bottom: 1px solid var(--line);
-      background: var(--paper);
+      background: var(--paper-deep);
     }
     .video-frame {
       position: relative; width: min(100%, 920px); margin: 0 auto;
@@ -1116,10 +1145,52 @@
       </figure>
     </section>
 
-    <!-- 01.5 HR QUICK-SCAN SUMMARY -->
+    <!-- 02 HR QUICK-SCAN SUMMARY -->
     <section class="hr-snapshot-section" id="hr-summary">
       <div class="shell">
         <div class="hr-snapshot-card reveal">
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px;">
+            <p class="eyebrow" style="margin: 0;">Đọc nhanh dành cho HR &bull; 30 giây</p>
+            <span style="font-family: var(--mono); font-size: 0.72rem; color: var(--muted); font-weight: 500;">Kinh nghiệm &bull; Thế mạnh &bull; Vị trí phù hợp</span>
+          </div>
+          
+          <h2 style="font: 700 clamp(1.6rem, 2.5vw, 2.2rem)/1.2 var(--display); letter-spacing: -0.025em; margin: 0;">
+            Tóm tắt hồ sơ tuyển dụng &amp; hợp tác
+          </h2>
+
+          <div class="hr-quick-grid">
+            <div class="hr-quick-item">
+              <div class="hr-quick-label">01. Vị trí phù hợp</div>
+              <div class="hr-quick-val">Digital / Performance Marketing &amp; MarTech</div>
+              <p class="hr-quick-sub">Phù hợp vai trò lập kế hoạch, vận hành chiến dịch đa kênh, tối ưu chuyển đổi và kết nối số liệu bán hàng.</p>
+            </div>
+
+            <div class="hr-quick-item">
+              <div class="hr-quick-label">02. Quy mô thực chiến</div>
+              <div class="hr-quick-val">3+ năm &bull; 2,5+ tỷ ngân sách</div>
+              <p class="hr-quick-sub">15+ dự án, 80+ điểm bán thuộc 7 ngành hàng SME tại Việt Nam; ROAS trung bình đạt 3.0x &ndash; 4.5x.</p>
+            </div>
+
+            <div class="hr-quick-item">
+              <div class="hr-quick-label">03. Thế mạnh nổi bật</div>
+              <div class="hr-quick-val">Marketer có nền tảng kỹ thuật</div>
+              <p class="hr-quick-sub">Tự làm Landing Page (HTML/CSS), gắn UTM/Pixel/GA4 cơ bản, Python Automation và phối hợp mượt với đội Dev &amp; Sales.</p>
+            </div>
+
+            <div class="hr-quick-item">
+              <div class="hr-quick-label">04. Khu vực &amp; Trạng thái</div>
+              <div class="hr-quick-val">TP. Hồ Chí Minh &bull; Sẵn sàng</div>
+              <p class="hr-quick-sub">Sẵn sàng trao đổi cho vị trí toàn thời gian hoặc đồng hành cùng chủ doanh nghiệp SME tối ưu ngân sách Ads.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 THE WAY I WORK -->
+    <section class="way-work-section" id="the-way-i-work">
+      <div class="shell">
+        <div class="reveal">
           <p class="eyebrow" style="margin-bottom: 12px;">The way I work</p>
           
           <h2 style="font: 700 clamp(1.85rem, 3.2vw, 2.75rem)/1.15 var(--display); letter-spacing: -0.025em; margin: 0 0 12px;">
@@ -1174,7 +1245,7 @@
       </div>
     </section>
 
-    <!-- 02 VIDEO SHOWCASE -->
+    <!-- 04 VIDEO SHOWCASE -->
     <section class="video-showcase" id="video-overview">
       <div class="shell">
         <header class="video-heading reveal text-center" style="max-width: 720px; margin: 0 auto clamp(32px, 4vw, 44px);">
