@@ -431,13 +431,10 @@
       padding: 0; box-shadow: none;
     }
     .hr-quick-grid {
-      display: grid; grid-template-columns: repeat(4, 1fr);
-      gap: 20px 28px; margin-top: 22px;
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      gap: 28px 56px; margin-top: 24px;
     }
-    @media (max-width: 1024px) {
-      .hr-quick-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 600px) {
+    @media (max-width: 720px) {
       .hr-quick-grid { grid-template-columns: 1fr; }
     }
     .hr-quick-item {
@@ -1152,50 +1149,47 @@
     <section class="hr-snapshot-section" id="hr-summary">
       <div class="shell">
         <div class="hr-snapshot-card reveal">
-          <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 8px;">
-            <p class="eyebrow" style="margin: 0;">Đọc nhanh dành cho HR &bull; 30 giây</p>
-            <span style="font-family: var(--mono); font-size: 0.72rem; color: var(--muted); font-weight: 500;">Vị trí &bull; Quy mô &bull; Giá trị mang lại</span>
-          </div>
+          <p class="eyebrow" style="margin: 0 0 12px;">Professional Snapshot &middot; 30 giây</p>
           
-          <h2 style="font: 700 clamp(1.6rem, 2.5vw, 2.2rem)/1.2 var(--display); letter-spacing: -0.025em; margin: 0;">
-            Tóm tắt nhanh cho bộ phận Tuyển dụng.
+          <h2 style="font: 700 clamp(1.65rem, 2.6vw, 2.25rem)/1.2 var(--display); letter-spacing: -0.025em; margin: 0;">
+            Năng lực &amp; Kinh nghiệm thực chiến.
           </h2>
 
           <div class="hr-quick-grid">
             <div class="hr-quick-item">
-              <div class="hr-quick-label">01. Vị trí phù hợp</div>
-              <div class="hr-quick-val">Digital / Performance &amp; MarTech</div>
-              <p class="hr-quick-sub">Đảm nhận trọn mạch từ hoạch định chiến dịch, tối ưu chuyển đổi đến đối soát doanh thu thực với Sales.</p>
+              <div class="hr-quick-label">1. Định vị chuyên môn</div>
+              <div class="hr-quick-val">Digital &middot; Performance &middot; MarTech</div>
+              <p class="hr-quick-sub">Từ hoạch định chiến lược, triển khai đa kênh đến tối ưu chuyển đổi và doanh thu.</p>
             </div>
 
             <div class="hr-quick-item">
-              <div class="hr-quick-label">02. Quy mô đã triển khai</div>
-              <div class="hr-quick-val mono-kpi">3+ năm &bull; 2,5+ tỷ</div>
-              <p class="hr-quick-sub">Quản lý trực tiếp ngân sách qua 15+ dự án, 80+ điểm bán (7 ngành hàng), ROAS trung bình 3.0x &ndash; 4.5x.</p>
+              <div class="hr-quick-label">2. Kinh nghiệm thực chiến</div>
+              <div class="hr-quick-val mono-kpi">3+ năm &middot; 2,5+ tỷ</div>
+              <p class="hr-quick-sub">15+ dự án, 80+ điểm bán, 7 ngành hàng. ROAS trung bình 3&ndash;4,5x.</p>
             </div>
 
             <div class="hr-quick-item">
-              <div class="hr-quick-label">03. Giá trị khác biệt</div>
-              <div class="hr-quick-val">Tư duy Kinh doanh &times; Kỹ thuật</div>
-              <p class="hr-quick-sub">Tự xử lý Landing Page, Tracking (UTM, Pixel, GA4 cơ bản), tự động hóa đẩy Lead và làm việc mượt với Dev.</p>
+              <div class="hr-quick-label">3. Lợi thế khác biệt</div>
+              <div class="hr-quick-val">Kinh doanh &times; Công nghệ</div>
+              <p class="hr-quick-sub">Kết hợp tư duy Marketing, dữ liệu, Tracking và tự động hóa để nâng cao hiệu quả triển khai.</p>
             </div>
 
             <div class="hr-quick-item">
-              <div class="hr-quick-label">04. Hình thức &amp; Địa điểm</div>
-              <div class="hr-quick-val">TP.HCM &bull; Toàn thời gian</div>
-              <p class="hr-quick-sub">Sẵn sàng nhận việc, phù hợp đội ngũ cần nhân sự vừa hiểu sản phẩm/khách hàng vừa nắm số liệu.</p>
+              <div class="hr-quick-label">4. Cơ hội nghề nghiệp</div>
+              <div class="hr-quick-val">TP.HCM &middot; Full-time</div>
+              <p class="hr-quick-sub">Sẵn sàng đồng hành cùng doanh nghiệp hướng đến tăng trưởng bền vững.</p>
             </div>
           </div>
 
           <div style="margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
             <span style="font-size: 0.9375rem; color: var(--muted);">
-              Cần xem kết quả thực tế hoặc trao đổi lịch phỏng vấn?
+              Khám phá những kết quả tôi đã tạo ra.
             </span>
             <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
-              <a class="btn-secondary" href="#case-studies" style="min-height: 42px; padding: 0 18px; font-size: 0.875rem;">
+              <a class="btn-secondary" href="#case-studies" style="min-height: 44px; padding: 0 20px; font-size: 0.875rem;">
                 <span>Xem Case Study &rarr;</span>
               </a>
-              <button class="nav-cta-btn btn-open-contact-trigger" type="button" style="padding: 10px 20px; font-size: 0.875rem;">
+              <button class="nav-cta-btn btn-open-contact-trigger" type="button" style="padding: 11px 22px; font-size: 0.875rem;">
                 <span>Hẹn lịch phỏng vấn</span>
                 <span>&rarr;</span>
               </button>
