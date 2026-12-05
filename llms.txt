@@ -28,6 +28,7 @@
 - Trình tạo Link UTM tiếng Việt chuẩn GA4: https://phongpham-marketing.online/tao-link-utm-tieng-viet.html
 - Máy tính Break-even ROAS & CPA hòa vốn: https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html
 - MarTech là gì? Người làm Marketing cần biết những công cụ nào để làm việc nhàn hơn?: https://phongpham-marketing.online/blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html
+- Marketer có nền tảng kỹ thuật: Lợi thế thực tế khi làm việc với Dev & Chủ SME: https://phongpham-marketing.online/blog/marketer-co-nen-tang-ky-thuat-loi-the-khi-lam-viec-voi-dev-va-sme.html
 - Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút: https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html
 - Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng: https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html
 - Trang tổng hợp Blog chia sẻ kiến thức Marketing (5 Pillar cho Intern Marketing & Chủ SME): https://phongpham-marketing.online/blog/
