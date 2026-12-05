@@ -1036,24 +1036,30 @@
 
     /* RESPONSIVE DESIGN */
     @media (max-width: 1024px) {
+      .site-header .desktop-nav, .site-header .nav-cta-btn { display: none; }
+      .menu-button { display: block; }
       .hero { grid-template-columns: 1fr; min-height: auto; }
-      .hero-copy { min-height: 68dvh; padding-inline: var(--pad); }
-      .hero-visual { min-height: 60dvh; border-left: none; border-top: 1px solid var(--line); }
+      .hero-copy { min-height: auto; padding-inline: var(--pad); }
+      .hero-visual { min-height: 55dvh; border-left: none; border-top: 1px solid var(--line); }
       .capabilities-grid { grid-template-columns: 1fr; }
       .cap-card:nth-child(odd) { border-right: none; }
       .cap-card { padding-inline: 0; }
       .star-case-card { grid-template-columns: 1fr; }
     }
     @media (max-width: 768px) {
-      .desktop-nav, .nav-cta-btn { display: none; }
-      .menu-button { display: block; }
       .hero-copy { padding-inline: var(--pad); }
-      .section { padding-block: 60px; }
-      .punchline blockquote { font-size: clamp(2rem, 7.5vw, 2.8rem); }
+      .section { padding-block: 52px; }
+      .btn-primary, .btn-secondary {
+        white-space: normal; text-align: center; max-width: 100%; height: auto; min-height: 46px; padding: 11px 18px;
+      }
+      .punchline blockquote { font-size: clamp(1.85rem, 7.2vw, 2.6rem); }
       .footer-inner { flex-direction: column; align-items: flex-start; }
       .lightbox-prev { left: 8px; }
       .lightbox-next { right: 8px; }
       .lightbox-close { top: -42px; right: 8px; }
+    }
+    @media (max-width: 560px) {
+      .status-badge { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
@@ -1605,7 +1611,8 @@
 
         <!-- Industry Filter Tabs -->
         <div class="industry-tabs">
-          <button class="tab-btn active" onclick="filterIndustry('all', event)">Tất cả (29)</button>
+          <button class="tab-btn active" onclick="filterIndustry('all', event)">Tất cả (33)</button>
+          <button class="tab-btn" onclick="filterIndustry('Quy_Trinh_MarTech', event)">Quy trình &amp; MarTech</button>
           <button class="tab-btn" onclick="filterIndustry('Thoi_Trang', event)">Thời Trang</button>
           <button class="tab-btn" onclick="filterIndustry('My_Pham_Spa', event)">Mỹ Phẩm &amp; Spa</button>
           <button class="tab-btn" onclick="filterIndustry('Nha_Hang_Am_Thuc', event)">Nhà Hàng / F&amp;B</button>
@@ -1617,6 +1624,23 @@
 
         <!-- Flex Gallery Grid -->
         <div class="flex-gallery" id="flex-gallery">
+          <!-- Quy_Trinh_MarTech (Proof of Work) -->
+          <div class="gallery-item-wrap" data-industry="Quy_Trinh_MarTech">
+            <img src="Screenshots/Quy_Trinh_MarTech/pow_martech_tools.webp" alt="Sản phẩm tự xây - Trình tạo Link UTM tiếng Việt chuẩn GA4" width="1600" height="850" loading="lazy">
+            <div class="gallery-badge"><span>MarTech &bull; Trình tạo Link UTM</span><span class="zoom-icon">&#8853;</span></div>
+          </div>
+          <div class="gallery-item-wrap" data-industry="Quy_Trinh_MarTech">
+            <img src="Screenshots/Quy_Trinh_MarTech/pow_google_sheets_lead.webp" alt="Cấu trúc mẫu Google Sheets đối soát Lead và Sales theo UTM" width="1600" height="850" loading="lazy">
+            <div class="gallery-badge"><span>Quy trình &bull; Google Sheets Lead-to-Sales</span><span class="zoom-icon">&#8853;</span></div>
+          </div>
+          <div class="gallery-item-wrap" data-industry="Quy_Trinh_MarTech">
+            <img src="Screenshots/Quy_Trinh_MarTech/pow_creative_brief.webp" alt="Template Creative Brief giao việc Content, Design và Video" width="1600" height="850" loading="lazy">
+            <div class="gallery-badge"><span>Quy trình &bull; Mẫu Creative Brief</span><span class="zoom-icon">&#8853;</span></div>
+          </div>
+          <div class="gallery-item-wrap" data-industry="Quy_Trinh_MarTech">
+            <img src="Screenshots/Quy_Trinh_MarTech/pow_plan_roas_1page.webp" alt="Khung tư duy mẫu kế hoạch 1 trang STP 4P 4C và Break-even ROAS" width="1600" height="850" loading="lazy">
+            <div class="gallery-badge"><span>Quy trình &bull; Kế hoạch &amp; ROAS hòa vốn</span><span class="zoom-icon">&#8853;</span></div>
+          </div>
           <!-- Dich_Vu_Gia_Dinh -->
           <div class="gallery-item-wrap" data-industry="Dich_Vu_Gia_Dinh">
             <img src="Screenshots/Dich_Vu_Gia_Dinh/ads_report_Dich_Vu_Gia_Dinh_1.png" alt="Dịch Vụ Gia Đình - Báo cáo khách đăng ký dịch vụ 1" width="1600" height="850" loading="lazy">
