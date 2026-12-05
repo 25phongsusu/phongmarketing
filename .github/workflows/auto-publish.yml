@@ -32,6 +32,8 @@ jobs:
             git add blog/ _scheduled/ sitemap.xml llms.txt
             git commit -m "chore(blog): auto-publish scheduled post(s)"
             git push
+            sleep 25
+            python scripts/ping_indexnow.py || true
           else
             echo "No scheduled posts due today."
           fi
