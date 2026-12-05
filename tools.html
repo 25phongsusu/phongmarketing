@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Bộ công cụ MarTech miễn phí dùng ngay của Phong Phạm: Trình tạo link UTM chuẩn tiếng Việt cho team và Máy tính Break-even ROAS, CPA, CPL tối đa.">
-  <meta name="keywords" content="công cụ martech, tạo link utm, utm builder tiếng việt, tính roas hòa vốn, tính cpa mục tiêu, marketing tools">
+  <meta name="description" content="Trung tâm công cụ MarTech miễn phí của Phong Phạm: chọn nhanh Trình tạo Link UTM tiếng Việt chuẩn GA4 hoặc Máy tính Break-even ROAS &amp; CPA tối đa.">
+  <meta name="keywords" content="bộ công cụ martech, marketing tools tiếng việt, tạo link utm, tính roas hòa vốn, phong phạm marketing">
   <meta name="author" content="Phong Phạm">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://phongpham-marketing.online/tools.html">
   <meta property="og:locale" content="vi_VN">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Bộ Công Cụ MarTech Dùng Ngay: UTM Builder &amp; Break-even ROAS | Phong Phạm">
-  <meta property="og:description" content="Hai công cụ thực chiến giúp đội Marketing chuẩn hóa link UTM và tính điểm hòa vốn trước khi chạy quảng cáo.">
+  <meta property="og:title" content="Bộ Công Cụ MarTech Thực Chiến Cho Marketer &amp; SME | Phong Phạm">
+  <meta property="og:description" content="Hai công cụ dùng trực tiếp trên trình duyệt: Trình tạo Link UTM tiếng Việt chuẩn GA4 và Máy tính Break-even ROAS &amp; CPA tối đa.">
   <meta property="og:url" content="https://phongpham-marketing.online/tools.html">
   <meta property="og:image" content="https://phongpham-marketing.online/portrait.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bộ Công Cụ MarTech Dùng Ngay: UTM Builder &amp; Break-even ROAS | Phong Phạm">
-  <meta name="twitter:description" content="Trình tạo link UTM chuẩn tiếng Việt cho GA4 và Máy tính Break-even ROAS, CPA, CPL tối đa dùng trực tiếp trên trình duyệt.">
+  <meta name="twitter:title" content="Bộ Công Cụ MarTech Thực Chiến Cho Marketer &amp; SME | Phong Phạm">
+  <meta name="twitter:description" content="Truy cập Trình tạo Link UTM tiếng Việt cho GA4 và Máy tính Break-even ROAS, CPA, CPL tối đa.">
   <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
   <meta name="theme-color" content="#F4F2EB">
-  <title>Bộ Công Cụ MarTech: Tạo Link UTM &amp; Tính ROAS Hòa Vốn | Phong Phạm</title>
+  <title>Bộ Công Cụ MarTech Thực Chiến Cho Marketer &amp; SME | Phong Phạm</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,33 +27,25 @@
   <link rel="stylesheet" href="blog/blog.css">
   <style>
     .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
-    .tools-stack { display: grid; gap: 36px; margin-top: 28px; }
-    .utm-output-box {
-      margin-top: 16px; padding: 14px 16px; border-radius: var(--radius-sm);
-      background: var(--paper-deep); border: 1px solid var(--line);
-      font: 600 0.84rem/1.5 var(--mono); color: var(--ink); word-break: break-all;
+    .hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 28px; }
+    .hub-card {
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius-md);
+      background: var(--paper-card); transition: border-color .2s;
     }
-    .tool-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; align-items: center; }
-    .tool-btn {
-      padding: 10px 18px; border-radius: 999px; border: 1px solid #141412;
-      background: #141412; color: #F4F2EB; font: 700 0.8rem/1 var(--mono);
-      cursor: pointer; transition: background .2s;
+    .hub-card:hover { border-color: var(--ink); }
+    .hub-tag { display: inline-block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+    .hub-card h2 { margin: 0 0 10px; font: 800 1.25rem/1.28 var(--display); letter-spacing: -0.02em; }
+    .hub-card p { margin: 0 0 16px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
+    .hub-points { margin: 0 0 22px; padding-left: 18px; color: var(--ink); font-size: 0.88rem; line-height: 1.65; }
+    .hub-points li + li { margin-top: 4px; }
+    .hub-btn {
+      display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+      padding: 11px 18px; border-radius: 999px; background: #141412; color: #F4F2EB;
+      font: 700 0.8rem/1 var(--mono); text-decoration: none; transition: background .2s;
     }
-    .tool-btn:hover { background: #2b2a26; }
-    .tool-btn.secondary {
-      background: var(--paper); color: var(--ink); border-color: var(--line); text-decoration: none;
-    }
-    .tool-btn.secondary:hover { border-color: var(--ink); background: var(--paper-deep); }
-    .preset-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-    .preset-chip {
-      padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line);
-      background: var(--paper-deep); color: var(--muted); font: 600 0.72rem/1.2 var(--mono);
-      cursor: pointer;
-    }
-    .preset-chip:hover { border-color: var(--accent); color: var(--accent); }
-    .copy-msg { font: 600 0.78rem/1 var(--mono); color: #1F7A44; }
-    .calc-widget h2, .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
-    .geo-section { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+    .hub-btn:hover { background: #2b2a26; }
+    .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
     .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
     .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
     .geo-lead { color: var(--muted); max-width: 68ch; margin: 0 0 22px; line-height: 1.68; }
@@ -62,20 +54,12 @@
     .geo-table th, .geo-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
     .geo-table th { background: var(--paper-deep); font: 700 0.76rem/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
     .geo-table tr:last-child td { border-bottom: none; }
-    .formula-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0 24px; }
-    .formula-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
-    .formula-card strong { display: block; font: 700 0.78rem/1.3 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 8px; }
-    .formula-card code { display: block; font: 700 0.9rem/1.45 var(--mono); color: var(--ink); margin-bottom: 8px; }
-    .formula-card p { margin: 0; font-size: 0.86rem; color: var(--muted); line-height: 1.55; }
-    .faq-list { display: grid; gap: 12px; margin-top: 18px; }
-    .faq-item { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
-    .faq-item h3 { margin: 0 0 8px; font: 700 1rem/1.35 var(--display); }
-    .faq-item p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.62; }
     .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
     .related-link-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-card); text-decoration: none; transition: border-color .2s; }
     .related-link-card:hover { border-color: var(--accent); }
     .related-link-card span { display: block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
     .related-link-card strong { display: block; font: 700 0.92rem/1.35 var(--display); color: var(--ink); }
+    .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
   </style>
 
   <script type="application/ld+json">
@@ -83,22 +67,22 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebApplication",
-        "name": "Bộ Công Cụ MarTech: UTM Builder Tiếng Việt & Máy Tính Break-even ROAS",
-        "description": "Trình tạo link UTM chuẩn hóa tiếng Việt (snake_case) cho GA4 và máy tính Break-even ROAS, CPA, CPL tối đa miễn phí trên trình duyệt.",
+        "@type": "CollectionPage",
+        "name": "Bộ Công Cụ MarTech Thực Chiến Cho Marketer & SME",
+        "description": "Tổng hợp các công cụ MarTech miễn phí do Phong Phạm xây dựng để chuẩn hóa dữ liệu đo lường và kiểm soát ngân sách quảng cáo.",
         "url": "https://phongpham-marketing.online/tools.html",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
         "inLanguage": "vi",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "VND"
-        },
-        "featureList": [
-          "Tạo link UTM tự động bỏ dấu tiếng Việt và chuyển sang snake_case",
-          "Tính nhanh Break-even ROAS tối thiểu từ biên lãi gộp",
-          "Tính CPA tối đa cho mỗi đơn hàng và CPL tối đa theo tỷ lệ chốt Sales"
+        "hasPart": [
+          {
+            "@type": "WebApplication",
+            "name": "Trình Tạo Link UTM Tiếng Việt Chuẩn GA4",
+            "url": "https://phongpham-marketing.online/tao-link-utm-tieng-viet.html"
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Máy Tính Break-even ROAS & CPA Hòa Vốn",
+            "url": "https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html"
+          }
         ],
         "author": {
           "@type": "Person",
@@ -111,44 +95,7 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
-          { "@type": "ListItem", "position": 2, "name": "Công cụ MarTech", "item": "https://phongpham-marketing.online/tools.html" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Tại sao phải chuẩn hóa link UTM sang chữ thường không dấu (snake_case)?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "GA4 phân biệt chữ hoa và chữ thường. Nếu một người gắn utm_source=Facebook và người khác gắn utm_source=facebook, báo cáo GA4 sẽ tách thành 2 dòng riêng biệt. Chuẩn hóa tiếng Việt không dấu dạng snake_case giúp gom đúng dữ liệu nguồn truy cập và tránh lỗi hiển thị URL."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Break-even ROAS (ROAS hòa vốn) tính bằng công thức nào?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Break-even ROAS = 1 / Biên lãi gộp trước quảng cáo (%). Ví dụ sản phẩm có biên lãi gộp 40% (0.4), thì Break-even ROAS = 1 / 0.4 = 2.50. Quảng cáo cần đạt ROAS trên 2.50 mới bắt đầu có lãi gộp."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "CPA tối đa và CPL tối đa khác nhau thế nào khi chạy Ads?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "CPA tối đa là chi phí quảng cáo trần cho 1 đơn hàng thành công (Giá bán trung bình × Biên lãi gộp). CPL tối đa là chi phí trần cho 1 Lead hoặc tin nhắn gửi về (CPA tối đa × Tỷ lệ chốt đơn của đội Sales)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Dữ liệu nhập vào bộ công cụ MarTech này có bị lưu trên máy chủ không?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Không. Cả Trình tạo link UTM và Máy tính Break-even ROAS đều chạy hoàn toàn bằng JavaScript trên trình duyệt của người dùng (client-side), không gửi hay lưu trữ số liệu giá bán, biên lãi hay URL chiến dịch lên máy chủ."
-            }
-          }
+          { "@type": "ListItem", "position": 2, "name": "MarTech Tools", "item": "https://phongpham-marketing.online/tools.html" }
         ]
       }
     ]
@@ -197,198 +144,95 @@
   </nav>
 
   <main class="tools-shell">
-    <div class="breadcrumb"><a href="./">Portfolio</a> / Bộ công cụ MarTech</div>
+    <div class="breadcrumb"><a href="./">Portfolio</a> / MarTech Tools</div>
     <p class="eyebrow">MarTech &amp; Operations &bull; Dùng trực tiếp trên trình duyệt</p>
     <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.8rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Bộ công cụ MarTech thực chiến cho Marketer &amp; SME</h1>
-    <p style="color: var(--muted); max-width: 68ch; margin: 0;">Hai công cụ nhỏ tôi tự viết để xử lý hai việc lặp lại hằng ngày: chuẩn hóa link UTM không lỗi dấu tiếng Việt trước khi chạy Ads và tính nhanh ngưỡng ROAS/CPA hòa vốn.</p>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0;">Tôi tách riêng hai công cụ thường dùng nhất hằng ngày thành hai trang chuyên biệt để bạn mở đúng việc cần làm, không cần cài đặt và không lưu dữ liệu lên máy chủ.</p>
 
-    <div class="tools-stack">
-      <!-- Tool 1: UTM Builder -->
-      <section class="calc-widget" aria-label="Trình tạo link UTM chuẩn">
-        <h2>01. Trình tạo Link UTM chuẩn cho Team (Tự chuẩn hóa tiếng Việt)</h2>
-        <p class="calc-sub">Tự động chuyển chữ hoa, dấu tiếng Việt và khoảng trắng thành định dạng <code>snake_case</code> sạch để báo cáo GA4 không bị tách dòng.</p>
-
-        <div class="calc-grid">
-          <div class="calc-field" style="grid-column: 1 / -1;">
-            <label for="utm-url">URL trang đích</label>
-            <input id="utm-url" type="url" value="https://phongpham-marketing.online/" placeholder="https://tenmien.vn/san-pham">
-          </div>
-          <div class="calc-field">
-            <label for="utm-source">Nguồn (utm_source)</label>
-            <input id="utm-source" type="text" value="facebook">
-            <div class="preset-row">
-              <button type="button" class="preset-chip" data-target="utm-source" data-val="facebook">facebook</button>
-              <button type="button" class="preset-chip" data-target="utm-source" data-val="tiktok">tiktok</button>
-              <button type="button" class="preset-chip" data-target="utm-source" data-val="google">google</button>
-              <button type="button" class="preset-chip" data-target="utm-source" data-val="zalo">zalo</button>
-            </div>
-          </div>
-          <div class="calc-field">
-            <label for="utm-medium">Loại kênh (utm_medium)</label>
-            <input id="utm-medium" type="text" value="cpc">
-            <div class="preset-row">
-              <button type="button" class="preset-chip" data-target="utm-medium" data-val="cpc">cpc</button>
-              <button type="button" class="preset-chip" data-target="utm-medium" data-val="social">social</button>
-              <button type="button" class="preset-chip" data-target="utm-medium" data-val="bio">bio</button>
-              <button type="button" class="preset-chip" data-target="utm-medium" data-val="email">email</button>
-            </div>
-          </div>
-          <div class="calc-field">
-            <label for="utm-campaign">Tên chiến dịch (utm_campaign)</label>
-            <input id="utm-campaign" type="text" value="khuyen mai thang 12">
-          </div>
-          <div class="calc-field">
-            <label for="utm-content">Mẫu bài / Video (utm_content)</label>
-            <input id="utm-content" type="text" value="video hook 01">
-          </div>
+    <div class="hub-grid">
+      <article class="hub-card">
+        <div>
+          <span class="hub-tag">Công cụ 01 &bull; Tracking &amp; GA4</span>
+          <h2>Trình tạo Link UTM tiếng Việt chuẩn GA4</h2>
+          <p>Dành cho đội Marketing cần gắn link đồng bộ trước khi chạy Meta Ads, TikTok Ads hoặc Google Search.</p>
+          <ul class="hub-points">
+            <li>Tự bỏ dấu tiếng Việt, chuyển chữ thường sang <code>snake_case</code></li>
+            <li>Chọn nhanh preset nguồn (<code>facebook</code>, <code>tiktok</code>, <code>google</code>, <code>zalo</code>)</li>
+            <li>Kèm bảng quy ước 4 tham số UTM tránh tách dòng trong GA4</li>
+          </ul>
         </div>
+        <a class="hub-btn" href="tao-link-utm-tieng-viet.html">Mở trình tạo Link UTM &rarr;</a>
+      </article>
 
-        <div class="utm-output-box" id="utm-result" aria-live="polite"></div>
-        <div class="tool-actions">
-          <button type="button" class="tool-btn" id="btn-copy-utm">Sao chép Link UTM</button>
-          <a class="tool-btn secondary" id="btn-open-utm" href="#" target="_blank" rel="noopener noreferrer">Mở thử Link &nearr;</a>
-          <span class="copy-msg" id="utm-copy-status"></span>
+      <article class="hub-card">
+        <div>
+          <span class="hub-tag">Công cụ 02 &bull; Ngân sách &amp; Hiệu suất</span>
+          <h2>Máy tính Break-even ROAS &amp; CPA hòa vốn</h2>
+          <p>Dành cho Marketer và chủ shop cần chốt ngưỡng chi phí an toàn theo biên lãi gộp trước khi bật ngân sách.</p>
+          <ul class="hub-points">
+            <li>Tính ngay <strong>ROAS hòa vốn</strong> tối thiểu từ biên lãi gộp</li>
+            <li>Tính <strong>CPA tối đa</strong> cho 1 đơn thành công &amp; <strong>CPL tối đa</strong> cho 1 Lead</li>
+            <li>Kèm bảng tra nhanh ngưỡng ROAS theo từng mức biên lãi 20%–60%</li>
+          </ul>
         </div>
-      </section>
-
-      <!-- Tool 2: Break-even ROAS & CPA Calculator -->
-      <section class="calc-widget" aria-label="Máy tính Break-even ROAS và CPA">
-        <h2>02. Máy tính Break-even ROAS &amp; Chi phí Ads tối đa</h2>
-        <p class="calc-sub">Nhập giá bán, biên lãi gộp trước quảng cáo và tỷ lệ chốt đơn của đội Sales để biết ngưỡng chi tiêu an toàn trước khi bật chiến dịch.</p>
-
-        <div class="calc-grid">
-          <div class="calc-field">
-            <label for="calc-aov">Giá bán trung bình (VNĐ)</label>
-            <input id="calc-aov" type="number" min="1000" step="10000" value="500000">
-          </div>
-          <div class="calc-field">
-            <label for="calc-margin">Biên lãi gộp trước Ads (%)</label>
-            <input id="calc-margin" type="number" min="1" max="95" step="1" value="40">
-          </div>
-          <div class="calc-field">
-            <label for="calc-close">Tỷ lệ chốt đơn Sales (%)</label>
-            <input id="calc-close" type="number" min="1" max="100" step="1" value="20">
-          </div>
-        </div>
-
-        <div class="calc-results">
-          <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
-          <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
-          <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
-        </div>
-      </section>
+        <a class="hub-btn" href="tinh-roas-hoa-von-cpa.html">Mở máy tính ROAS &amp; CPA &rarr;</a>
+      </article>
     </div>
 
-    <section class="geo-section" id="huong-dan-utm-va-roas">
-      <h2>Hướng dẫn chuẩn hóa Link UTM cho GA4 &amp; công thức tính ROAS hòa vốn</h2>
+    <section class="geo-section" id="quy-trinh-su-dung">
+      <h2>Dùng công cụ nào ở bước nào trong quy trình chạy chiến dịch?</h2>
       <p class="geo-lead">
-        Trước khi bật chiến dịch Meta Ads, TikTok Ads hay Google Search, Marketer cần khóa 2 nền tảng vận hành: đặt chuẩn tham số UTM để báo cáo GA4 (cơ bản) không bị phân mảnh dữ liệu, và tính đúng ngưỡng Break-even ROAS, CPA, CPL tối đa theo biên lãi gộp.
+        Hai công cụ này giải quyết hai khâu hay sai sót nhất trước giờ lên chiến dịch: tính sai điểm hòa vốn khiến chạy càng nhiều càng lỗ, và đặt sai tên UTM khiến cuối tháng không đọc được mẫu quảng cáo nào ra đơn thật.
       </p>
 
-      <h3>Quy ước 4 tham số UTM phổ biến cho đội Marketing</h3>
       <div class="geo-table-wrap">
         <table class="geo-table">
           <thead>
             <tr>
-              <th>Tham số UTM</th>
-              <th>Ý nghĩa trong GA4</th>
-              <th>Giá trị chuẩn (snake_case)</th>
-              <th>Lỗi thường gặp</th>
+              <th>Giai đoạn chiến dịch</th>
+              <th>Việc cần chốt</th>
+              <th>Công cụ tương ứng</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><code>utm_source</code></td>
-              <td>Nền tảng phát sinh truy cập</td>
-              <td><code>facebook</code>, <code>tiktok</code>, <code>google</code>, <code>zalo</code></td>
-              <td>Viết hoa (<code>Facebook</code>) làm GA4 tách thành 2 dòng</td>
+              <td>1. Trước khi duyệt ngân sách</td>
+              <td>Khóa mức ROAS hòa vốn, CPA trần và giá tin nhắn/Lead tối đa theo tỷ lệ chốt Sales</td>
+              <td><a href="tinh-roas-hoa-von-cpa.html">Máy tính ROAS hòa vốn &amp; CPA</a></td>
             </tr>
             <tr>
-              <td><code>utm_medium</code></td>
-              <td>Loại kênh phân phối</td>
-              <td><code>cpc</code>, <code>social</code>, <code>bio</code>, <code>email</code></td>
-              <td>Đặt lẫn lộn tên chiến dịch vào ô medium</td>
+              <td>2. Trước khi lên bài Ads</td>
+              <td>Gắn tham số <code>utm_source</code>, <code>utm_medium</code>, <code>utm_campaign</code>, <code>utm_content</code> sạch chuẩn GA4</td>
+              <td><a href="tao-link-utm-tieng-viet.html">Trình tạo Link UTM tiếng Việt</a></td>
             </tr>
             <tr>
-              <td><code>utm_campaign</code></td>
-              <td>Tên chiến dịch hoặc đợt ưu đãi</td>
-              <td><code>khuyen_mai_thang_12</code></td>
-              <td>Gõ tiếng Việt có dấu hoặc khoảng trắng gây lỗi URL</td>
-            </tr>
-            <tr>
-              <td><code>utm_content</code></td>
-              <td>Phân biệt mẫu quảng cáo / hook</td>
-              <td><code>video_hook_01</code>, <code>anh_bang_gia</code></td>
-              <td>Bỏ trống khiến không biết biến thể nào kéo đơn thật</td>
+              <td>3. Sau khi chạy &amp; bàn giao Lead</td>
+              <td>Đẩy Lead tự động về Google Sheets để Sales gọi trong 5 phút và đối soát đơn thật</td>
+              <td><a href="blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html">Hướng dẫn tự động bàn giao Lead</a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h3>Công thức tính Break-even ROAS, CPA và CPL tối đa</h3>
-      <div class="formula-grid">
-        <div class="formula-card">
-          <strong>01. Break-even ROAS</strong>
-          <code>ROAS hòa vốn = 1 / Biên lãi gộp (%)</code>
-          <p>Ví dụ biên lãi gộp 40% (0.4): ROAS hòa vốn = 1 / 0.4 = 2.50. Chạy dưới 2.50 là đang lỗ chi phí hàng &amp; Ads.</p>
-        </div>
-        <div class="formula-card">
-          <strong>02. CPA tối đa / đơn hàng</strong>
-          <code>CPA tối đa = Giá bán (AOV) &times; Biên lãi (%)</code>
-          <p>Ví dụ đơn trung bình 500.000đ, biên lãi 40%: mức chi phí quảng cáo trần cho 1 đơn thành công là 200.000đ.</p>
-        </div>
-        <div class="formula-card">
-          <strong>03. CPL tối đa / lead</strong>
-          <code>CPL tối đa = CPA tối đa &times; Tỷ lệ chốt (%)</code>
-          <p>Nếu đội Sales chốt 20% số tin nhắn/lead thành đơn, chi phí tối đa cho 1 lead là 200.000đ &times; 20% = 40.000đ.</p>
-        </div>
-      </div>
-
-      <h3>Bài viết hướng dẫn chi tiết theo từng bước</h3>
+      <h3>Tài liệu hướng dẫn đi kèm trong Blog</h3>
       <div class="related-links">
+        <a class="related-link-card" href="blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html">
+          <span>Nền tảng MarTech</span>
+          <strong>MarTech là gì? Người làm Marketing cần biết những công cụ nào?</strong>
+        </a>
         <a class="related-link-card" href="blog/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html">
           <span>Đo lường cơ bản</span>
           <strong>GA4 là gì và người mới cần học phần nào trước?</strong>
-        </a>
-        <a class="related-link-card" href="blog/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.html">
-          <span>Tracking Ads</span>
-          <strong>Meta Pixel là gì và tại sao phải gắn lên website?</strong>
         </a>
         <a class="related-link-card" href="blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html">
           <span>Chỉ số Performance</span>
           <strong>Hiểu đúng CPM, CPC, CTR, CPA và ROAS trước khi chạy Ads</strong>
         </a>
-        <a class="related-link-card" href="blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html">
-          <span>MarTech &amp; Automation</span>
-          <strong>Tự động hóa bàn giao Lead từ quảng cáo về Google Sheets</strong>
-        </a>
-      </div>
-    </section>
-
-    <section class="geo-section" id="faq-martech-tools">
-      <h2>Câu hỏi thường gặp về Bộ công cụ MarTech</h2>
-      <div class="faq-list">
-        <article class="faq-item">
-          <h3>Tại sao phải chuẩn hóa link UTM sang chữ thường không dấu (snake_case)?</h3>
-          <p>GA4 phân biệt chữ hoa và chữ thường. Nếu một nhân sự gắn <code>utm_source=Facebook</code> và người khác gắn <code>utm_source=facebook</code>, báo cáo GA4 sẽ tách thành 2 dòng riêng biệt. Chuẩn hóa tiếng Việt không dấu dạng <code>snake_case</code> giúp gom đúng dữ liệu nguồn truy cập.</p>
-        </article>
-        <article class="faq-item">
-          <h3>Break-even ROAS (ROAS hòa vốn) tính bằng công thức nào?</h3>
-          <p><code>Break-even ROAS = 1 / Biên lãi gộp trước quảng cáo (%)</code>. Ví dụ sản phẩm có biên lãi gộp 40% (0.4), thì Break-even ROAS = 1 / 0.4 = 2.50. Chiến dịch cần đạt ROAS trên 2.50 mới bắt đầu có lãi gộp.</p>
-        </article>
-        <article class="faq-item">
-          <h3>CPA tối đa và CPL tối đa khác nhau thế nào khi chạy Ads?</h3>
-          <p>CPA tối đa là chi phí quảng cáo trần cho 1 đơn hàng thành công (Giá bán trung bình &times; Biên lãi gộp). CPL tối đa là chi phí trần cho 1 Lead hoặc tin nhắn gửi về (CPA tối đa &times; Tỷ lệ chốt đơn của đội Sales).</p>
-        </article>
-        <article class="faq-item">
-          <h3>Dữ liệu nhập vào bộ công cụ MarTech này có bị lưu trên máy chủ không?</h3>
-          <p>Không. Cả Trình tạo link UTM và Máy tính Break-even ROAS đều chạy hoàn toàn trên trình duyệt của người dùng (client-side), không gửi hay lưu trữ số liệu giá bán, biên lãi hay URL chiến dịch lên máy chủ.</p>
-        </article>
       </div>
     </section>
 
     <section class="article-cta">
-      <div><h2>Đọc thêm các bài viết về MarTech &amp; Đo lường</h2><p>Xem hướng dẫn áp dụng UTM, Google Sheets và tự động hóa bàn giao Lead cho đội Sales.</p></div>
+      <div><h2>Đọc thêm 24 bài viết thực chiến về Marketing &amp; MarTech</h2><p>Chia sẻ từ quy trình làm việc thực tế dành cho Intern Marketing và chủ doanh nghiệp SME.</p></div>
       <a class="cta-btn" href="blog/">Mở chuyên mục Blog &rarr;</a>
     </section>
   </main>
@@ -396,101 +240,12 @@
   <footer>
     <div class="shell footer-inner">
       <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
+      <a href="tao-link-utm-tieng-viet.html">Tạo Link UTM</a>
+      <a href="tinh-roas-hoa-von-cpa.html">Tính ROAS hòa vốn</a>
       <a href="blog/">Blog kiến thức</a>
       <a href="privacy.html">Chính sách bảo mật &amp; Biên tập</a>
     </div>
   </footer>
-
-  <script>
-    (function () {
-      // 1. UTM Builder
-      var uUrl = document.getElementById("utm-url");
-      var uSrc = document.getElementById("utm-source");
-      var uMed = document.getElementById("utm-medium");
-      var uCam = document.getElementById("utm-campaign");
-      var uCon = document.getElementById("utm-content");
-      var uOut = document.getElementById("utm-result");
-      var uOpen = document.getElementById("btn-open-utm");
-      var uCopy = document.getElementById("btn-copy-utm");
-      var uMsg = document.getElementById("utm-copy-status");
-
-      function slugifyParam(str) {
-        return (str || "")
-          .normalize("NFD")
-          .replace(/[\u0300-\u036f]/g, "")
-          .replace(/đ/g, "d").replace(/Đ/g, "D")
-          .toLowerCase()
-          .trim()
-          .replace(/[^a-z0-9]+/g, "_")
-          .replace(/^_+|_+$/g, "");
-      }
-
-      function buildUtm() {
-        var base = (uUrl.value || "").trim() || "https://phongpham-marketing.online/";
-        if (!/^https?:\/\//i.test(base)) base = "https://" + base;
-        try {
-          var parsed = new URL(base);
-          var pairs = [
-            ["utm_source", slugifyParam(uSrc.value)],
-            ["utm_medium", slugifyParam(uMed.value)],
-            ["utm_campaign", slugifyParam(uCam.value)],
-            ["utm_content", slugifyParam(uCon.value)]
-          ];
-          pairs.forEach(function (kv) {
-            if (kv[1]) parsed.searchParams.set(kv[0], kv[1]);
-            else parsed.searchParams.delete(kv[0]);
-          });
-          var finalUrl = parsed.toString();
-          uOut.textContent = finalUrl;
-          uOpen.href = finalUrl;
-        } catch (e) {
-          uOut.textContent = "URL chưa đúng định dạng (ví dụ: https://tenmien.vn/san-pham)";
-          uOpen.href = "#";
-        }
-      }
-
-      [uUrl, uSrc, uMed, uCam, uCon].forEach(function (el) {
-        el.addEventListener("input", buildUtm);
-      });
-      document.querySelectorAll(".preset-chip").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var target = document.getElementById(btn.dataset.target);
-          if (target) { target.value = btn.dataset.val; buildUtm(); }
-        });
-      });
-      uCopy.addEventListener("click", function () {
-        var txt = uOut.textContent;
-        if (!txt || txt.indexOf("http") !== 0) return;
-        navigator.clipboard.writeText(txt).then(function () {
-          uMsg.textContent = "Đã sao chép!";
-          setTimeout(function () { uMsg.textContent = ""; }, 2000);
-        });
-      });
-      buildUtm();
-
-      // 2. ROAS & CPA Calculator
-      var aov = document.getElementById("calc-aov");
-      var margin = document.getElementById("calc-margin");
-      var closeR = document.getElementById("calc-close");
-      var outRoas = document.getElementById("out-roas");
-      var outCpa = document.getElementById("out-cpa");
-      var outCpl = document.getElementById("out-cpl");
-      function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
-      function recalc() {
-        var vAov = Math.max(1000, parseFloat(aov.value) || 0);
-        var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
-        var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
-        var roas = 1 / vMargin;
-        var cpa = vAov * vMargin;
-        var cpl = cpa * vClose;
-        outRoas.textContent = roas.toFixed(2);
-        outCpa.textContent = fmt(cpa);
-        outCpl.textContent = fmt(cpl);
-      }
-      [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
-      recalc();
-    })();
-  </script>
 
   <script>
     (function(){

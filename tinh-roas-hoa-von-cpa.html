@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Công cụ tính Break-even ROAS hòa vốn, CPA tối đa cho mỗi đơn hàng và CPL tối đa theo tỷ lệ chốt Sales trước khi chạy Meta Ads, TikTok Ads.">
+  <meta name="keywords" content="tính roas hòa vốn, break-even roas, tính cpa tối đa, tính cpl quảng cáo, công thức roas hòa vốn">
+  <meta name="author" content="Phong Phạm">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Máy Tính ROAS Hòa Vốn &amp; CPA Tối Đa Cho Ads | Phong Phạm">
+  <meta property="og:description" content="Nhập giá bán, biên lãi gộp và tỷ lệ chốt Sales để biết ngay ngưỡng ROAS hòa vốn, CPA và CPL tối đa.">
+  <meta property="og:url" content="https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Máy Tính ROAS Hòa Vốn &amp; CPA Tối Đa Cho Ads | Phong Phạm">
+  <meta name="twitter:description" content="Tính nhanh Break-even ROAS, CPA tối đa và CPL trần trước khi bật ngân sách quảng cáo.">
+  <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta name="theme-color" content="#F4F2EB">
+  <title>Máy Tính ROAS Hòa Vốn &amp; CPA Tối Đa Cho Ads | Phong Phạm</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog/blog.css">
+  <style>
+    .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
+    .calc-widget h2, .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
+    .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
+    .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
+    .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
+    .geo-lead { color: var(--muted); max-width: 68ch; margin: 0 0 22px; line-height: 1.68; }
+    .geo-table-wrap { overflow-x: auto; margin: 18px 0 24px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
+    .geo-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+    .geo-table th, .geo-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .geo-table th { background: var(--paper-deep); font: 700 0.76rem/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
+    .geo-table tr:last-child td { border-bottom: none; }
+    .formula-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin: 18px 0 24px; }
+    .formula-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
+    .formula-card strong { display: block; font: 700 0.78rem/1.3 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 8px; }
+    .formula-card code { display: block; font: 700 0.9rem/1.45 var(--mono); color: var(--ink); margin-bottom: 8px; }
+    .formula-card p { margin: 0; font-size: 0.86rem; color: var(--muted); line-height: 1.55; }
+    .faq-list { display: grid; gap: 12px; margin-top: 18px; }
+    .faq-item { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
+    .faq-item h3 { margin: 0 0 8px; font: 700 1rem/1.35 var(--display); }
+    .faq-item p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.62; }
+    .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+    .related-link-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-card); text-decoration: none; transition: border-color .2s; }
+    .related-link-card:hover { border-color: var(--accent); }
+    .related-link-card span { display: block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
+    .related-link-card strong { display: block; font: 700 0.92rem/1.35 var(--display); color: var(--ink); }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Máy Tính Break-even ROAS & CPA Hòa Vốn",
+        "description": "Công cụ tính nhanh Break-even ROAS tối thiểu, CPA tối đa cho mỗi đơn hàng và CPL trần theo tỷ lệ chốt Sales trước khi chạy quảng cáo.",
+        "url": "https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "vi",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "VND"
+        },
+        "featureList": [
+          "Tính Break-even ROAS tối thiểu từ biên lãi gộp trước quảng cáo",
+          "Tính CPA tối đa cho mỗi đơn hàng thành công",
+          "Tính CPL tối đa cho mỗi tin nhắn hoặc Lead theo tỷ lệ chốt của Sales"
+        ],
+        "author": {
+          "@type": "Person",
+          "@id": "https://phongpham-marketing.online/#person",
+          "name": "Phong Phạm",
+          "url": "https://phongpham-marketing.online/"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "MarTech Tools", "item": "https://phongpham-marketing.online/tools.html" },
+          { "@type": "ListItem", "position": 3, "name": "Máy tính ROAS hòa vốn & CPA", "item": "https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Break-even ROAS (ROAS hòa vốn) tính bằng công thức nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Break-even ROAS = 1 / Biên lãi gộp trước quảng cáo (%). Ví dụ sản phẩm có biên lãi gộp 40% (0.4), thì Break-even ROAS = 1 / 0.4 = 2.50. Quảng cáo cần đạt ROAS trên 2.50 mới bắt đầu có lãi gộp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "CPA tối đa và CPL tối đa khác nhau thế nào khi chạy Ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "CPA tối đa là chi phí quảng cáo trần cho 1 đơn hàng thành công (Giá bán trung bình × Biên lãi gộp). CPL tối đa là chi phí trần cho 1 Lead hoặc tin nhắn gửi về (CPA tối đa × Tỷ lệ chốt đơn của đội Sales)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vì sao cùng một sản phẩm nhưng mỗi doanh nghiệp lại có ngưỡng ROAS hòa vốn khác nhau?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vì giá vốn nhập hàng, phí sàn, phí vận chuyển, tỷ lệ hoàn hàng và chi phí nhân sự vận hành của mỗi bên khác nhau. Biên lãi gộp trước Ads càng mỏng thì Break-even ROAS càng cao."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="./" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="./#hr-summary">Tóm tắt</a>
+        <a href="./#capabilities">Kỹ năng</a>
+        <a href="./#case-studies">Case Study</a>
+        <a href="./#real-data">Số liệu thật</a>
+        <a href="blog/">Blog</a>
+        <a href="./tools.html" class="active">MarTech Tools</a>
+        <a href="./#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="./#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="./#hr-summary">Tóm tắt nhanh</a>
+    <a href="./#capabilities">Kỹ năng Marketing</a>
+    <a href="./#case-studies">Case Study</a>
+    <a href="./#real-data">Số liệu thật</a>
+    <a href="blog/">Blog</a>
+    <a href="./tools.html" class="active">MarTech Tools</a>
+    <a href="./#certifications">Chứng chỉ</a>
+    <a href="./#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
+
+  <main class="tools-shell">
+    <div class="breadcrumb"><a href="./">Portfolio</a> / <a href="tools.html">MarTech Tools</a> / Máy tính ROAS hòa vốn &amp; CPA</div>
+    <p class="eyebrow">Ngân sách &amp; Hiệu suất &bull; Chạy trực tiếp trên trình duyệt</p>
+    <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Máy tính Break-even ROAS &amp; CPA hòa vốn</h1>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Công cụ giúp Marketer và chủ doanh nghiệp khóa trước 3 con số trần trước khi bấm chạy quảng cáo: ROAS hòa vốn tối thiểu, CPA tối đa cho 1 đơn hàng và CPL tối đa cho mỗi tin nhắn hoặc Lead.</p>
+
+    <section class="calc-widget" aria-label="Máy tính Break-even ROAS và CPA">
+      <h2>Nhập số liệu sản phẩm &amp; đội bán hàng của bạn</h2>
+      <p class="calc-sub">Biên lãi gộp trước Ads là phần còn lại sau khi đã trừ giá vốn hàng bán, phí đóng gói, vận chuyển và chi phí sàn (nếu có).</p>
+
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="calc-aov">Giá bán trung bình (VNĐ)</label>
+          <input id="calc-aov" type="number" min="1000" step="10000" value="500000">
+        </div>
+        <div class="calc-field">
+          <label for="calc-margin">Biên lãi gộp trước Ads (%)</label>
+          <input id="calc-margin" type="number" min="1" max="95" step="1" value="40">
+        </div>
+        <div class="calc-field">
+          <label for="calc-close">Tỷ lệ chốt đơn Sales (%)</label>
+          <input id="calc-close" type="number" min="1" max="100" step="1" value="20">
+        </div>
+      </div>
+
+      <div class="calc-results">
+        <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
+        <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
+        <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+      </div>
+    </section>
+
+    <section class="geo-section" id="cong-thuc-roas-hoa-von">
+      <h2>Công thức tính Break-even ROAS, CPA và CPL tối đa trước khi chạy Ads</h2>
+      <p class="geo-lead">
+        Nhiều chiến dịch nhìn trên trình quản lý quảng cáo thấy giá tin nhắn rẻ, nhưng cuối tháng cộng sổ vẫn lỗ vì chưa trừ giá vốn và tỷ lệ chốt thật của Sales. Việc chốt trước 3 ngưỡng chi phí dưới đây giúp bạn biết chính xác lúc nào nên giữ ngân sách, lúc nào phải tắt nhóm quảng cáo lỗ.
+      </p>
+
+      <h3>3 công thức tính ngưỡng hòa vốn cần nhớ</h3>
+      <div class="formula-grid">
+        <div class="formula-card">
+          <strong>01. Break-even ROAS</strong>
+          <code>ROAS hòa vốn = 1 / Biên lãi gộp (%)</code>
+          <p>Ví dụ biên lãi gộp 40% (0.4): ROAS hòa vốn = 1 / 0.4 = 2.50. Chạy dưới mức 2.50 là đang lỗ chi phí hàng &amp; Ads.</p>
+        </div>
+        <div class="formula-card">
+          <strong>02. CPA tối đa / đơn hàng</strong>
+          <code>CPA tối đa = Giá bán (AOV) &times; Biên lãi (%)</code>
+          <p>Đơn trung bình 500.000đ, biên lãi 40%: chi phí quảng cáo trần cho 1 đơn thành công là 200.000đ.</p>
+        </div>
+        <div class="formula-card">
+          <strong>03. CPL tối đa / lead</strong>
+          <code>CPL tối đa = CPA tối đa &times; Tỷ lệ chốt (%)</code>
+          <p>Nếu Sales chốt 20% số tin nhắn/lead thành đơn, chi phí trần cho 1 lead là 200.000đ &times; 20% = 40.000đ.</p>
+        </div>
+      </div>
+
+      <h3>Bảng tra nhanh: Biên lãi gộp &amp; Break-even ROAS tương ứng</h3>
+      <div class="geo-table-wrap">
+        <table class="geo-table">
+          <thead>
+            <tr>
+              <th>Biên lãi gộp trước Ads</th>
+              <th>Break-even ROAS tối thiểu</th>
+              <th>CPA tối đa (% trên giá bán)</th>
+              <th>Gợi ý vận hành</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>20%</td>
+              <td><code>5.00x</code></td>
+              <td>20% giá bán</td>
+              <td>Biên mỏng, cần tối ưu giá trị đơn (combo/upsell) trước khi scale Ads</td>
+            </tr>
+            <tr>
+              <td>30%</td>
+              <td><code>3.33x</code></td>
+              <td>30% giá bán</td>
+              <td>Theo dõi sát tỷ lệ hoàn hàng và tỷ lệ chốt đơn của Sales</td>
+            </tr>
+            <tr>
+              <td>40%</td>
+              <td><code>2.50x</code></td>
+              <td>40% giá bán</td>
+              <td>Ngưỡng phổ biến của hàng bán lẻ, dễ test 3–5 biến thể creative</td>
+            </tr>
+            <tr>
+              <td>50%</td>
+              <td><code>2.00x</code></td>
+              <td>50% giá bán</td>
+              <td>Dư địa tốt để chạy phễu kéo khách mới và remarketing</td>
+            </tr>
+            <tr>
+              <td>60%</td>
+              <td><code>1.67x</code></td>
+              <td>60% giá bán</td>
+              <td>Phù hợp dịch vụ/mỹ phẩm có biên cao, dễ mở rộng ngân sách</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Bài viết thực chiến về Ngân sách &amp; Đo lường doanh thu</h3>
+      <div class="related-links">
+        <a class="related-link-card" href="blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html">
+          <span>Chỉ số Performance</span>
+          <strong>Hiểu đúng CPM, CPC, CTR, CPA và ROAS trước khi chạy Ads</strong>
+        </a>
+        <a class="related-link-card" href="blog/cach-tinh-ty-le-chot-don-va-chi-phi-tren-moi-khach-hang.html">
+          <span>Đối soát doanh thu</span>
+          <strong>Cách tính tỷ lệ chốt đơn và chi phí thực tế để có 1 khách hàng</strong>
+        </a>
+        <a class="related-link-card" href="blog/khi-nao-nen-tat-nhom-quang-cao-dang-chay-lo.html">
+          <span>Tối ưu ngân sách</span>
+          <strong>Chạy quảng cáo mấy ngày không ra đơn thì nên tắt hay đợi thêm?</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="geo-section" id="faq-roas">
+      <h2>Câu hỏi thường gặp về ROAS hòa vốn &amp; CPA</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Break-even ROAS (ROAS hòa vốn) tính bằng công thức nào?</h3>
+          <p><code>Break-even ROAS = 1 / Biên lãi gộp trước quảng cáo (%)</code>. Ví dụ sản phẩm có biên lãi gộp 40% (0.4), thì Break-even ROAS = 1 / 0.4 = 2.50. Chiến dịch cần đạt ROAS trên 2.50 mới bắt đầu có lãi gộp.</p>
+        </article>
+        <article class="faq-item">
+          <h3>CPA tối đa và CPL tối đa khác nhau thế nào khi chạy Ads?</h3>
+          <p>CPA tối đa là chi phí quảng cáo trần cho 1 đơn hàng thành công (Giá bán trung bình &times; Biên lãi gộp). CPL tối đa là chi phí trần cho 1 Lead hoặc tin nhắn gửi về (CPA tối đa &times; Tỷ lệ chốt đơn của đội Sales).</p>
+        </article>
+        <article class="faq-item">
+          <h3>Vì sao cùng một sản phẩm nhưng mỗi doanh nghiệp lại có ngưỡng ROAS hòa vốn khác nhau?</h3>
+          <p>Vì giá vốn nhập hàng, phí sàn, phí vận chuyển, tỷ lệ hoàn hàng và chi phí vận hành của mỗi bên khác nhau. Biên lãi gộp trước Ads càng mỏng thì mức ROAS hòa vốn cần đạt càng cao.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="article-cta">
+      <div><h2>Bước tiếp theo: Chuẩn hóa Link UTM trước khi lên Ads</h2><p>Gắn tham số UTM chuẩn snake_case tiếng Việt để GA4 đọc sạch nguồn từng mẫu quảng cáo.</p></div>
+      <a class="cta-btn" href="tao-link-utm-tieng-viet.html">Mở Trình tạo Link UTM &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
+      <a href="tools.html">Bộ công cụ MarTech</a>
+      <a href="blog/">Blog kiến thức</a>
+      <a href="privacy.html">Chính sách bảo mật &amp; Biên tập</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var aov = document.getElementById("calc-aov");
+      var margin = document.getElementById("calc-margin");
+      var closeR = document.getElementById("calc-close");
+      var outRoas = document.getElementById("out-roas");
+      var outCpa = document.getElementById("out-cpa");
+      var outCpl = document.getElementById("out-cpl");
+      function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
+      function recalc() {
+        var vAov = Math.max(1000, parseFloat(aov.value) || 0);
+        var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
+        var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
+        var roas = 1 / vMargin;
+        var cpa = vAov * vMargin;
+        var cpl = cpa * vClose;
+        outRoas.textContent = roas.toFixed(2);
+        outCpa.textContent = fmt(cpa);
+        outCpl.textContent = fmt(cpl);
+      }
+      [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
+      recalc();
+    })();
+  </script>
+
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
