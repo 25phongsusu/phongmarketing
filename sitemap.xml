@@ -204,4 +204,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://phongpham-marketing.online/blog/tai-sao-quang-cao-nhieu-tin-nhan-nhung-it-don.html</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phongpham-marketing.online/blog/viet-creative-brief-hay-bi-sua-bai-nhieu-lan.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
