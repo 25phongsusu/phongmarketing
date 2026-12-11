@@ -258,4 +258,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://phongpham-marketing.online/blog/chatgpt-la-gi-cach-nguoi-moi-su-dung-hieu-qua-moi-ngay.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://phongpham-marketing.online/blog/marketing-automation-la-gi-sme-nen-tu-dong-hoa-khau-nao-truoc.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

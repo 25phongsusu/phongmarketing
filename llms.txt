@@ -34,6 +34,8 @@
 - Marketer có nền tảng kỹ thuật: Lợi thế thực tế khi làm việc với Dev & Chủ SME: https://phongpham-marketing.online/blog/marketer-co-nen-tang-ky-thuat-loi-the-khi-lam-viec-voi-dev-va-sme.html
 - Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút: https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html
 - Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng: https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html
+- Marketing Automation là gì? Doanh nghiệp SME nên tự động hóa khâu nào trước?: https://phongpham-marketing.online/blog/marketing-automation-la-gi-sme-nen-tu-dong-hoa-khau-nao-truoc.html
+- ChatGPT là gì? Cách người mới sử dụng hiệu quả mà không bị phụ thuộc: https://phongpham-marketing.online/blog/chatgpt-la-gi-cach-nguoi-moi-su-dung-hieu-qua-moi-ngay.html
 - Lộ trình 7 ngày làm quen AI từ con số 0 cho người đi làm không rành kỹ thuật: https://phongpham-marketing.online/blog/lo-trinh-7-ngay-lam-quen-ai-tu-con-so-0-cho-nguoi-di-lam.html
 - Cách dùng AI để học kỹ năng mới và xử lý việc văn phòng nhanh hơn mỗi ngày: https://phongpham-marketing.online/blog/dung-ai-de-hoc-ky-nang-moi-va-lam-viec-nhanh-hon-moi-ngay.html
 - 4 sai lầm phổ biến khiến người mới dùng AI càng làm càng mất thời gian: https://phongpham-marketing.online/blog/4-sai-lam-pho-bien-khi-nguoi-moi-su-dung-ai-trong-cong-viec.html
