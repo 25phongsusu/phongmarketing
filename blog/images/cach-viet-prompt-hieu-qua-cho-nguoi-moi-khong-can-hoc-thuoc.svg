@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Viết câu lệnh AI không cần công thức dài: Chỉ cần giao việc đủ 4 ý như nói với đồng nghiệp">
+  <rect width="1200" height="630" fill="#F7F5EF"/>
+  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • KỸ NĂNG VIẾT PROMPT</text>
+  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
+  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Viết câu lệnh AI không cần công thức dài:</text>
+  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Chỉ cần giao việc đủ 4 ý như nói với đồng nghiệp</text>
+  
+  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. BỐI CẢNH</text>
+  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
+  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Bạn là ai &amp; cho ai?</text>
+  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Nêu rõ ngành, tệp người đọc, mục đích</text>
+  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. VIỆC CẦN LÀM</text>
+  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
+  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Đầu ra cụ thể</text>
+  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Email, bảng so sánh, dàn ý hay tóm tắt</text>
+  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. RÀNG BUỘC &amp; MẪU</text>
+  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
+  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Độ dài &amp; giọng văn</text>
+  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Ngắn gọn, dễ hiểu, tránh từ ngữ sáo rỗng</text>
+  
+  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
+  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Prompt hay là giao đúng ngữ cảnh thật, không phải copy mẫu tiếng Anh dài 2 trang.</text>
+</svg>

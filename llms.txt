@@ -34,7 +34,13 @@
 - Marketer có nền tảng kỹ thuật: Lợi thế thực tế khi làm việc với Dev & Chủ SME: https://phongpham-marketing.online/blog/marketer-co-nen-tang-ky-thuat-loi-the-khi-lam-viec-voi-dev-va-sme.html
 - Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút: https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html
 - Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng: https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html
-- Trang tổng hợp Blog chia sẻ kiến thức Marketing (5 Pillar cho Intern Marketing & Chủ SME): https://phongpham-marketing.online/blog/
+- Lộ trình 7 ngày làm quen AI từ con số 0 cho người đi làm không rành kỹ thuật: https://phongpham-marketing.online/blog/lo-trinh-7-ngay-lam-quen-ai-tu-con-so-0-cho-nguoi-di-lam.html
+- Cách dùng AI để học kỹ năng mới và xử lý việc văn phòng nhanh hơn mỗi ngày: https://phongpham-marketing.online/blog/dung-ai-de-hoc-ky-nang-moi-va-lam-viec-nhanh-hon-moi-ngay.html
+- 4 sai lầm phổ biến khiến người mới dùng AI càng làm càng mất thời gian: https://phongpham-marketing.online/blog/4-sai-lam-pho-bien-khi-nguoi-moi-su-dung-ai-trong-cong-viec.html
+- Cách viết Prompt hiệu quả cho người mới: Không cần học thuộc công thức phức tạp: https://phongpham-marketing.online/blog/cach-viet-prompt-hieu-qua-cho-nguoi-moi-khong-can-hoc-thuoc.html
+- Mới học AI nên chọn ChatGPT, Gemini hay Claude? So sánh dễ hiểu để dùng ngay: https://phongpham-marketing.online/blog/chon-cong-cu-ai-nao-khi-moi-bat-dau-chatgpt-gemini-claude.html
+- AI là gì? Người mới bắt đầu nên hiểu thế nào cho đúng để khỏi bị ngợp: https://phongpham-marketing.online/blog/ai-la-gi-nguoi-moi-bat-dau-hieu-the-nao-cho-dung.html
+- Trang tổng hợp Blog chia sẻ kiến thức Marketing (7 Pillar cho Intern, Người mới AI & Chủ SME): https://phongpham-marketing.online/blog/
 - Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy: https://phongpham-marketing.online/blog/lap-ke-hoach-marketing-1-trang-giay.html
 
 ## Chứng chỉ chuyên môn
