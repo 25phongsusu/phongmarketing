@@ -112,7 +112,7 @@ def publish_due_posts(today_str: str) -> list[str]:
         if LLMS_TXT.exists():
             llms = LLMS_TXT.read_text(encoding="utf-8")
             if url not in llms:
-                line = f"- {title}: {url}\n"
+                line = f"- [{title}]({url})\n"
                 if "## Blog & Chia sẻ kiến thức (Kênh chính)" in llms:
                     llms = llms.replace(
                         "## Blog & Chia sẻ kiến thức (Kênh chính)\n",

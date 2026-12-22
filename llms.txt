@@ -18,70 +18,71 @@
 - Phối hợp Kinh doanh & CRM: Đối soát chất lượng khách hàng tiềm năng (Lead) và tỷ lệ chốt đơn thực tế với bộ phận Sales, hỗ trợ đồng bộ dữ liệu từ form quảng cáo về Google Sheets/CRM.
 
 ## Case Study & Tài liệu đính kèm
-- Portfolio tổng hợp: https://phongpham-marketing.online/
-- Case Study Madame Hoàng Vĩnh Hy (Du lịch & F&B): https://phongpham-marketing.online/case-study-madame-hoang-vinh-hy.pdf
-- Case Study Thương Banchan (F&B & Bán lẻ): https://phongpham-marketing.online/case-study-thuong-banchan.pdf
+- [Portfolio tổng hợp](https://phongpham-marketing.online/)
+- [Case Study Madame Hoàng Vĩnh Hy (Du lịch & F&B)](https://phongpham-marketing.online/case-study-madame-hoang-vinh-hy.pdf)
+- [Case Study Thương Banchan (F&B & Bán lẻ)](https://phongpham-marketing.online/case-study-thuong-banchan.pdf)
 - Kết quả nổi bật khác: Thử nghiệm ma trận 12 kịch bản video ngắn giúp doanh thu tháng tăng 150% (Dịch vụ Ô tô); Tái cấu trúc thông điệp 4C đạt ROAS 3.5x và giảm tỷ lệ chi phí/doanh thu từ 32% xuống 22% (Thời trang bán lẻ); Chuẩn hóa lọc form và bàn giao Sales giảm 35% chi phí mỗi lịch hẹn (Thẩm mỹ & Spa).
 
 ## Blog & Chia sẻ kiến thức (Kênh chính)
-- Bài toán ngành Ô tô: Khi video chủ lực hết hiệu quả và chi phí khách tăng 60%: https://phongpham-marketing.online/blog/xu-ly-khi-video-quang-cao-chu-luc-bi-bao-hoa.html
-- Rủi ro khi dồn toàn bộ ngân sách tháng vào đúng 1 mẫu quảng cáo duy nhất: https://phongpham-marketing.online/blog/don-het-tien-chay-1-bai-duy-nhat-khi-test-san-pham.html
-- Vì sao hễ nhân đôi ngân sách quảng cáo lên là giá mỗi đơn hàng lập tức tăng theo?: https://phongpham-marketing.online/blog/tang-ngan-sach-quang-cao-len-la-gia-don-tang-vot.html
-- ROAS báo 3.5x rất đẹp nhưng cuối tháng kiểm sổ vẫn lỗ: Chủ SME hay sót khoản nào?: https://phongpham-marketing.online/blog/nhin-roas-dep-nhung-cuoi-thang-van-lo.html
-- Ngồi đoán ý tưởng trong phòng máy lạnh thay vì hỏi thẳng đội Sales: https://phongpham-marketing.online/blog/lam-marketing-nhung-khong-noi-chuyen-voi-sales.html
-- Lỗi hay gặp của Intern: Thấy lượt thích và bình luận cao nhưng đơn hàng bằng không: https://phongpham-marketing.online/blog/intern-chay-ads-nham-lan-chi-so-tuong-tac-va-don-hang.html
-- Vì sao gửi Creative Brief cho Content và Design xong vẫn phải sửa đi sửa lại 5–6 lần?: https://phongpham-marketing.online/blog/viet-creative-brief-hay-bi-sua-bai-nhieu-lan.html
-- Tại sao quảng cáo ra rất nhiều tin nhắn nhưng doanh thu cuối tháng vẫn không tăng?: https://phongpham-marketing.online/blog/tai-sao-quang-cao-nhieu-tin-nhan-nhung-it-don.html
-- Bộ công cụ MarTech tương tác (Hub): https://phongpham-marketing.online/tools.html
-- Trình tạo Link UTM tiếng Việt chuẩn GA4: https://phongpham-marketing.online/tao-link-utm-tieng-viet.html
-- Máy tính Break-even ROAS & CPA hòa vốn: https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html
-- MarTech là gì? Người làm Marketing cần biết những công cụ nào để làm việc nhàn hơn?: https://phongpham-marketing.online/blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html
-- Marketer có nền tảng kỹ thuật: Lợi thế thực tế khi làm việc với Dev & Chủ SME: https://phongpham-marketing.online/blog/marketer-co-nen-tang-ky-thuat-loi-the-khi-lam-viec-voi-dev-va-sme.html
-- Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút: https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html
-- Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng: https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html
-- Marketing Automation là gì? Doanh nghiệp SME nên tự động hóa khâu nào trước?: https://phongpham-marketing.online/blog/marketing-automation-la-gi-sme-nen-tu-dong-hoa-khau-nao-truoc.html
-- ChatGPT là gì? Cách người mới sử dụng hiệu quả mà không bị phụ thuộc: https://phongpham-marketing.online/blog/chatgpt-la-gi-cach-nguoi-moi-su-dung-hieu-qua-moi-ngay.html
-- Lộ trình 7 ngày làm quen AI từ con số 0 cho người đi làm không rành kỹ thuật: https://phongpham-marketing.online/blog/lo-trinh-7-ngay-lam-quen-ai-tu-con-so-0-cho-nguoi-di-lam.html
-- Cách dùng AI để học kỹ năng mới và xử lý việc văn phòng nhanh hơn mỗi ngày: https://phongpham-marketing.online/blog/dung-ai-de-hoc-ky-nang-moi-va-lam-viec-nhanh-hon-moi-ngay.html
-- 4 sai lầm phổ biến khiến người mới dùng AI càng làm càng mất thời gian: https://phongpham-marketing.online/blog/4-sai-lam-pho-bien-khi-nguoi-moi-su-dung-ai-trong-cong-viec.html
-- Cách viết Prompt hiệu quả cho người mới: Không cần học thuộc công thức phức tạp: https://phongpham-marketing.online/blog/cach-viet-prompt-hieu-qua-cho-nguoi-moi-khong-can-hoc-thuoc.html
-- Mới học AI nên chọn ChatGPT, Gemini hay Claude? So sánh dễ hiểu để dùng ngay: https://phongpham-marketing.online/blog/chon-cong-cu-ai-nao-khi-moi-bat-dau-chatgpt-gemini-claude.html
-- AI là gì? Người mới bắt đầu nên hiểu thế nào cho đúng để khỏi bị ngợp: https://phongpham-marketing.online/blog/ai-la-gi-nguoi-moi-bat-dau-hieu-the-nao-cho-dung.html
-- Trang tổng hợp Blog chia sẻ kiến thức Marketing (7 Pillar cho Intern, Người mới AI & Chủ SME): https://phongpham-marketing.online/blog/
-- Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy: https://phongpham-marketing.online/blog/lap-ke-hoach-marketing-1-trang-giay.html
-- Người làm Marketing mới vào nghề cần biết những hàm Google Sheets nào?: https://phongpham-marketing.online/blog/bang-excel-va-google-sheets-quan-trong-the-nao-voi-marketer.html
-- Cách viết báo cáo công việc Marketing cuối tuần để sếp đọc là hiểu ngay: https://phongpham-marketing.online/blog/bao-cao-cong-viec-marketing-cho-sep-nhu-the-nao.html
-- Giải thích dễ hiểu CPM, CPC, CTR, CPA và ROAS cho người mới vào nghề: https://phongpham-marketing.online/blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html
-- Cách tính tỷ lệ chốt đơn và chi phí thực tế để có một khách hàng mua hàng: https://phongpham-marketing.online/blog/cach-tinh-ty-le-chot-don-va-chi-phi-tren-moi-khach-hang.html
-- Nên chạy quảng cáo tin nhắn (Inbox) hay chuyển đổi về trang đích (Landing Page)?: https://phongpham-marketing.online/blog/chay-ads-tin-nhan-hay-chay-chuyen-doi-web-tot-hon.html
-- Ngân sách 100.000đ một ngày có chạy được quảng cáo Facebook không?: https://phongpham-marketing.online/blog/chay-quang-cao-facebook-ngan-sach-nho-100k-mot-ngay.html
-- Không biết dùng Photoshop hoặc Illustrator có làm được Marketing không?: https://phongpham-marketing.online/blog/co-can-biet-thiet-ke-photoshop-moi-lam-duoc-marketing.html
-- Google Analytics 4 (GA4) dùng để làm gì và người mới nên xem phần nào trước?: https://phongpham-marketing.online/blog/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html
-- Intern Marketing chưa có kinh nghiệm nên chuẩn bị gì khi đi phỏng vấn?: https://phongpham-marketing.online/blog/intern-marketing-can-chuan-bi-gi-khi-di-phong-van.html
-- Chạy quảng cáo mấy ngày không ra đơn thì nên tắt hay đợi thêm?: https://phongpham-marketing.online/blog/khi-nao-nen-tat-nhom-quang-cao-dang-chay-lo.html
-- Cách làm Portfolio xin thực tập Marketing khi chưa từng chạy dự án thật: https://phongpham-marketing.online/blog/lam-portfolio-marketing-khi-chua-co-du-an-that.html
-- Cách tìm hiểu xem khách hàng thật sự quan tâm điều gì trước khi ngồi viết bài: https://phongpham-marketing.online/blog/lam-sao-de-nhan-biet-khach-hang-can-gi-khi-viet-content.html
-- Meta Pixel là gì và tại sao cứ chạy quảng cáo web là phải gắn nó?: https://phongpham-marketing.online/blog/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.html
-- Mới bắt đầu học Marketing nên đi từ Content, Ads hay SEO trước?: https://phongpham-marketing.online/blog/moi-hoc-marketing-nen-bat-dau-tu-khu-vuc-nao.html
-- Người mới làm nội dung quảng cáo nên học dựng video bằng CapCut hay Premiere?: https://phongpham-marketing.online/blog/nguoi-moi-lam-video-ads-nen-dung-capcut-hay-premiere.html
-- Khi được giao chạy một sản phẩm mới tinh chưa có dữ liệu cũ thì bắt đầu từ đâu?: https://phongpham-marketing.online/blog/nhan-san-pham-moi-chua-co-du-lieu-nen-bat-dau-ra-sao.html
-- Digital Marketing và Performance Marketing khác nhau ở điểm nào?: https://phongpham-marketing.online/blog/phan-biet-digital-marketing-va-performance-marketing.html
-- Tuần đầu tiên đi thực tập Marketing ở công ty cần quan sát và làm gì?: https://phongpham-marketing.online/blog/tuan-dau-tien-di-thuc-tap-marketing-nen-lam-gi.html
-- Bài viết quảng cáo trên Facebook nên viết dài hay viết ngắn thì dễ ra đơn?: https://phongpham-marketing.online/blog/viet-bai-quang-cao-dai-hay-ngan-thi-de-chot-don-hon.html
-- Làm gì khi đối thủ bán sản phẩm giống hệt mình nhưng giá rẻ hơn 20%?: https://phongpham-marketing.online/blog/xu-ly-nhu-the-nao-khi-doi-thu-chay-gia-re-hon-minh.html
+- [Bài toán ngành Ô tô: Khi video chủ lực hết hiệu quả và chi phí khách tăng 60%](https://phongpham-marketing.online/blog/xu-ly-khi-video-quang-cao-chu-luc-bi-bao-hoa.html)
+- [Rủi ro khi dồn toàn bộ ngân sách tháng vào đúng 1 mẫu quảng cáo duy nhất](https://phongpham-marketing.online/blog/don-het-tien-chay-1-bai-duy-nhat-khi-test-san-pham.html)
+- [Vì sao hễ nhân đôi ngân sách quảng cáo lên là giá mỗi đơn hàng lập tức tăng theo?](https://phongpham-marketing.online/blog/tang-ngan-sach-quang-cao-len-la-gia-don-tang-vot.html)
+- [ROAS báo 3.5x rất đẹp nhưng cuối tháng kiểm sổ vẫn lỗ: Chủ SME hay sót khoản nào?](https://phongpham-marketing.online/blog/nhin-roas-dep-nhung-cuoi-thang-van-lo.html)
+- [Ngồi đoán ý tưởng trong phòng máy lạnh thay vì hỏi thẳng đội Sales](https://phongpham-marketing.online/blog/lam-marketing-nhung-khong-noi-chuyen-voi-sales.html)
+- [Lỗi hay gặp của Intern: Thấy lượt thích và bình luận cao nhưng đơn hàng bằng không](https://phongpham-marketing.online/blog/intern-chay-ads-nham-lan-chi-so-tuong-tac-va-don-hang.html)
+- [Vì sao gửi Creative Brief cho Content và Design xong vẫn phải sửa đi sửa lại 5–6 lần?](https://phongpham-marketing.online/blog/viet-creative-brief-hay-bi-sua-bai-nhieu-lan.html)
+- [Tại sao quảng cáo ra rất nhiều tin nhắn nhưng doanh thu cuối tháng vẫn không tăng?](https://phongpham-marketing.online/blog/tai-sao-quang-cao-nhieu-tin-nhan-nhung-it-don.html)
+- [Bộ công cụ MarTech tương tác (Hub)](https://phongpham-marketing.online/tools.html)
+- [Trình tạo Link UTM tiếng Việt chuẩn GA4](https://phongpham-marketing.online/tao-link-utm-tieng-viet.html)
+- [Máy tính Break-even ROAS & CPA hòa vốn](https://phongpham-marketing.online/tinh-roas-hoa-von-cpa.html)
+- [MarTech là gì? Người làm Marketing cần biết những công cụ nào để làm việc nhàn hơn?](https://phongpham-marketing.online/blog/martech-la-gi-nguoi-lam-marketing-can-biet-gi.html)
+- [Marketer có nền tảng kỹ thuật: Lợi thế thực tế khi làm việc với Dev & Chủ SME](https://phongpham-marketing.online/blog/marketer-co-nen-tang-ky-thuat-loi-the-khi-lam-viec-voi-dev-va-sme.html)
+- [Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi ngay trong 5 phút](https://phongpham-marketing.online/blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html)
+- [Cách dùng AI hỗ trợ viết Creative Brief và biến thể quảng cáo mà không bị sáo rỗng](https://phongpham-marketing.online/blog/ung-dung-ai-viet-creative-brief-va-bien-the-quang-cao.html)
+- [Marketing Automation là gì? Doanh nghiệp SME nên tự động hóa khâu nào trước?](https://phongpham-marketing.online/blog/marketing-automation-la-gi-sme-nen-tu-dong-hoa-khau-nao-truoc.html)
+- [ChatGPT là gì? Cách người mới sử dụng hiệu quả mà không bị phụ thuộc](https://phongpham-marketing.online/blog/chatgpt-la-gi-cach-nguoi-moi-su-dung-hieu-qua-moi-ngay.html)
+- [Lộ trình 7 ngày làm quen AI từ con số 0 cho người đi làm không rành kỹ thuật](https://phongpham-marketing.online/blog/lo-trinh-7-ngay-lam-quen-ai-tu-con-so-0-cho-nguoi-di-lam.html)
+- [Cách dùng AI để học kỹ năng mới và xử lý việc văn phòng nhanh hơn mỗi ngày](https://phongpham-marketing.online/blog/dung-ai-de-hoc-ky-nang-moi-va-lam-viec-nhanh-hon-moi-ngay.html)
+- [4 sai lầm phổ biến khiến người mới dùng AI càng làm càng mất thời gian](https://phongpham-marketing.online/blog/4-sai-lam-pho-bien-khi-nguoi-moi-su-dung-ai-trong-cong-viec.html)
+- [Cách viết Prompt hiệu quả cho người mới: Không cần học thuộc công thức phức tạp](https://phongpham-marketing.online/blog/cach-viet-prompt-hieu-qua-cho-nguoi-moi-khong-can-hoc-thuoc.html)
+- [Mới học AI nên chọn ChatGPT, Gemini hay Claude? So sánh dễ hiểu để dùng ngay](https://phongpham-marketing.online/blog/chon-cong-cu-ai-nao-khi-moi-bat-dau-chatgpt-gemini-claude.html)
+- [AI là gì? Người mới bắt đầu nên hiểu thế nào cho đúng để khỏi bị ngợp](https://phongpham-marketing.online/blog/ai-la-gi-nguoi-moi-bat-dau-hieu-the-nao-cho-dung.html)
+- [Trang tổng hợp Blog chia sẻ kiến thức Marketing (7 Pillar cho Intern, Người mới AI & Chủ SME)](https://phongpham-marketing.online/blog/)
+- [Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy](https://phongpham-marketing.online/blog/lap-ke-hoach-marketing-1-trang-giay.html)
+- [Người làm Marketing mới vào nghề cần biết những hàm Google Sheets nào?](https://phongpham-marketing.online/blog/bang-excel-va-google-sheets-quan-trong-the-nao-voi-marketer.html)
+- [Cách viết báo cáo công việc Marketing cuối tuần để sếp đọc là hiểu ngay](https://phongpham-marketing.online/blog/bao-cao-cong-viec-marketing-cho-sep-nhu-the-nao.html)
+- [Giải thích dễ hiểu CPM, CPC, CTR, CPA và ROAS cho người mới vào nghề](https://phongpham-marketing.online/blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html)
+- [Cách tính tỷ lệ chốt đơn và chi phí thực tế để có một khách hàng mua hàng](https://phongpham-marketing.online/blog/cach-tinh-ty-le-chot-don-va-chi-phi-tren-moi-khach-hang.html)
+- [Nên chạy quảng cáo tin nhắn (Inbox) hay chuyển đổi về trang đích (Landing Page)?](https://phongpham-marketing.online/blog/chay-ads-tin-nhan-hay-chay-chuyen-doi-web-tot-hon.html)
+- [Ngân sách 100.000đ một ngày có chạy được quảng cáo Facebook không?](https://phongpham-marketing.online/blog/chay-quang-cao-facebook-ngan-sach-nho-100k-mot-ngay.html)
+- [Không biết dùng Photoshop hoặc Illustrator có làm được Marketing không?](https://phongpham-marketing.online/blog/co-can-biet-thiet-ke-photoshop-moi-lam-duoc-marketing.html)
+- [Google Analytics 4 (GA4) dùng để làm gì và người mới nên xem phần nào trước?](https://phongpham-marketing.online/blog/ga4-la-gi-va-nguoi-moi-can-hoc-phan-nao-truoc.html)
+- [Intern Marketing chưa có kinh nghiệm nên chuẩn bị gì khi đi phỏng vấn?](https://phongpham-marketing.online/blog/intern-marketing-can-chuan-bi-gi-khi-di-phong-van.html)
+- [Chạy quảng cáo mấy ngày không ra đơn thì nên tắt hay đợi thêm?](https://phongpham-marketing.online/blog/khi-nao-nen-tat-nhom-quang-cao-dang-chay-lo.html)
+- [Cách làm Portfolio xin thực tập Marketing khi chưa từng chạy dự án thật](https://phongpham-marketing.online/blog/lam-portfolio-marketing-khi-chua-co-du-an-that.html)
+- [Cách tìm hiểu xem khách hàng thật sự quan tâm điều gì trước khi ngồi viết bài](https://phongpham-marketing.online/blog/lam-sao-de-nhan-biet-khach-hang-can-gi-khi-viet-content.html)
+- [Meta Pixel là gì và tại sao cứ chạy quảng cáo web là phải gắn nó?](https://phongpham-marketing.online/blog/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.html)
+- [Mới bắt đầu học Marketing nên đi từ Content, Ads hay SEO trước?](https://phongpham-marketing.online/blog/moi-hoc-marketing-nen-bat-dau-tu-khu-vuc-nao.html)
+- [Người mới làm nội dung quảng cáo nên học dựng video bằng CapCut hay Premiere?](https://phongpham-marketing.online/blog/nguoi-moi-lam-video-ads-nen-dung-capcut-hay-premiere.html)
+- [Khi được giao chạy một sản phẩm mới tinh chưa có dữ liệu cũ thì bắt đầu từ đâu?](https://phongpham-marketing.online/blog/nhan-san-pham-moi-chua-co-du-lieu-nen-bat-dau-ra-sao.html)
+- [Digital Marketing và Performance Marketing khác nhau ở điểm nào?](https://phongpham-marketing.online/blog/phan-biet-digital-marketing-va-performance-marketing.html)
+- [Tuần đầu tiên đi thực tập Marketing ở công ty cần quan sát và làm gì?](https://phongpham-marketing.online/blog/tuan-dau-tien-di-thuc-tap-marketing-nen-lam-gi.html)
+- [Bài viết quảng cáo trên Facebook nên viết dài hay viết ngắn thì dễ ra đơn?](https://phongpham-marketing.online/blog/viet-bai-quang-cao-dai-hay-ngan-thi-de-chot-don-hon.html)
+- [Làm gì khi đối thủ bán sản phẩm giống hệt mình nhưng giá rẻ hơn 20%?](https://phongpham-marketing.online/blog/xu-ly-nhu-the-nao-khi-doi-thu-chay-gia-re-hon-minh.html)
 
 ## Chứng chỉ chuyên môn
-- Google Analytics Certification (GA4 - 2026) — Google Skillshop: https://skillshop.credential.net/df986a27-3711-445f-87ce-f4dedb38e44a#acc.qcfzIast
-- Inbound Marketing Certified (2026–2028) — HubSpot Academy: https://phongpham-marketing.online/hubspot-inbound-marketing-certification.png
-- SEO Crash Course with Brian Dean (hiệu lực đến 10/2027) — Semrush Academy: https://phongpham-marketing.online/semrush-seo-crash-course-brian-dean.pdf
+- [Google Analytics Certification (GA4 - 2026) — Google Skillshop](https://skillshop.credential.net/df986a27-3711-445f-87ce-f4dedb38e44a#acc.qcfzIast)
+- [Inbound Marketing Certified (2026–2028) — HubSpot Academy](https://phongpham-marketing.online/hubspot-inbound-marketing-certification.png)
+- [SEO Crash Course with Brian Dean (hiệu lực đến 10/2027) — Semrush Academy](https://phongpham-marketing.online/semrush-seo-crash-course-brian-dean.pdf)
 
 ## Liên hệ tuyển dụng & phỏng vấn
 - Email: phongpdt.work@gmail.com
 - Điện thoại: 0813.467.885
 - Zalo: 0705.157.813
-- LinkedIn: https://www.linkedin.com/in/phong-pham-marketing/
-- Facebook: https://www.facebook.com/phongphammarketing/
-- GitHub: https://github.com/25phongsusu
-- About.me: https://about.me/phongphammarketing
-- Viblo: https://viblo.asia/u/phongphammarketing
-- Chính sách bảo mật & Quy chuẩn biên tập: https://phongpham-marketing.online/privacy.html
+- [LinkedIn](https://www.linkedin.com/in/phong-pham-marketing/)
+- [Facebook](https://www.facebook.com/phongphammarketing/)
+- [GitHub](https://github.com/25phongsusu)
+- [About.me](https://about.me/phongphammarketing)
+- [Viblo](https://viblo.asia/u/phongphammarketing)
+- [Medium](https://medium.com/@25phongsusu)
+- [Chính sách bảo mật & Quy chuẩn biên tập](https://phongpham-marketing.online/privacy.html)
