@@ -78,14 +78,55 @@
   }
   </script>
   <link rel="stylesheet" href="blog.css">
+  <!-- Google tag (gtag.js - GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Xử lý video bão hòa</div>
     <span class="article-tag">Pillar 03 &bull; Case Study</span>
@@ -144,10 +185,13 @@
       <p>Khi đã dựng xong 2–3 biến thể mới theo Cấp 1 và Cấp 2, hãy thả vào chiến dịch chạy song song vài ngày để hệ thống chuyển dịch dần ngân sách. Video cũ đôi khi vẫn chạy ổn ở những khung giờ hoặc vị trí hiển thị còn sót, chỉ tắt hẳn khi giá CPA của nó vượt ngưỡng cắt lỗ và các biến thể mới đã ổn định.</p>
 
       <h2 id="muc-4">4. Thói quen dự phòng: Luôn sản xuất gối đầu mỗi tuần</h2>
-      <p>Sai lầm lớn nhất là đợi đến lúc video chủ lực chết hẳn mới cuống cuồng đi viết kịch bản quay mới — lúc đó doanh số bị hụt mất cả tuần chờ dựng. Hãy giữ nhịp mỗi tuần dựng sẵn 2 mở đầu mới cho các video đang chạy tốt nhất để thay thế kịp thời ngay khi thấy đường CTR có dấu hiệu đi xuống.</p>
+      <p>Sai lầm hay gặp là đợi đến lúc video chủ lực chết hẳn mới vội viết kịch bản quay mới, khiến doanh số bị hụt mất cả tuần chờ dựng. Hãy giữ nhịp mỗi tuần dựng sẵn 2 mở đầu mới cho các video đang chạy tốt nhất để thay kịp ngay khi thấy đường CTR có dấu hiệu đi xuống.</p>
 
       <h2 id="muc-5">5. Mở rộng tệp người xem mới song song với việc đổi mở đầu</h2>
-      <p>Đôi khi video chưa hẳn đã chán, mà là nhóm đối tượng bạn nhắm chọn ban đầu quá nhỏ (chỉ vài trăm nghìn người ở một thành phố) nên thuật toán đã quét gần hết lượt xem. Bên cạnh việc thay 3 giây mở đầu theo Cấp 1, hãy thử nhân bản sang một nhóm quảng cáo mới bỏ bớt các sở thích hẹp, chỉ giữ độ tuổi, giới tính và khu vực chính để thuật toán có thêm không gian tìm khách hàng mới. Ngoài ra, đừng quên loại trừ những người đã mua hàng trong 30 ngày gần nhất để ngân sách không tiếp tục hiển thị lặp lại cho người đã chốt đơn xong.</p>
+      <p>Đôi khi video chưa hẳn đã chán, mà nhóm đối tượng bạn nhắm chọn ban đầu quá nhỏ (chỉ vài trăm nghìn người ở một thành phố) nên thuật toán đã quét gần hết lượt xem. Song song với việc thay 3 giây mở đầu theo Cấp 1, hãy thử nhân bản sang một nhóm quảng cáo mới bỏ bớt các sở thích hẹp, chỉ giữ độ tuổi, giới tính và khu vực chính để thuật toán có thêm không gian tìm khách mới. Đừng quên loại trừ những người đã mua hàng trong 30 ngày gần nhất để ngân sách không tiếp tục lặp lại cho khách đã chốt đơn.</p>
+      <p>Trước khi quyết định tắt hẳn video cũ hay đẩy ngân sách sang biến thể mới, hãy đối chiếu chi phí thực tế với điểm hòa vốn trên <a href="../tinh-roas-hoa-von-cpa.html">máy tính ROAS hòa vốn và CPA</a> để không tắt nhầm mẫu vẫn còn mang lại lãi ròng.</p>
+
+            <p class="source-note">Tham chiếu chuyên môn: Dấu hiệu mỏi nội dung quảng cáo (Ad Fatigue / Frequency & CTR decay) theo hướng dẫn của Meta Business Help Center và TikTok Ads Manager.</p>
 
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
@@ -172,5 +216,22 @@
       <a class="cta-btn" href="../#case-studies">Xem Portfolio &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

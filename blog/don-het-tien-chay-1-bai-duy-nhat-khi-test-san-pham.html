@@ -78,14 +78,55 @@
   }
   </script>
   <link rel="stylesheet" href="blog.css">
+  <!-- Google tag (gtag.js - GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Không dồn tiền vào 1 bài</div>
     <span class="article-tag">Pillar 02 &bull; Ngân sách &amp; Doanh thu</span>
@@ -142,7 +183,10 @@
       <p>Nếu cả 3 mẫu đều có CTR dưới 0,8%, vấn đề thường nằm ở cách thể hiện hình ảnh/tiêu đề chưa thu hút. Nếu có 1 mẫu đạt CTR cao trên 2% và giá tin nhắn rẻ hơn một nửa so với 2 mẫu kia, bạn đã tìm ra "góc thắng" để sản xuất thêm 2–3 biến thể xoay quanh góc đó ở tuần tiếp theo, thay vì phải đoán mò từ đầu.</p>
 
       <h2 id="muc-5">5. Ghi lại thư viện các góc test đã chạy để dùng cho sản phẩm sau</h2>
-      <p>Sau mỗi đợt thử nghiệm 3 góc nội dung, hãy lưu lại kết quả ngắn gọn vào một bảng theo dõi: góc nào thắng, CTR bao nhiêu, CPA bao nhiêu và khách hay hỏi gì ở phần bình luận. Chỉ sau 3–4 chiến dịch, bạn sẽ có sẵn bộ công thức riêng cho ngành hàng của công ty mình, giúp những lần ra mắt sản phẩm tiếp theo rút ngắn thời gian dò đường xuống chỉ còn một nửa.</p>
+      <p>Sau mỗi đợt thử nghiệm 3 góc nội dung, hãy lưu lại kết quả ngắn gọn vào một bảng theo dõi: góc nào thắng, CTR bao nhiêu, CPA bao nhiêu và khách hay hỏi gì ở phần bình luận. Nhớ gắn mã UTM riêng cho từng góc nội dung bằng <a href="../tao-link-utm-tieng-viet.html">trình tạo link UTM tiếng Việt</a> để cuối tuần nhìn thẳng vào Google Analytics hoặc bảng Sales là biết chính xác mẫu nào mang về đơn thật chứ không chỉ nhiều lượt tương tác.</p>
+      <p>Sau 3–4 chiến dịch ghi chép đều, bạn sẽ có sẵn bộ công thức riêng cho ngành hàng của công ty mình, giúp những lần ra mắt sản phẩm tiếp theo rút ngắn thời gian dò đường đáng kể.</p>
+
+            <p class="source-note">Tham chiếu chuyên môn: Nguyên tắc thử nghiệm nhiều biến thể nội dung (Creative Testing / 3-Angle Testing) theo tài liệu Meta Ads Creative Best Practices và kinh nghiệm chia ngân sách test cho SME.</p>
 
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
@@ -167,5 +211,22 @@
       <a class="cta-btn" href="../#contact">Liên hệ trao đổi &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

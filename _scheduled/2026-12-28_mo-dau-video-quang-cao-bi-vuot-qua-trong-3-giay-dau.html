@@ -79,14 +79,55 @@
   }
   </script>
   <link rel="stylesheet" href="blog.css">
+  <!-- Google tag (gtag.js - GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / 5 lỗi mở đầu video quảng cáo</div>
     <span class="article-tag">Pillar 04 &bull; Creative &amp; Trang đích</span>
@@ -147,6 +188,8 @@
       <h2 id="muc-4">4. Đo chỉ số Thumbstop Rate để biết Hook mới có thắng Hook cũ không</h2>
       <p>Trên Meta Ads Manager, bạn có thể tự tạo một chỉ số tùy chỉnh là <strong>Thumbstop Rate = (Lượt phát video 3 giây / Lượt hiển thị) &times; 100%</strong>. Nếu tỷ lệ này dưới 20%, hãy giữ nguyên phần thân video và quay lại đúng 3 đoạn mở đầu khác nhau để kiểm thử — đây là cách tiết kiệm thời gian sản xuất và kéo giảm chi phí mỗi đơn hàng nhanh nhất.</p>
 
+            <p class="source-note">Tham chiếu chuyên môn: Chỉ số giữ chân 3 giây đầu (Thumbstop Rate) trên Meta Reels và TikTok Ads.</p>
+
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
         <ul>
@@ -170,5 +213,22 @@
       <a class="cta-btn" href="../#capabilities">Xem Portfolio &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

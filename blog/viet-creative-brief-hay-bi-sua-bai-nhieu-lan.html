@@ -32,7 +32,7 @@
         "headline": "Vì sao gửi Creative Brief cho Content và Design xong vẫn phải sửa đi sửa lại 5–6 lần?",
         "description": "Khắc phục lỗi viết Creative Brief mơ hồ khiến team Content và Design phải sửa nhiều lần.",
         "datePublished": "2026-12-07",
-        "dateModified": "2026-12-07",
+        "dateModified": "2026-12-22",
         "inLanguage": "vi",
         "image": "https://phongpham-marketing.online/blog/images/viet-creative-brief-hay-bi-sua-bai-nhieu-lan.webp",
         "mainEntityOfPage": "https://phongpham-marketing.online/blog/viet-creative-brief-hay-bi-sua-bai-nhieu-lan.html",
@@ -88,12 +88,45 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Lỗi viết Creative Brief</div>
     <span class="article-tag">Pillar 01 &bull; Nền tảng &amp; Quy trình</span>
@@ -125,7 +158,7 @@
 
     <article class="prose">
       <p>Một cảnh tượng rất quen ở các đội nhóm Marketing là bạn Content hoặc Performance viết xong yêu cầu thiết kế (Creative Brief) gửi qua cho Designer hoặc bạn quay dựng, đến lúc nhận sản phẩm trả về lại thấy lệch hoàn toàn ý ban đầu. Thế là hai bên sửa đi sửa lại 4–5 vòng mất cả tuần lễ, lỡ luôn nhịp lên chiến dịch mới.</p>
-      <p>Trong đa số trường hợp, lỗi không nằm ở tay nghề của Designer hay Editor, mà nằm ở chỗ bản Brief ban đầu viết quá chung chung — toàn những tính từ cảm tính như "làm cho sang trọng, hiện đại, nổi bật sản phẩm, bắt mắt giới trẻ".</p>
+      <p>Trong đa số trường hợp, lỗi không nằm ở tay nghề của Designer hay Editor, mà nằm ở chỗ bản Brief ban đầu viết quá chung chung, toàn tính từ cảm tính như "làm cho sang trọng, hiện đại, nổi bật sản phẩm, bắt mắt giới trẻ".</p>
 
       <h2 id="muc-1">1. Tại sao Designer không thể đọc suy nghĩ qua các từ cảm tính?</h2>
       <p>Cùng một từ "sang trọng", với người viết bài có thể là nền kem chữ mảnh tối giản, nhưng với bạn thiết kế lại là nền đen ánh vàng kim. Tương tự, ghi "chữ nổi bật lên" mà không nói rõ trong 5 dòng nội dung thì dòng nào là chữ to nhất (Focal Point) sẽ khiến Designer tự chọn đại một câu theo mắt thẩm mỹ chứ không theo logic bán hàng.</p>
@@ -180,5 +213,22 @@
       <a class="cta-btn" href="../#capabilities">Xem Portfolio &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

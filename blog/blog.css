@@ -122,7 +122,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .filter-btn.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 
 .blog-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 22px; padding: 20px 0 72px;
 }
 .blog-card {
@@ -204,7 +204,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   font: 800 1.42rem/1.28 var(--display); letter-spacing: -0.02em;
   margin: 34px 0 12px; scroll-margin-top: 88px;
 }
-.prose p { margin: 0 0 18px; font-size: 1.02rem; }
+.prose p { margin: 0 0 18px; font-size: 1.02rem; overflow-wrap: anywhere; }
+.prose code { font-family: var(--mono); font-size: 0.9em; overflow-wrap: anywhere; background: var(--paper-deep); padding: 2px 6px; border-radius: 4px; }
 .prose ul, .prose ol { margin: 0 0 20px; padding-left: 22px; }
 .prose li { margin-bottom: 10px; font-size: 1rem; }
 .prose blockquote {

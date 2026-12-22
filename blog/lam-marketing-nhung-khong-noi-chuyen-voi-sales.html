@@ -32,7 +32,7 @@
         "headline": "Ngồi đoán ý tưởng trong phòng máy lạnh thay vì hỏi thẳng đội Sales",
         "description": "Cách lấy insight khách hàng thật từ bộ phận Sales để làm mới nội dung quảng cáo.",
         "datePublished": "2026-12-11",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-22",
         "inLanguage": "vi",
         "image": "https://phongpham-marketing.online/blog/images/lam-marketing-nhung-khong-noi-chuyen-voi-sales.webp",
         "mainEntityOfPage": "https://phongpham-marketing.online/blog/lam-marketing-nhung-khong-noi-chuyen-voi-sales.html",
@@ -78,14 +78,55 @@
   }
   </script>
   <link rel="stylesheet" href="blog.css">
+  <!-- Google tag (gtag.js - GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Hỏi ý tưởng từ Sales</div>
     <span class="article-tag">Pillar 01 &bull; Nền tảng &amp; Quy trình</span>
@@ -116,7 +157,7 @@
     </nav>
 
     <article class="prose">
-      <p>Ở nhiều công ty vừa và nhỏ, phòng Marketing và đội Sales thường ngồi cách nhau chỉ vài bước chân nhưng lại làm việc như hai thế giới tách biệt. Marketing lo viết bài, quay clip và chạy quảng cáo lấy đủ số lượng tin nhắn KPI; Sales lo gọi điện, trực chat và than phiền "khách tuần này toàn khách rác, không chốt được ai". Khi hai bên không ngồi nói chuyện với nhau, ngân sách công ty cứ thế trôi đi dù ai cũng thấy mình đã làm hết sức.</p>
+      <p>Ở nhiều công ty vừa và nhỏ, phòng Marketing và đội Sales thường ngồi cách nhau chỉ vài bước chân nhưng lại làm việc như hai thế giới tách biệt. Marketing lo viết bài, quay clip và chạy quảng cáo lấy đủ số lượng tin nhắn KPI; Sales lo gọi điện, trực chat và than phiền "khách tuần này toàn khách rác, không chốt được ai". Khi hai bên không ngồi nói chuyện với nhau, ngân sách công ty cứ thế trôi đi dù ai cũng thấy mình đã làm đủ việc.</p>
 
       <h2 id="muc-1">1. Những gì Sales biết mà báo cáo quảng cáo không bao giờ hiện lên</h2>
       <p>Trình quản lý quảng cáo chỉ báo cho bạn biết có 80 người bấm nhắn tin với giá 35.000đ/tin nhắn. Nó không hề nói cho bạn biết trong 80 người đó có tới 45 người tưởng sản phẩm này giá 99.000đ trong khi giá thật là 650.000đ, hay 20 người đang ở tỉnh lẻ nơi công ty chưa giao hàng kịp. Chỉ có bạn nhân viên Sales trực tiếp nghe máy và nhắn tin từng người mới nắm rõ lý do thực sự khiến khách từ chối.</p>
@@ -139,10 +180,12 @@
       <p>Bạn không cần những cuộc họp dài 2 tiếng căng thẳng. Chỉ cần một file Google Sheets dùng chung có cột ghi chú trạng thái của Sales (Chốt / Đang chăm / Sai tệp / Chê giá) gắn theo tên chiến dịch hoặc mã bài viết. Mỗi sáng thứ Hai, hai bên ngồi xem chung đúng 15 phút trên 20 khách hàng gần nhất chưa chốt được. Cách làm này biến Marketing và Sales từ thế đối đầu đổ lỗi thành một đội cùng kéo doanh thu.</p>
 
       <h2 id="muc-4">4. Mẹo nhỏ cho Intern và Junior: Xin ngồi nghe Sales tư vấn 1 buổi</h2>
-      <p>Nếu bạn mới vào công ty làm Content hoặc chạy Ads, hãy xin trưởng nhóm cho ngồi cạnh bạn Sales giỏi nhất khoảng 1–2 tiếng hoặc xin đọc lại 50 đoạn chat chốt đơn thành công. Bạn sẽ thu về hàng tá câu hỏi cửa miệng của khách hàng, cách họ xưng hô và điểm chạm khiến họ yên tâm chuyển khoản — thứ mà không khóa học lý thuyết nào dạy sát bằng thực tế tại chính công ty bạn đang làm.</p>
+      <p>Nếu bạn mới vào công ty làm Content hoặc chạy Ads, hãy xin trưởng nhóm cho ngồi cạnh bạn Sales giỏi nhất khoảng 1–2 tiếng hoặc xin đọc lại 50 đoạn chat chốt đơn thành công. Bạn sẽ thu về hàng tá câu hỏi cửa miệng của khách hàng, cách họ xưng hô và điểm chạm khiến họ yên tâm chuyển khoản, thứ không khóa học lý thuyết nào dạy sát bằng thực tế tại chính công ty bạn đang làm.</p>
 
       <h2 id="muc-5">5. Hai chỉ số chung giúp gắn kết KPI của Marketing và Sales</h2>
       <p>Thay vì chỉ giao KPI "số tin nhắn" cho Marketing và "doanh thu" cho Sales, cách làm công bằng nhất ở công ty nhỏ là gắn thêm <strong>tỷ lệ khách chất lượng (SQL Rate)</strong> cho Marketing (ví dụ ít nhất 60% số điện thoại thu về phải đúng khu vực và đúng nhu cầu) và <strong>tốc độ phản hồi dưới 5 phút</strong> cho Sales. Khi cả hai cùng nhìn về một chỉ số trung gian, mọi cuộc trao đổi đều xoay quanh giải pháp thực tế thay vì đổ lỗi qua lại.</p>
+
+            <p class="source-note">Tham chiếu chuyên môn: Thực tế đối soát chất lượng khách hàng tiềm năng (SQL Rate) và thời gian phản hồi Lead giữa đội Marketing và Sales tại doanh nghiệp vừa và nhỏ.</p>
 
       <section class="related-posts">
         <h2>Bài viết liên quan cùng chủ đề</h2>
@@ -167,5 +210,22 @@
       <a class="cta-btn" href="../#case-studies">Xem Case Study &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

@@ -78,14 +78,55 @@
   }
   </script>
   <link rel="stylesheet" href="blog.css">
+  <!-- Google tag (gtag.js - GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
 </head>
 <body>
-  <header class="site-header">
+    <header class="site-header">
     <div class="nav-shell">
-      <a class="wordmark" href="../">Phong Phạm Marketing</a>
-      <nav class="nav-links"><a href="../">Portfolio</a><a href="./">Blog</a><a href="../#contact">Liên hệ</a></nav>
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới">
+          <span class="status-pulse"></span>
+          <span>Sẵn sàng công việc</span>
+        </div>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+
+      <a class="nav-cta-btn" href="../#contact">
+        <span>Liên hệ</span>
+        <span>&rarr;</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
     </div>
   </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
   <main class="article-shell">
     <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Tăng ngân sách bị đắt</div>
     <span class="article-tag">Pillar 02 &bull; Ngân sách &amp; Doanh thu</span>
@@ -116,7 +157,7 @@
 
     <article class="prose">
       <p>Đây là nỗi ám ảnh chung của gần như mọi người chạy Performance Ads: đang có một chiến dịch chạy 300.000đ/ngày rất êm, giá đơn chỉ 60.000đ. Thấy ngon ăn, bạn hoặc sếp quyết định tăng vọt ngân sách lên 1.500.000đ/ngày để mong thu về số đơn gấp 5 lần. Nhưng ngay hôm sau, tiền tiêu hết veo mà giá mỗi đơn nhảy lên 150.000đ–200.000đ.</p>
-      <p>Hiện tượng này không phải do nền tảng "ăn gian" khi bạn tăng tiền, mà là hệ quả tự nhiên của cơ chế đấu giá và mở rộng tệp phân phối.</p>
+      <p>Hiện tượng này là hệ quả tự nhiên của cơ chế đấu giá và mở rộng tệp phân phối.</p>
 
       <h2 id="muc-1">1. Hai lý do khiến giá đơn đội lên khi tăng ngân sách quá gắt</h2>
       <ul>
@@ -142,7 +183,8 @@
       <p>Bạn không thể dùng mãi 1 tấm ảnh hoặc 1 video quay từ tháng trước để tiêu 2–3 triệu mỗi ngày với giá đơn như lúc chạy 200.000đ/ngày. Trước khi tăng ngân sách lên gấp đôi, hãy chuẩn bị sẵn 2–3 góc tiếp cận nội dung mới (mở đầu khác, bối cảnh khác, đánh vào nhóm khách rộng hơn) để hệ thống có đủ "đạn" phân phối cho tệp mới mà không bị tăng tần suất lặp lại quá nhanh.</p>
 
       <h2 id="muc-4">4. Checklist 3 bước trước khi quyết định nâng tiền gấp đôi</h2>
-      <p>Trước khi bấm tăng ngân sách, hãy kiểm tra nhanh 3 điều kiện: nhóm quảng cáo đó đã chạy ổn định ít nhất 5 ngày liên tiếp chưa; tần suất hiển thị có đang dưới mức 2,2 không; và đội ngũ tư vấn/kho hàng có đủ người trả lời tin nhắn, đóng gói đơn hàng nếu lượng khách tăng lên gấp rưỡi vào ngày mai không. Tăng tiền khi hậu cần chưa sẵn sàng chỉ khiến khách chờ lâu rồi hủy đơn, làm CPA đội lên nhanh hơn nữa.</p>
+      <p>Trước khi bấm tăng ngân sách, hãy kiểm tra nhanh 3 điều kiện: nhóm quảng cáo đó đã chạy ổn định ít nhất 5 ngày liên tiếp chưa; tần suất hiển thị có đang dưới mức 2,2 không; và đội ngũ tư vấn, kho hàng có đủ người trả lời tin nhắn, đóng gói đơn nếu lượng khách tăng gấp rưỡi vào ngày mai không. Tăng tiền khi hậu cần chưa sẵn sàng chỉ khiến khách chờ lâu rồi hủy đơn, làm CPA đội lên nhanh hơn. Bạn có thể nhẩm sẵn trần chi phí tối đa mỗi đơn tại <a href="../tinh-roas-hoa-von-cpa.html">máy tính ROAS hòa vốn và CPA</a> trước khi nâng ngân sách.</p>
+      <p>Một nguyên tắc thực dụng khi tăng tiền: luôn giữ bản ghi lịch sử ngày giờ đổi ngân sách trong Google Sheets (ví dụ tăng từ 300k lên 400k sáng thứ Hai). Sau 48–72 giờ, nhìn lại biến động CPM, CTR và tỷ lệ chốt thật để quyết định giữ nguyên, tăng tiếp hay hạ về mức an toàn thay vì chỉnh theo cảm tính mỗi tối.</p>
 
       <p class="source-note">Tham chiếu kỹ thuật: Meta Business Help Center lưu ý rằng việc thay đổi ngân sách đáng kể trên Ad Set đang hoạt động có thể đặt lại (reset) giai đoạn máy học và khiến CPA biến động tạm thời.</p>
 
@@ -169,5 +211,22 @@
       <a class="cta-btn" href="../#marketing-planning">Xem quy trình &rarr;</a>
     </section>
   </main>
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button');
+      var menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      menu.querySelectorAll('a').forEach(function(a){
+        a.addEventListener('click', function(){
+          menu.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
