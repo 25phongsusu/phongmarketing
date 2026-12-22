@@ -26,8 +26,8 @@ def extract_meta(text: str, name: str, default: str = "") -> str:
 def strip_scheduled_meta(text: str) -> str:
     """Remove internal scheduling meta tags before publishing to blog/."""
     return re.sub(
-        r'\s*<meta\s+name=["\'](?:publish-date|blog-title|blog-pillar|blog-pillar-label|blog-audience|blog-excerpt)["\'][^>]*>\r?\n?',
-        "\n",
+        r'\r?\n?[ \t]*<meta\s+name=["\'](?:publish-date|blog-title|blog-pillar|blog-pillar-label|blog-audience|blog-excerpt)["\'][^>]*>',
+        "",
         text,
         flags=re.IGNORECASE,
     )

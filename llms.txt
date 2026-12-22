@@ -49,21 +49,6 @@
 - AI là gì? Người mới bắt đầu nên hiểu thế nào cho đúng để khỏi bị ngợp: https://phongpham-marketing.online/blog/ai-la-gi-nguoi-moi-bat-dau-hieu-the-nao-cho-dung.html
 - Trang tổng hợp Blog chia sẻ kiến thức Marketing (7 Pillar cho Intern, Người mới AI & Chủ SME): https://phongpham-marketing.online/blog/
 - Cách dùng STP, 4P và 4C để viết bản kế hoạch Marketing gọn trong 1 trang giấy: https://phongpham-marketing.online/blog/lap-ke-hoach-marketing-1-trang-giay.html
-
-## Chứng chỉ chuyên môn
-- Google Analytics Certification (GA4 - 2026) — Google Skillshop: https://skillshop.credential.net/df986a27-3711-445f-87ce-f4dedb38e44a#acc.qcfzIast
-- Inbound Marketing Certified (2026–2028) — HubSpot Academy: https://phongpham-marketing.online/hubspot-inbound-marketing-certification.png
-- SEO Crash Course with Brian Dean (hiệu lực đến 10/2027) — Semrush Academy: https://phongpham-marketing.online/semrush-seo-crash-course-brian-dean.pdf
-
-## Liên hệ tuyển dụng & phỏng vấn
-- Email: phongpdt.work@gmail.com
-- Điện thoại: 0813.467.885
-- Zalo: 0705.157.813
-- LinkedIn: https://www.linkedin.com/in/phong-pham-marketing/
-- Facebook: https://www.facebook.com/phongphammarketing/
-- GitHub: https://github.com/25phongsusu
-- About.me: https://about.me/phongphammarketing
-- Viblo: https://viblo.asia/u/phongphammarketing
 - Người làm Marketing mới vào nghề cần biết những hàm Google Sheets nào?: https://phongpham-marketing.online/blog/bang-excel-va-google-sheets-quan-trong-the-nao-voi-marketer.html
 - Cách viết báo cáo công việc Marketing cuối tuần để sếp đọc là hiểu ngay: https://phongpham-marketing.online/blog/bao-cao-cong-viec-marketing-cho-sep-nhu-the-nao.html
 - Giải thích dễ hiểu CPM, CPC, CTR, CPA và ROAS cho người mới vào nghề: https://phongpham-marketing.online/blog/cac-thuat-ngu-cpm-cpc-ctr-cpa-roas-cho-nguoi-moi.html
@@ -84,3 +69,19 @@
 - Tuần đầu tiên đi thực tập Marketing ở công ty cần quan sát và làm gì?: https://phongpham-marketing.online/blog/tuan-dau-tien-di-thuc-tap-marketing-nen-lam-gi.html
 - Bài viết quảng cáo trên Facebook nên viết dài hay viết ngắn thì dễ ra đơn?: https://phongpham-marketing.online/blog/viet-bai-quang-cao-dai-hay-ngan-thi-de-chot-don-hon.html
 - Làm gì khi đối thủ bán sản phẩm giống hệt mình nhưng giá rẻ hơn 20%?: https://phongpham-marketing.online/blog/xu-ly-nhu-the-nao-khi-doi-thu-chay-gia-re-hon-minh.html
+
+## Chứng chỉ chuyên môn
+- Google Analytics Certification (GA4 - 2026) — Google Skillshop: https://skillshop.credential.net/df986a27-3711-445f-87ce-f4dedb38e44a#acc.qcfzIast
+- Inbound Marketing Certified (2026–2028) — HubSpot Academy: https://phongpham-marketing.online/hubspot-inbound-marketing-certification.png
+- SEO Crash Course with Brian Dean (hiệu lực đến 10/2027) — Semrush Academy: https://phongpham-marketing.online/semrush-seo-crash-course-brian-dean.pdf
+
+## Liên hệ tuyển dụng & phỏng vấn
+- Email: phongpdt.work@gmail.com
+- Điện thoại: 0813.467.885
+- Zalo: 0705.157.813
+- LinkedIn: https://www.linkedin.com/in/phong-pham-marketing/
+- Facebook: https://www.facebook.com/phongphammarketing/
+- GitHub: https://github.com/25phongsusu
+- About.me: https://about.me/phongphammarketing
+- Viblo: https://viblo.asia/u/phongphammarketing
+- Chính sách bảo mật & Quy chuẩn biên tập: https://phongpham-marketing.online/privacy.html
