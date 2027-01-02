@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Mô hình 3 trụ cột SEO Google và GEO giúp website lên top và được AI trích dẫn">
+  <rect width="1200" height="630" fill="#FCFAF7"/>
+  <rect x="28" y="28" width="1144" height="574" rx="20" fill="#FFFFFF" stroke="#E5DCD2" stroke-width="2"/>
+  <rect x="28" y="64" width="6" height="58" rx="3" fill="#B45335"/>
+  <text x="58" y="78" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#B45335" letter-spacing="1.4">DỊCH VỤ SEO &amp; GEO • HIỂN THỊ TỰ NHIÊN</text>
+  <text x="58" y="114" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="27" font-weight="700" fill="#26221F">Chuẩn hoá website cho cả Google Search lẫn AI trả lời</text>
+  <text x="1142" y="78" font-family="'JetBrains Mono', monospace" font-size="12" fill="#706760" text-anchor="end">phongpham-marketing.online</text>
+  <line x1="58" y1="138" x2="1142" y2="138" stroke="#E5DCD2" stroke-width="1.5"/>
+
+  <!-- Pillar 1 -->
+  <rect x="58" y="182" width="320" height="218" rx="14" fill="#FCF3EE" stroke="#E7CCBD" stroke-width="1.5"/>
+  <text x="82" y="216" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#783D2B">TRỤ CỘT 01</text>
+  <text x="82" y="248" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="19" font-weight="700" fill="#26221F">Nội dung &amp; Cấu trúc</text>
+  <text x="82" y="282" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Nghiên cứu từ khoá đúng nhu cầu</text>
+  <text x="82" y="310" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Cụm chủ đề (Topic Cluster) rõ ý</text>
+  <text x="82" y="338" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Viết tự nhiên, trả lời thẳng câu hỏi</text>
+  <text x="82" y="366" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Liên kết nội bộ dẫn tới trang dịch vụ</text>
+
+  <!-- Pillar 2 -->
+  <rect x="440" y="182" width="320" height="218" rx="14" fill="#FFFFFF" stroke="#E5DCD2" stroke-width="1.5"/>
+  <text x="464" y="216" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#B45335">TRỤ CỘT 02</text>
+  <text x="464" y="248" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="19" font-weight="700" fill="#26221F">Kỹ thuật &amp; Dữ liệu GEO</text>
+  <text x="464" y="282" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Sitemap XML, robots.txt, canonical</text>
+  <text x="464" y="310" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Schema JSON-LD (Service, FAQ)</text>
+  <text x="464" y="338" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Tệp llms.txt giúp AI hiểu nhanh web</text>
+  <text x="464" y="366" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#706760">• Bảng so sánh &amp; nguồn dẫn rõ ràng</text>
+
+  <!-- Pillar 3 -->
+  <rect x="822" y="182" width="320" height="218" rx="14" fill="#EDE5DB" stroke="#E5DCD2" stroke-width="1.5"/>
+  <text x="846" y="216" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="700" fill="#783D2B">TRỤ CỘT 03</text>
+  <text x="846" y="248" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="19" font-weight="700" fill="#26221F">Tốc độ &amp; Độ tin cậy</text>
+  <text x="846" y="282" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#26221F">• Core Web Vitals (LCP, INP, CLS)</text>
+  <text x="846" y="310" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#26221F">• Hiển thị gọn nhẹ trên điện thoại</text>
+  <text x="846" y="338" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#26221F">• Hồ sơ tác giả &amp; Entity nhất quán</text>
+  <text x="846" y="366" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="13.5" fill="#26221F">• Đo lường GSC &amp; GA4 theo tháng</text>
+
+  <!-- Down connectors -->
+  <line x1="218" y1="400" x2="218" y2="428" stroke="#B45335" stroke-width="2"/>
+  <line x1="600" y1="400" x2="600" y2="432" stroke="#B45335" stroke-width="2"/>
+  <line x1="982" y1="400" x2="982" y2="428" stroke="#B45335" stroke-width="2"/>
+  <line x1="218" y1="428" x2="982" y2="428" stroke="#B45335" stroke-width="2"/>
+  <polygon points="593,430 607,430 600,442" fill="#B45335"/>
+
+  <!-- Outcome bar -->
+  <rect x="190" y="446" width="820" height="68" rx="14" fill="#26221F"/>
+  <text x="600" y="476" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">Khách tìm thấy trên Google Search • ChatGPT • Gemini • AI Overviews</text>
+  <text x="600" y="499" font-family="'JetBrains Mono', monospace" font-size="12" fill="#E7CCBD" text-anchor="middle">Nguồn khách bền vững — giảm phụ thuộc 100% vào chi phí quảng cáo mỗi ngày</text>
+
+  <!-- Bottom note -->
+  <line x1="58" y1="538" x2="1142" y2="538" stroke="#E5DCD2" stroke-width="1.5"/>
+  <text x="58" y="568" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="14" fill="#706760">Tập trung vào nội dung thật, kỹ thuật sạch và dễ đọc thay vì thủ thuật rủi ro hoặc nhồi nhét từ khoá.</text>
+</svg>
