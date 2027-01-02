@@ -112,7 +112,13 @@
       <nav class="desktop-nav" aria-label="Điều hướng chính">
         <a href="../">Trang chủ</a>
         <a href="../tools.html">Công cụ</a>
-        <a href="../#capabilities">Dịch vụ</a>
+        <div class="nav-dropdown">
+          <a href="../dich-vu.html" class="nav-dropdown-trigger">Dịch vụ</a>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="../dich-vu.html#lam-web" role="menuitem">Làm web</a>
+            <a href="../dich-vu.html#tu-dong-hoa" role="menuitem">Tự động hoá quy trình theo nhu cầu</a>
+          </div>
+        </div>
         <a href="./" class="active">Blog</a>
       </nav>
 
@@ -128,7 +134,9 @@
   <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
     <a href="../">Trang chủ</a>
     <a href="../tools.html">Công cụ</a>
-    <a href="../#capabilities">Dịch vụ</a>
+    <a href="../dich-vu.html">Dịch vụ</a>
+    <a href="../dich-vu.html#lam-web" class="mobile-sublink">&mdash; Làm web</a>
+    <a href="../dich-vu.html#tu-dong-hoa" class="mobile-sublink">&mdash; Tự động hoá quy trình theo nhu cầu</a>
     <a href="./" class="active">Blog</a>
     <a href="../#contact" style="color: var(--accent);">Liên hệ &rarr;</a>
   </nav>
