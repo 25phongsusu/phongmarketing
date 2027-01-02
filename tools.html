@@ -21,7 +21,7 @@
   <meta name="twitter:title" content="Bộ Công Cụ MarTech Thực Chiến Cho Marketer &amp; SME | Phong Phạm">
   <meta name="twitter:description" content="Truy cập Trình tạo Link UTM tiếng Việt cho GA4 và Máy tính Break-even ROAS, CPA, CPL tối đa.">
   <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
-  <meta name="theme-color" content="#F7F5EF">
+  <meta name="theme-color" content="#FCFAF7">
   <title>Bộ Công Cụ MarTech Thực Chiến Cho Marketer &amp; SME | Phong Phạm</title>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
@@ -40,20 +40,26 @@
     .hub-card {
       display: flex; flex-direction: column; justify-content: space-between;
       padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius-md);
-      background: var(--paper-card); transition: border-color .2s;
+      background: var(--color-bg-surface); box-shadow: var(--shadow-sm); transition: border-color .2s ease, background .2s ease, box-shadow .2s ease, transform .2s ease;
     }
-    .hub-card:hover { border-color: var(--ink); }
-    .hub-tag { display: inline-block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+    .hub-card:hover { border-color: var(--color-primary); background: var(--color-primary-subtle); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .hub-icon {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--color-primary-soft);
+      color: var(--color-primary); display: flex; align-items: center; justify-content: center;
+      margin-bottom: 14px;
+    }
+    .hub-icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+    .hub-tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--color-primary-soft); font: 600 0.72rem/1.2 var(--display); color: var(--color-text-on-tint); margin-bottom: 14px; white-space: nowrap; }
     .hub-card h2 { margin: 0 0 10px; font: 800 1.25rem/1.28 var(--display); letter-spacing: -0.02em; }
     .hub-card p { margin: 0 0 16px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
     .hub-points { margin: 0 0 22px; padding-left: 18px; color: var(--ink); font-size: 0.88rem; line-height: 1.65; }
     .hub-points li + li { margin-top: 4px; }
     .hub-btn {
       display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
-      padding: 11px 18px; border-radius: 999px; background: #161616; color: #FFFFFF;
+      padding: 11px 18px; border-radius: 10px; background: var(--color-primary); color: var(--color-text-inverse);
       font: 600 0.875rem/1 var(--display); text-decoration: none; transition: background .2s;
     }
-    .hub-btn:hover { background: #2b2a26; }
+    .hub-btn:hover { background: var(--color-primary-hover); }
     .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
     .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
     .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
@@ -174,6 +180,9 @@
     <div class="hub-grid">
       <article class="hub-card">
         <div>
+          <div class="hub-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          </div>
           <span class="hub-tag">Công cụ 01 &bull; Tracking &amp; GA4</span>
           <h2>Trình tạo Link UTM tiếng Việt chuẩn GA4</h2>
           <p>Dành cho đội Marketing cần gắn link đồng bộ trước khi chạy Meta Ads, TikTok Ads hoặc Google Search.</p>
@@ -188,7 +197,10 @@
 
       <article class="hub-card">
         <div>
-          <span class="hub-tag">Công cụ 02 &bull; Ngân sách &amp; Lập kế hoạch</span>
+          <div class="hub-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 14 4-4 4 4 5-6"/></svg>
+          </div>
+          <span class="hub-tag">Công cụ 02 &bull; Ngân sách</span>
           <h2>Máy tính ROAS hòa vốn, CPA &amp; Phễu ngược</h2>
           <p>Dùng chung 1 bảng nhập liệu để chốt ngưỡng chi phí an toàn và tính ngược ngân sách Ads từ doanh thu mục tiêu.</p>
           <ul class="hub-points">
@@ -202,6 +214,9 @@
 
       <article class="hub-card">
         <div>
+          <div class="hub-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+          </div>
           <span class="hub-tag">Công cụ 03 &bull; Meta &amp; Tracking</span>
           <h2>Lấy ID Facebook (UID, Fanpage, Post, Group)</h2>
           <p>Dán link Facebook công khai để tách ngay dãy số ID/UID chuẩn xác, nhanh gọn và bảo mật.</p>

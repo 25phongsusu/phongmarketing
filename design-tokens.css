@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+/* ============================================================================
+   Phong Phạm Marketing — Color Design System v1.0 ("Terracotta Luxury")
+   Single source of truth for all colors, typography tokens, borders & shadows.
+   WCAG 2.2 AA verified contrast pairs.
+   ============================================================================ */
+
+:root {
+  /* BRAND — TERRACOTTA LUXURY */
+  --color-primary: #B45335;
+  --color-primary-hover: #963F27;
+  --color-primary-active: #783D2B;
+
+  --color-primary-soft: #F5E8E0;
+  --color-primary-muted: #E7CCBD;
+  --color-primary-subtle: #FCF3EE;
+
+  /* BACKGROUND & SURFACE */
+  --color-bg-page: #FCFAF7;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-section: #EDE5DB;
+  --color-bg-dark: #26221F;
+  --color-bg-hover: #F5E8E0;
+
+  /* TYPOGRAPHY */
+  --color-text-primary: #26221F;
+  --color-text-secondary: #706760;
+  --color-text-muted: #706760;
+  --color-text-inverse: #FFFFFF;
+  --color-text-brand: #B45335;
+  --color-text-on-tint: #783D2B;
+  --color-text-placeholder: #706760;
+
+  /* BORDER & FOCUS */
+  --color-border: #E5DCD2;
+  --color-border-strong: #9C8C7F;
+  --color-border-brand: #B45335;
+  --color-divider: #E5DCD2;
+  --color-focus-ring: #B45335;
+
+  /* SEMANTIC STATES */
+  --color-success: #166534;
+  --color-success-bg: #ECFDF3;
+
+  --color-warning: #854D0E;
+  --color-warning-bg: #FFF7E6;
+
+  --color-error: #B42318;
+  --color-error-bg: #FEF3F2;
+
+  --color-info: #344E67;
+  --color-info-bg: #EDF3F8;
+
+  /* DISABLED STATE */
+  --color-disabled-bg: #EEEAE5;
+  --color-disabled-text: #9C938B;
+
+  /* SHADOW & OVERLAY */
+  --shadow-sm: 0 2px 8px rgba(38, 34, 31, 0.04);
+  --shadow-md: 0 8px 24px rgba(38, 34, 31, 0.06);
+  --shadow-lg: 0 16px 48px rgba(38, 34, 31, 0.10);
+  --color-overlay: rgba(38, 34, 31, 0.50);
+
+  /* CHART & DATA VISUALIZATION */
+  --chart-1: #B45335;
+  --chart-2: #D18B70;
+  --chart-3: #E7CCBD;
+  --chart-4: #783D2B;
+  --chart-5: #8C8176;
+
+  /* TYPOGRAPHY SYSTEM */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-ui: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", Consolas, monospace;
+
+  /* LEGACY ALIASES (keep existing class names seamlessly synced) */
+  --paper: var(--color-bg-page);
+  --paper-deep: var(--color-bg-section);
+  --paper-card: var(--color-bg-surface);
+  --ink: var(--color-text-primary);
+  --muted: var(--color-text-secondary);
+  --line: var(--color-border);
+  --accent: var(--color-primary);
+  --accent-hover: var(--color-primary-hover);
+  --accent-active: var(--color-primary-active);
+  --accent-soft: var(--color-primary-soft);
+  --display: var(--font-ui);
+  --mono: var(--font-mono);
+}
+
+/* Luxury editorial display headings (Hero, main page H1, major section H2) */
+h1, .hero h1, .blog-hero h1, .section-head h2, .punchline {
+  font-family: var(--font-display) !important;
+  letter-spacing: -0.02em;
+}
+.wordmark {
+  font-family: var(--font-display) !important;
+  font-weight: 700;
+}
+
+/* Global accessible focus ring */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
