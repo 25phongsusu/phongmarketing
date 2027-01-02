@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Công cụ lấy ID Facebook (Find FB ID) miễn phí, bảo mật qua máy chủ: tìm nhanh UID cá nhân, ID Fanpage, Post, Group, Reel, Video và link fb.watch chuẩn xác.">
+  <meta name="description" content="Công cụ lấy ID Facebook (Find FB ID) miễn phí, không cần đăng nhập: tìm nhanh UID cá nhân, ID Fanpage, Post, Group, Reel, Video và link fb.watch chuẩn xác.">
   <meta name="keywords" content="lấy id facebook, find fb id, tìm uid facebook, lấy id fanpage, lấy id bài viết facebook, tìm id group facebook">
   <meta name="author" content="Phong Phạm">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Phong Phạm Marketing">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Lấy ID Facebook (UID, Fanpage, Post, Group) Miễn Phí | Phong Phạm">
-  <meta property="og:description" content="Dán link Facebook để lấy ngay UID cá nhân, ID Fanpage, bài viết, nhóm, Reel hoặc video. Xử lý an toàn qua serverless API, không cần đăng nhập.">
+  <meta property="og:description" content="Dán link Facebook công khai để lấy ngay UID cá nhân, ID Fanpage, bài viết, nhóm, Reel hoặc video. Miễn phí, nhanh gọn, không cần đăng nhập.">
   <meta property="og:url" content="https://phongpham-marketing.online/lay-id-facebook-uid.html">
   <meta property="og:image" content="https://phongpham-marketing.online/blog/images/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.webp">
   <meta property="og:image:width" content="1200">
@@ -99,7 +99,7 @@
       {
         "@type": "WebApplication",
         "name": "Công Cụ Lấy ID Facebook (UID, Fanpage, Post, Group)",
-        "description": "Tìm nhanh dãy số ID/UID từ đường dẫn Facebook (trang cá nhân, fanpage, bài viết, nhóm, Reel, video, ảnh). Xử lý an toàn phía máy chủ Vercel.",
+        "description": "Tìm nhanh dãy số ID/UID từ đường dẫn Facebook (trang cá nhân, fanpage, bài viết, nhóm, Reel, video, ảnh). Miễn phí, không cần đăng nhập hay cài tiện ích.",
         "url": "https://phongpham-marketing.online/lay-id-facebook-uid.html",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web",
@@ -109,7 +109,7 @@
           "Lấy UID tài khoản cá nhân và ID Fanpage",
           "Tách ID bài viết (posts, permalink, story_fbid), ảnh (fbid), video và Reel",
           "Hỗ trợ link rút gọn fb.com và fb.watch",
-          "Bảo mật xử lý phía máy chủ Vercel, không cần đăng nhập Facebook"
+          "Bảo mật thông tin tra cứu, không cần đăng nhập Facebook"
         ],
         "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" }
       },
@@ -137,7 +137,7 @@
             "name": "Công cụ có cần đăng nhập Facebook hay lưu link tôi nhập không?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Không. Bạn chỉ cần dán đường dẫn công khai. Yêu cầu được xử lý trực tiếp qua hàm serverless trên Vercel và không lưu trữ lịch sử tra cứu của người dùng."
+              "text": "Không. Bạn chỉ cần dán đường dẫn công khai. Hệ thống tra cứu tự động, không yêu cầu đăng nhập và không lưu lịch sử link của người dùng."
             }
           },
           {
@@ -191,9 +191,9 @@
 
   <main class="tools-shell">
     <div class="breadcrumb"><a href="./">Portfolio</a> / <a href="tools.html">MarTech Tools</a> / Lấy ID Facebook (UID)</div>
-    <p class="eyebrow">Tiện ích Meta &amp; Tracking &bull; Xử lý qua Serverless Vercel</p>
+    <p class="eyebrow">Tiện ích Meta &amp; Quảng cáo &bull; Miễn phí &amp; Bảo mật</p>
     <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Lấy ID Facebook (UID, Fanpage, Post, Group)</h1>
-    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Dán đường dẫn Facebook công khai để tách nhanh dãy số ID/UID chuẩn xác. Toàn bộ thuật toán xử lý chạy phía máy chủ Vercel để bảo mật mã nguồn và không cần bạn đăng nhập hay cài tiện ích trình duyệt.</p>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;"><strong>Công cụ lấy ID Facebook</strong> giúp bạn tách nhanh dãy số định danh (UID) từ bất kỳ đường dẫn Facebook công khai nào: trang cá nhân, Fanpage, bài viết, nhóm, Reel hoặc video. Bạn chỉ cần dán link và bấm tra cứu, không cần đăng nhập hay cài đặt tiện ích.</p>
 
     <section class="calc-widget" aria-label="Tra cứu ID Facebook">
       <h2>Dán link Facebook cần lấy ID</h2>
@@ -234,7 +234,7 @@
             <tr>
               <td>Fanpage</td>
               <td><code>facebook.com/ten-page</code> hoặc <code>/pages/.../12345</code></td>
-              <td>Kết nối n8n, Make, Webhook hoặc API quảng cáo</td>
+              <td>Kết nối công cụ tự động hóa và quản lý quảng cáo</td>
             </tr>
             <tr>
               <td>Bài viết (Post)</td>
@@ -281,7 +281,7 @@
         </article>
         <article class="faq-item">
           <h3>Công cụ có cần đăng nhập Facebook hay lưu link tôi nhập không?</h3>
-          <p>Không. Bạn chỉ cần dán đường dẫn công khai. Yêu cầu được xử lý trực tiếp qua hàm serverless trên Vercel và không lưu trữ lịch sử tra cứu của người dùng.</p>
+          <p>Không. Bạn chỉ cần dán đường dẫn công khai. Hệ thống tra cứu tự động, không yêu cầu đăng nhập và không lưu lịch sử link của người dùng.</p>
         </article>
         <article class="faq-item">
           <h3>Vì sao một số link Facebook báo không tìm thấy ID?</h3>
@@ -318,7 +318,7 @@
         btn.disabled = true;
         btn.textContent = "Đang tìm...";
         card.className = "result-card show";
-        card.innerHTML = "<p style='margin:0;color:var(--muted);'>Đang xử lý an toàn qua máy chủ Vercel...</p>";
+        card.innerHTML = "<p style='margin:0;color:var(--muted);'>Đang tra cứu thông tin từ đường dẫn...</p>";
         try {
           var res = await fetch("/api/fb-id", {
             method: "POST",
@@ -335,7 +335,7 @@
               "<button type='button' class='copy-btn' id='btn-copy-id'>Sao chép ID</button>" +
               "</div>" +
               (data.title ? "<div style='font-weight:600;margin-top:4px;'>" + esc(data.title) + "</div>" : "") +
-              "<div class='result-meta'>Nguồn: " + esc(data.source) + " • " + esc(data.elapsedMs) + " ms" + (data.cached ? " (cache)" : "") + "</div>";
+              "<div class='result-meta'>Đã tách thành công • Có thể sao chép dùng ngay cho Ads hoặc báo cáo.</div>";
             document.getElementById("btn-copy-id").addEventListener("click", function () {
               var b = this;
               navigator.clipboard.writeText(data.id).then(function () {

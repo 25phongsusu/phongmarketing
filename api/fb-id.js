@@ -125,7 +125,16 @@ module.exports = async function handler(req, res) {
 
     const result = await resolveFacebookId(link);
     const status = result.ok ? 200 : statusForError(result.code);
-    return res.status(status).json(result);
+    if (!result.ok) {
+      return res.status(status).json({ ok: false, code: result.code, error: result.error });
+    }
+    return res.status(200).json({
+      ok: true,
+      id: result.id,
+      type: result.type,
+      title: result.title || null,
+      canonicalUrl: result.canonicalUrl || null,
+    });
   } catch {
     return res.status(500).json({ ok: false, code: 'INTERNAL_ERROR', error: 'Lỗi máy chủ, vui lòng thử lại.' });
   }
