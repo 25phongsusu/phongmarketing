@@ -439,18 +439,18 @@
 
     /* 01 HERO SECTION */
     .hero {
-      min-height: 100dvh; padding-top: 76px; display: grid;
+      min-height: auto; padding-top: 0; display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
       align-items: stretch; border-bottom: 1px solid var(--line);
     }
     .hero-copy {
-      align-self: center; padding: clamp(32px, 4.5vh, 60px) var(--pad) clamp(32px, 4vh, 52px);
+      align-self: center; padding: clamp(28px, 4vw, 56px) var(--pad);
       padding-left: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));
     }
     .hero h1 {
-      max-width: 820px; margin-bottom: 18px;
-      font: 700 clamp(2.2rem, 3.85vw, 4rem)/1.08 var(--display);
-      letter-spacing: -0.03em; text-wrap: balance;
+      max-width: 780px; margin-bottom: 16px;
+      font: 700 clamp(2.1rem, 3.4vw, 3.5rem)/1.08 var(--font-display);
+      letter-spacing: -0.025em; text-wrap: balance;
     }
     .hero-lead {
       max-width: 620px; margin-bottom: 24px; font-size: clamp(0.95rem, 1.05vw, 1rem);
@@ -466,7 +466,7 @@
     .hero-cta-group { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
     
     .hero-visual {
-      position: relative; min-height: calc(100dvh - 76px); overflow: hidden;
+      position: relative; height: min(calc(100dvh - 76px), 700px); min-height: 460px; overflow: hidden;
       background: var(--panel); border-left: 1px solid var(--line);
     }
     .hero-visual img {
@@ -993,9 +993,13 @@
     }
     .btn:active, .btn-ghost:active, .btn-outline:active { transform: scale(0.98); }
 
-    /* REVEAL ANIMATIONS (restrained: render crisply without repetitive scroll fade-ins) */
-    .reveal { opacity: 1; transform: none; }
-    .reveal.is-visible { opacity: 1; transform: none; }
+    /* REVEAL ANIMATIONS (smooth fade-up on scroll) */
+    .reveal {
+      opacity: 0; transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
 
     /* LIGHTBOX & MODALS */
     .lightbox {
