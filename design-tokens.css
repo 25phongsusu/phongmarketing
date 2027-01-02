@@ -167,45 +167,81 @@ h1, .hero h1, .blog-hero h1, .section-head h2, .section-heading h2, .punchline {
   }
 }
 
-/* Shared 2-row dark footer (Terracotta Luxury) */
+/* Shared 4-column editorial dark footer (Terracotta Luxury) */
 footer {
-  border-top: 1px solid rgba(237, 229, 219, 0.12);
-  padding-block: 36px 32px;
+  border-top: 1px solid rgba(237, 229, 219, 0.14);
+  padding-block: 56px 28px;
   background: var(--color-bg-dark);
   color: var(--color-bg-section);
-  font: 500 0.84rem/1.5 var(--font-ui);
+  font: 400 0.9rem/1.55 var(--font-ui);
 }
-.footer-inner {
-  display: flex; flex-direction: column; align-items: stretch; gap: 20px;
-  font: 500 0.84rem/1.5 var(--font-ui); color: var(--color-bg-section);
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1.25fr;
+  gap: 36px 40px;
+  align-items: start;
 }
-.footer-links {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
-  font-family: var(--font-mono); font-size: 0.78rem;
+.footer-brand-name {
+  display: inline-flex; align-items: center; gap: 7px;
+  font: 700 1.15rem/1.2 var(--font-display);
+  color: #FFFFFF; text-decoration: none; margin-bottom: 12px;
 }
-.footer-links a {
-  color: var(--color-primary-muted); text-decoration: none;
-  display: inline-flex; align-items: center; gap: 6px;
-  padding-block: 4px; transition: color .15s ease;
+.footer-brand-name::after {
+  content: ""; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--color-primary); display: inline-block; flex-shrink: 0;
 }
-.footer-links a:hover {
-  color: var(--color-text-inverse);
+.footer-brand-desc {
+  margin: 0; max-width: 30ch; font-size: 0.88rem; line-height: 1.6;
+  color: rgba(237, 229, 219, 0.78);
+}
+.footer-col-title {
+  margin: 0 0 14px;
+  font: 600 0.75rem/1.2 var(--font-mono);
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--color-primary-muted);
+}
+.footer-col-list {
+  display: grid; gap: 10px;
+}
+.footer-col-list a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-size: 0.88rem; line-height: 1.4;
+  display: inline-flex; align-items: center; gap: 8px;
+  width: fit-content; transition: color .15s ease;
+}
+.footer-col-list a:hover {
+  color: var(--color-primary-muted);
   text-decoration: underline; text-underline-offset: 4px;
 }
-.footer-links svg { width: 14px; height: 14px; flex-shrink: 0; opacity: 0.9; }
-.footer-meta {
+.footer-col-list svg {
+  width: 15px; height: 15px; flex-shrink: 0; color: var(--color-primary-muted);
+}
+.footer-social-row {
+  display: flex; align-items: center; gap: 16px; margin-top: 4px;
+}
+.footer-bottom {
   display: flex; justify-content: space-between; align-items: center;
-  gap: 12px 24px; flex-wrap: wrap; padding-top: 18px;
-  border-top: 1px solid rgba(237, 229, 219, 0.14);
-  color: var(--color-bg-section); opacity: 0.9; font-size: 0.82rem;
+  gap: 12px 24px; flex-wrap: wrap;
+  margin-top: 44px; padding-top: 20px;
+  border-top: 1px solid rgba(237, 229, 219, 0.12);
+  font-size: 0.8rem; color: rgba(237, 229, 219, 0.72);
 }
-.footer-meta a {
+.footer-bottom a {
   color: var(--color-primary-muted); text-decoration: none;
-  padding-block: 4px; transition: color .15s ease;
+  transition: color .15s ease;
 }
-.footer-meta a:hover {
-  color: var(--color-text-inverse);
-  text-decoration: underline; text-underline-offset: 4px;
+.footer-bottom a:hover {
+  color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px;
+}
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; }
+}
+@media (max-width: 560px) {
+  footer { padding-block: 44px 24px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-col-list a { min-height: 36px; }
+  .footer-bottom { margin-top: 32px; }
 }
 
 /* Unified pill shape for all Contact / Primary CTAs */
