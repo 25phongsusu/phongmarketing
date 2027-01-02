@@ -20,7 +20,7 @@
 <text x="170.0" y="355" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">1</text>
 <path d="M 60.5 242.4 Q 170.0 242.8 280.2 242.4 Q 291.7 241.7 292.8 254.5 Q 293.1 290.0 291.8 326.0 Q 291.6 338.3 279.9 338.0 Q 170.0 338.5 60.6 338.3 Q 47.3 338.6 48.3 326.3 Q 49.1 290.0 47.7 254.2 Q 47.7 242.3 59.7 242.7 Z" fill="#FFFFFF" stroke="#A8D4F0" stroke-width="1.8" stroke-linejoin="round"/>
 <g transform="translate(82.0,290.0)" fill="none" stroke="#1A1A1A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-10.2 -14.1 h14.5 l6.0 6.0 v22.2 h-20.5 Z" fill="#A8D4F0"/><line x1="-5.6" y1="-3.2" x2="5.6" y2="-3.2"/><line x1="-5.6" y1="2.6" x2="5.6" y2="2.6"/><line x1="-5.6" y1="8.1" x2="2.1" y2="8.1"/></g>
-<text x="114.0" y="270" fill="#A8D4F0" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700">BƯỚC 1</text>
+<text x="114.0" y="270" fill="#783D2B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700">BƯỚC 1</text>
 <text x="114.0" y="294" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Chuẩn hóa giấy tờ</text>
 <text x="114.0" y="316" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12">Ghi SOP &amp; mẫu bảng</text>
 <line x1="456.7" y1="388" x2="456.7" y2="406" stroke="#F9E79F" stroke-width="2"/>
@@ -28,7 +28,7 @@
 <text x="456.7" y="393" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">2</text>
 <path d="M 346.5 406.5 Q 456.7 405.0 566.4 406.8 Q 579.4 405.4 578.8 418.0 Q 577.9 454.0 578.2 490.4 Q 578.2 501.2 566.9 501.8 Q 456.7 502.9 346.7 501.2 Q 333.9 502.6 335.2 490.2 Q 335.5 454.0 335.1 418.2 Q 334.2 406.5 346.0 405.8 Z" fill="#FFFFFF" stroke="#F9E79F" stroke-width="1.8" stroke-linejoin="round"/>
 <g transform="translate(368.7,454.0)" fill="none" stroke="#1A1A1A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-13.8" y="-13.8" width="27.5" height="27.5" rx="2.6" fill="#F9E79F"/><line x1="-13.8" y1="-4.4" x2="13.8" y2="-4.4"/><line x1="-13.8" y1="4.4" x2="13.8" y2="4.4"/><line x1="-2.6" y1="-13.8" x2="-2.6" y2="13.8"/></g>
-<text x="400.6666666666667" y="434" fill="#F9E79F" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700">BƯỚC 2</text>
+<text x="400.6666666666667" y="434" fill="#783D2B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700">BƯỚC 2</text>
 <text x="400.6666666666667" y="458" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Dùng công cụ miễn phí</text>
 <text x="400.6666666666667" y="480" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12">Sheets, Form, Zalo OA</text>
 <line x1="743.3" y1="350" x2="743.3" y2="332" stroke="#FADBD8" stroke-width="2"/>
@@ -36,7 +36,7 @@
 <text x="743.3" y="355" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">3</text>
 <path d="M 633.6 242.8 Q 743.3 243.3 853.5 241.4 Q 866.1 242.6 865.9 253.6 Q 864.7 290.0 865.4 325.6 Q 865.0 337.5 853.4 337.6 Q 743.3 338.8 633.5 338.5 Q 620.6 337.7 621.1 325.7 Q 620.7 290.0 621.5 254.1 Q 621.7 242.4 632.8 241.6 Z" fill="#FFFFFF" stroke="#FADBD8" stroke-width="1.8" stroke-linejoin="round"/>
 <g transform="translate(655.3,290.0)" fill="none" stroke="#1A1A1A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="9.7" fill="#FADBD8"/><circle cx="0" cy="0" r="3.9"/><line x1="10.2" y1="0.0" x2="15.2" y2="0.0"/><line x1="7.2" y1="7.2" x2="10.7" y2="10.7"/><line x1="0.0" y1="10.2" x2="0.0" y2="15.2"/><line x1="-7.2" y1="7.2" x2="-10.7" y2="10.7"/><line x1="-10.2" y1="0.0" x2="-15.2" y2="0.0"/><line x1="-7.2" y1="-7.2" x2="-10.7" y2="-10.7"/><line x1="-0.0" y1="-10.2" x2="-0.0" y2="-15.2"/><line x1="7.2" y1="-7.2" x2="10.7" y2="-10.7"/></g>
-<text x="687.3333333333334" y="270" fill="#FADBD8" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700">BƯỚC 3</text>
+<text x="687.3333333333334" y="270" fill="#783D2B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700">BƯỚC 3</text>
 <text x="687.3333333333334" y="294" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Tự động khâu lặp</text>
 <text x="687.3333333333334" y="316" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12">Nối luồng giảm nhập tay</text>
 <line x1="1030.0" y1="388" x2="1030.0" y2="406" stroke="#D5EDE2" stroke-width="2"/>
@@ -44,7 +44,7 @@
 <text x="1030.0" y="393" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">4</text>
 <path d="M 920.6 406.7 Q 1030.0 405.9 1140.5 405.9 Q 1151.5 406.3 1151.9 417.6 Q 1151.7 454.0 1152.3 489.3 Q 1151.2 502.5 1139.7 502.7 Q 1030.0 502.1 920.4 501.4 Q 907.7 502.8 908.4 489.5 Q 907.4 454.0 907.7 418.3 Q 908.8 406.2 919.8 406.5 Z" fill="#FFFFFF" stroke="#D5EDE2" stroke-width="1.8" stroke-linejoin="round"/>
 <g transform="translate(942.0,454.0)" fill="none" stroke="#1A1A1A" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><line x1="-13.8" y1="11.5" x2="13.8" y2="11.5"/><rect x="-10.6" y="1.8" width="4.9" height="9.7" fill="#D5EDE2"/><rect x="-2.5" y="-4.4" width="4.9" height="15.9" fill="#D5EDE2"/><rect x="5.6" y="-10.6" width="4.9" height="22.1" fill="#D5EDE2"/></g>
-<text x="974.0" y="434" fill="#D5EDE2" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700">BƯỚC 4</text>
+<text x="974.0" y="434" fill="#783D2B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700">BƯỚC 4</text>
 <text x="974.0" y="458" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700">Đo &amp; Mở rộng</text>
 <text x="974.0" y="480" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="12">Lên CRM/ERP khi quá tải</text>
 </svg>
