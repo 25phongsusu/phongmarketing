@@ -5,6 +5,11 @@
       "source": "/blog",
       "destination": "/blog/",
       "permanent": true
+    },
+    {
+      "source": "/tinh-pheu-doanh-thu-nguoc-ty-le-chot.html",
+      "destination": "/tinh-roas-hoa-von-cpa.html#pheu-nguoc",
+      "permanent": true
     }
   ],
   "headers": [

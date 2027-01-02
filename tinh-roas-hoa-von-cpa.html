@@ -37,6 +37,26 @@
   <style>
     .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
     .calc-widget h2, .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
+    .mode-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+    .mode-tab { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 600 0.84rem/1 var(--display); cursor: pointer; transition: all .15s; }
+    .mode-tab.active { background: #161616; color: #FFFFFF; border-color: #161616; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+    .preset-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 600 0.78rem/1.2 var(--display); cursor: pointer; }
+    .preset-btn.active, .preset-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+    .funnel-visual { margin-top: 18px; display: grid; gap: 8px; }
+    .funnel-step { display: grid; grid-template-columns: 155px 1fr 110px; align-items: center; gap: 12px; padding: 9px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper); }
+    .funnel-step-label { font: 700 0.8rem/1.2 var(--mono); color: var(--ink); }
+    .funnel-bar-track { height: 12px; border-radius: 999px; background: var(--paper-deep); overflow: hidden; }
+    .funnel-bar-fill { height: 100%; border-radius: 999px; background: var(--ink); transition: width .2s; }
+    .funnel-bar-fill.accent { background: var(--accent); }
+    .funnel-step-val { text-align: right; font: 700 0.88rem/1.2 var(--mono); color: var(--ink); }
+    .calc-alert { margin-top: 14px; padding: 12px 16px; border-radius: var(--radius-sm); border-left: 4px solid var(--accent); background: var(--accent-soft); font-size: 0.88rem; line-height: 1.55; color: var(--ink); }
+    .calc-alert.ok { border-left-color: #2f6f4e; background: #e8f3ec; }
+    .copy-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
+    .copy-btn { padding: 9px 16px; border-radius: 999px; border: none; background: #161616; color: #FFFFFF; font: 600 0.82rem/1 var(--display); cursor: pointer; }
+    .copy-status { font: 500 0.8rem/1 var(--mono); color: var(--accent); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
     .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
     .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
     .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
@@ -184,12 +204,14 @@
   <main class="tools-shell">
     <div class="breadcrumb"><a href="./">Portfolio</a> / <a href="tools.html">MarTech Tools</a> / Máy tính ROAS hòa vốn &amp; CPA</div>
     <p class="eyebrow">Ngân sách &amp; Hiệu suất &bull; Chạy trực tiếp trên trình duyệt</p>
-    <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Máy tính Break-even ROAS &amp; CPA hòa vốn</h1>
-    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Công cụ giúp Marketer và chủ doanh nghiệp khóa trước 3 con số trần trước khi bấm chạy quảng cáo: ROAS hòa vốn tối thiểu, CPA tối đa cho 1 đơn hàng và CPL tối đa cho mỗi tin nhắn hoặc Lead.</p>
+    <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Máy tính ROAS hòa vốn, CPA &amp; Phễu doanh thu ngược</h1>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Một nơi duy nhất để chốt cả 2 bài toán trước khi chạy quảng cáo: khóa ngưỡng hòa vốn (ROAS, CPA, CPL trần) và tính ngược từ doanh thu mục tiêu ra số đơn, số Lead cùng ngân sách cần chuẩn bị.</p>
 
-    <section class="calc-widget" aria-label="Máy tính Break-even ROAS và CPA">
-      <h2>Nhập số liệu sản phẩm &amp; đội bán hàng của bạn</h2>
-      <p class="calc-sub">Biên lãi gộp trước Ads là phần còn lại sau khi đã trừ giá vốn hàng bán, phí đóng gói, vận chuyển và chi phí sàn (nếu có).</p>
+    <section class="calc-widget" id="pheu-nguoc" aria-label="Máy tính Break-even ROAS, CPA và Phễu doanh thu ngược">
+      <div class="mode-tabs" role="tablist">
+        <button type="button" class="mode-tab active" data-mode="roas">1. ROAS hòa vốn &amp; CPA trần</button>
+        <button type="button" class="mode-tab" data-mode="funnel">2. Phễu doanh thu ngược</button>
+      </div>
 
       <div class="calc-grid">
         <div class="calc-field">
@@ -206,10 +228,50 @@
         </div>
       </div>
 
-      <div class="calc-results">
-        <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
-        <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
-        <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+      <div class="tab-panel active" id="panel-roas">
+        <p class="calc-sub" style="margin-top:12px;">Biên lãi gộp trước Ads là phần còn lại sau khi trừ giá vốn, đóng gói, vận chuyển và phí sàn.</p>
+        <div class="calc-results">
+          <div class="calc-stat"><span>ROAS hòa vốn tối thiểu</span><strong id="out-roas">2.50</strong></div>
+          <div class="calc-stat"><span>CPA tối đa / 1 đơn hàng</span><strong id="out-cpa">200.000đ</strong></div>
+          <div class="calc-stat"><span>CPL tối đa / 1 tin nhắn·lead</span><strong id="out-cpl">40.000đ</strong></div>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-funnel">
+        <div class="preset-row" style="margin-top:14px;" role="group" aria-label="Mẫu ngành tham khảo">
+          <button type="button" class="preset-btn active" data-preset="retail">Bán lẻ / Thời trang</button>
+          <button type="button" class="preset-btn" data-preset="service">Dịch vụ / Spa / Khóa học</button>
+          <button type="button" class="preset-btn" data-preset="b2b">B2B / Giá cao</button>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="f-rev">Doanh thu mục tiêu / tháng (VNĐ)</label>
+            <input id="f-rev" type="number" min="1000000" step="5000000" value="100000000">
+          </div>
+          <div class="calc-field">
+            <label for="f-cvr">Tỷ lệ ra Lead từ click (%)</label>
+            <input id="f-cvr" type="number" min="0.5" max="50" step="0.5" value="8">
+          </div>
+          <div class="calc-field">
+            <label for="f-cpc">CPC dự kiến / 1 click (VNĐ)</label>
+            <input id="f-cpc" type="number" min="200" step="500" value="2500">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="calc-stat"><span>Số đơn hàng cần chốt</span><strong id="o-orders">200 đơn</strong></div>
+          <div class="calc-stat"><span>Số Lead cần thu về</span><strong id="o-leads">1.000 lead</strong></div>
+          <div class="calc-stat"><span>Ngân sách Ads dự kiến</span><strong id="o-budget">31.250.000đ</strong></div>
+        </div>
+        <div class="funnel-visual">
+          <div class="funnel-step"><span class="funnel-step-label">1. Lượt click cần</span><div class="funnel-bar-track"><div class="funnel-bar-fill" style="width:100%"></div></div><span class="funnel-step-val" id="v-clicks">12.500</span></div>
+          <div class="funnel-step"><span class="funnel-step-label">2. Lead / Inbox</span><div class="funnel-bar-track"><div class="funnel-bar-fill" id="b-leads" style="width:32%"></div></div><span class="funnel-step-val" id="v-leads">1.000</span></div>
+          <div class="funnel-step"><span class="funnel-step-label">3. Đơn hàng chốt</span><div class="funnel-bar-track"><div class="funnel-bar-fill accent" id="b-orders" style="width:12%"></div></div><span class="funnel-step-val" id="v-orders">200</span></div>
+        </div>
+        <div class="calc-alert ok" id="o-health">Đang tính...</div>
+        <div class="copy-bar">
+          <button type="button" class="copy-btn" id="btn-copy-summary">Sao chép tóm tắt gửi sếp / Sales</button>
+          <span class="copy-status" id="copy-status" aria-live="polite"></span>
+        </div>
       </div>
     </section>
 
@@ -336,25 +398,84 @@
 
   <script>
     (function () {
-      var aov = document.getElementById("calc-aov");
-      var margin = document.getElementById("calc-margin");
-      var closeR = document.getElementById("calc-close");
-      var outRoas = document.getElementById("out-roas");
-      var outCpa = document.getElementById("out-cpa");
-      var outCpl = document.getElementById("out-cpl");
+      var presets = {
+        retail:  { rev: 100000000, aov: 500000,  margin: 40, close: 20, cvr: 8, cpc: 2500 },
+        service: { rev: 150000000, aov: 2500000, margin: 60, close: 15, cvr: 6, cpc: 4500 },
+        b2b:     { rev: 300000000, aov: 15000000,margin: 50, close: 10, cvr: 4, cpc: 9000 }
+      };
+      var el = function (id) { return document.getElementById(id); };
+      var aov = el("calc-aov"), margin = el("calc-margin"), closeR = el("calc-close");
+      var fRev = el("f-rev"), fCvr = el("f-cvr"), fCpc = el("f-cpc");
+      var lastSummary = "";
       function fmt(n) { return Math.round(n).toLocaleString("vi-VN") + "đ"; }
+      function num(n) { return Math.round(n).toLocaleString("vi-VN"); }
       function recalc() {
-        var vAov = Math.max(1000, parseFloat(aov.value) || 0);
+        var vAov = Math.max(1000, parseFloat(aov.value) || 1);
         var vMargin = Math.min(95, Math.max(1, parseFloat(margin.value) || 1)) / 100;
         var vClose = Math.min(100, Math.max(1, parseFloat(closeR.value) || 1)) / 100;
         var roas = 1 / vMargin;
-        var cpa = vAov * vMargin;
-        var cpl = cpa * vClose;
-        outRoas.textContent = roas.toFixed(2);
-        outCpa.textContent = fmt(cpa);
-        outCpl.textContent = fmt(cpl);
+        var maxCpa = vAov * vMargin;
+        var maxCpl = maxCpa * vClose;
+        el("out-roas").textContent = roas.toFixed(2);
+        el("out-cpa").textContent = fmt(maxCpa);
+        el("out-cpl").textContent = fmt(maxCpl);
+
+        var rev = Math.max(100000, parseFloat(fRev.value) || 0);
+        var cvr = Math.min(100, Math.max(0.5, parseFloat(fCvr.value) || 0.5)) / 100;
+        var cpc = Math.max(100, parseFloat(fCpc.value) || 100);
+        var orders = Math.ceil(rev / vAov);
+        var leads = Math.ceil(orders / vClose);
+        var clicks = Math.ceil(leads / cvr);
+        var budget = clicks * cpc;
+        var cplEst = budget / leads;
+        var cpaEst = budget / orders;
+        var net = rev * vMargin - budget;
+        var roasEst = budget > 0 ? rev / budget : 0;
+        var leadsDay = Math.ceil(leads / 30);
+
+        el("o-orders").textContent = num(orders) + " đơn";
+        el("o-leads").textContent = num(leads) + " lead";
+        el("o-budget").textContent = fmt(budget);
+        el("v-clicks").textContent = num(clicks);
+        el("v-leads").textContent = num(leads);
+        el("v-orders").textContent = num(orders);
+        el("b-leads").style.width = Math.max(8, Math.min(100, (leads / clicks) * 300)).toFixed(1) + "%";
+        el("b-orders").style.width = Math.max(4, Math.min(100, (orders / clicks) * 500)).toFixed(1) + "%";
+
+        var h = el("o-health");
+        if (net >= 0) {
+          h.className = "calc-alert ok";
+          h.innerHTML = "<strong>Khả thi về biên lãi:</strong> ROAS dự kiến <strong>" + roasEst.toFixed(2) + "x</strong> (hòa vốn " + roas.toFixed(2) + "x). CPL ≈ <strong>" + fmt(cplEst) + "</strong> • CPA ≈ <strong>" + fmt(cpaEst) + "</strong> • Sales cần xử lý <strong>" + num(leadsDay) + " lead/ngày</strong> • Lãi gộp sau Ads: <strong>" + fmt(net) + "</strong>.";
+        } else {
+          h.className = "calc-alert";
+          h.innerHTML = "<strong>Cảnh báo vượt ngưỡng hòa vốn:</strong> ROAS dự kiến <strong>" + roasEst.toFixed(2) + "x</strong> thấp hơn " + roas.toFixed(2) + "x. CPA ước tính <strong>" + fmt(cpaEst) + "</strong> cao hơn CPA trần <strong>" + fmt(maxCpa) + "</strong> (âm <strong>" + fmt(Math.abs(net)) + "</strong>).";
+        }
+        lastSummary = "Kế hoạch phễu ngược (" + fmt(rev) + "/tháng):\n- Cần " + num(orders) + " đơn | " + num(leads) + " lead (~" + num(leadsDay) + "/ngày) | " + num(clicks) + " click\n- Ngân sách dự kiến: " + fmt(budget) + " (CPL ~" + fmt(cplEst) + ", CPA ~" + fmt(cpaEst) + ", ROAS ~" + roasEst.toFixed(2) + "x)";
       }
-      [aov, margin, closeR].forEach(function (el) { el.addEventListener("input", recalc); });
+      function switchMode(mode) {
+        document.querySelectorAll(".mode-tab").forEach(function (b) { b.classList.toggle("active", b.dataset.mode === mode); });
+        el("panel-roas").classList.toggle("active", mode === "roas");
+        el("panel-funnel").classList.toggle("active", mode === "funnel");
+      }
+      document.querySelectorAll(".mode-tab").forEach(function (b) { b.addEventListener("click", function () { switchMode(b.dataset.mode); }); });
+      document.querySelectorAll(".preset-btn").forEach(function (b) {
+        b.addEventListener("click", function () {
+          document.querySelectorAll(".preset-btn").forEach(function (x) { x.classList.remove("active"); });
+          b.classList.add("active");
+          var p = presets[b.dataset.preset];
+          fRev.value = p.rev; aov.value = p.aov; margin.value = p.margin; closeR.value = p.close; fCvr.value = p.cvr; fCpc.value = p.cpc;
+          recalc();
+        });
+      });
+      el("btn-copy-summary").addEventListener("click", function () {
+        var st = el("copy-status");
+        navigator.clipboard.writeText(lastSummary).then(function () {
+          st.textContent = "Đã sao chép!";
+          setTimeout(function () { st.textContent = ""; }, 2000);
+        });
+      });
+      [aov, margin, closeR, fRev, fCvr, fCpc].forEach(function (x) { x.addEventListener("input", recalc); });
+      if (location.hash === "#pheu-nguoc") switchMode("funnel");
       recalc();
     })();
   </script>
