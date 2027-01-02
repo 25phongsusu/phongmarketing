@@ -29,6 +29,11 @@ Allow: /
 Disallow: /_scheduled/
 Disallow: /scripts/
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
+
 User-agent: Google-Extended
 Allow: /
 Disallow: /_scheduled/
