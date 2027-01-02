@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="5 lỗi khiến video quảng cáo bị vuốt qua trong 3 giây">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">CREATIVE &amp; CRO • VIDEO ADS</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">5 lỗi khiến video quảng cáo bị vuốt qua</text>
+<text x="68" y="156" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">trong 3 giây</text>
+<line x1="68" y1="172" x2="148" y2="172" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Dừng chào hỏi dài dòng; đưa vấn đề hoặc cảnh ấn tượng ngay khung hình đầu.</text>
+<path d="M 84.0 224.0 L 84.0 494.0" stroke="#161616" stroke-width="2.2" fill="none"/>
+<path d="M 84.0 494.0 L 744.0 494.0" stroke="#161616" stroke-width="2.2" fill="none"/>
+<path d="M 124.0 264.0 C 196.5 264.0, 196.5 331.2, 269.0 331.2 C 341.5 331.2, 341.5 402.6, 414.0 402.6 C 486.5 402.6, 486.5 434.1, 559.0 434.1 C 631.5 434.1, 631.5 450.9, 704.0 450.9 L 704.0 494 L 124.0 494 Z" fill="#B34B2D" fill-opacity="0.16"/>
+<path d="M 124.0 264.0 C 196.5 264.0, 196.5 331.2, 269.0 331.2 C 341.5 331.2, 341.5 402.6, 414.0 402.6 C 486.5 402.6, 486.5 434.1, 559.0 434.1 C 631.5 434.1, 631.5 450.9, 704.0 450.9" fill="none" stroke="#B34B2D" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="124.0" cy="264.0" r="6.5" fill="#FFFFFF" stroke="#B34B2D" stroke-width="2.6"/>
+<text x="124.0" y="250.0" text-anchor="middle" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">100</text>
+<text x="124.0" y="518" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">0s</text>
+<circle cx="269.0" cy="331.2" r="6.5" fill="#FFFFFF" stroke="#B34B2D" stroke-width="2.6"/>
+<text x="269.0" y="317.2" text-anchor="middle" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">68</text>
+<text x="269.0" y="518" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">1s</text>
+<circle cx="414.0" cy="402.6" r="6.5" fill="#FFFFFF" stroke="#B34B2D" stroke-width="2.6"/>
+<text x="414.0" y="388.6" text-anchor="middle" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">34</text>
+<text x="414.0" y="518" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">3s</text>
+<circle cx="559.0" cy="434.1" r="6.5" fill="#FFFFFF" stroke="#B34B2D" stroke-width="2.6"/>
+<text x="559.0" y="420.1" text-anchor="middle" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">19</text>
+<text x="559.0" y="518" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">10s</text>
+<circle cx="704.0" cy="450.9" r="6.5" fill="#FFFFFF" stroke="#B34B2D" stroke-width="2.6"/>
+<text x="704.0" y="436.9" text-anchor="middle" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">11</text>
+<text x="704.0" y="518" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">30s</text>
+<rect x="796.0" y="232.0" width="332.0" height="114.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<text x="822" y="266" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">3 GIÂY ĐẦU</text>
+<text x="822" y="296" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Rớt hơn 65% người xem nếu mở</text>
+<text x="822" y="318" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">bằng logo hoặc câu chào</text>
+<rect x="796.0" y="368.0" width="332.0" height="114.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<text x="822" y="402" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">CÁCH GIỮ CHÂN</text>
+<text x="822" y="432" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Mở thẳng bằng câu hỏi trúng</text>
+<text x="822" y="454" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">đau + chuyển cảnh gọn + phụ</text>
+</svg>

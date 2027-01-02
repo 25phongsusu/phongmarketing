@@ -1,30 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Cách tạo Google Form chuyên nghiệp thu Lead tự động về Google Sheets">
-  <rect width="1200" height="630" fill="#F7F5EF"/>
-  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
-  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
-  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Cách tạo Google Form chuyên nghiệp</text>
-  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Khảo sát &amp; thu Lead tự động đổ về Google Sheets</text>
-  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. HỎI ĐỦ Ý, ĐỪNG DÀI</text>
-  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Tối đa 4–5 câu chính</text>
-  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Tên, SĐT, nhu cầu chọn nhanh</text>
-  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">và kiểm tra định dạng số hợp lệ</text>
-  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. NỐI GOOGLE SHEETS</text>
-  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
-  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Tự gom vào 1 bảng chung</text>
-  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Khách bấm gửi là hiện dòng mới</text>
-  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">kèm mốc thời gian chính xác</text>
-  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. BÁO SALES TỨC THÌ</text>
-  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Email / Telegram miễn phí</text>
-  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Bật thông báo hoặc Apps Script</text>
-  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">để gọi lại khách ngay khi nóng</text>
-  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
-  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Google Form miễn phí nhưng dùng đúng cách vẫn thu Lead gọn gàng hơn nhiều form rườm rà.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Google Form thu Lead tự động đổ về Google Sheets">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">AI &amp; TỰ ĐỘNG HÓA • THU LEAD</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Google Form thu Lead tự động đổ về Google</text>
+<text x="68" y="156" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Sheets</text>
+<line x1="68" y1="172" x2="148" y2="172" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Mỗi câu hỏi thừa làm giảm tỷ lệ điền form; giữ đúng 3–4 trường cốt lõi.</text>
+<rect x="72.0" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="90.0" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="114.0" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">01</text>
+<g transform="translate(188.2,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16.1 -22.2 h22.7 l9.4 9.4 v34.9 h-32.2 Z" fill="#F4E7E2"/><line x1="-8.9" y1="-5.0" x2="8.9" y2="-5.0"/><line x1="-8.9" y1="4.2" x2="8.9" y2="4.2"/><line x1="-8.9" y1="12.8" x2="3.3" y2="12.8"/></g>
+<text x="188.2" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Google Form</text>
+<text x="188.2" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Tên, SĐT, nhu cầu</text>
+<text x="188.2" y="458.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">chính</text>
+<path d="M 308.5 353.0 L 342.5 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 333.7 357.8 L 342.5 353.0 L 333.7 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="346.5" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="364.5" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="388.5" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">02</text>
+<g transform="translate(462.8,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><rect x="-21.6" y="-6.7" width="23.8" height="13.3" rx="6.7" fill="#F4E7E2"/><rect x="-2.2" y="-6.7" width="23.8" height="13.3" rx="6.7"/></g>
+<text x="462.8" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Liên kết tự động</text>
+<text x="462.8" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Đồng bộ real-time</text>
+<path d="M 583.0 353.0 L 617.0 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 608.2 357.8 L 617.0 353.0 L 608.2 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="621.0" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="639.0" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="663.0" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">03</text>
+<g transform="translate(737.2,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><rect x="-21.6" y="-21.6" width="43.2" height="43.2" rx="4.2" fill="#F4E7E2"/><line x1="-21.6" y1="-6.9" x2="21.6" y2="-6.9"/><line x1="-21.6" y1="6.9" x2="21.6" y2="6.9"/><line x1="-4.2" y1="-21.6" x2="-4.2" y2="21.6"/></g>
+<text x="737.2" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Google Sheets</text>
+<text x="737.2" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Gắn cột trạng thái</text>
+<text x="737.2" y="458.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">gọi</text>
+<path d="M 857.5 353.0 L 891.5 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 882.7 357.8 L 891.5 353.0 L 882.7 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="895.5" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#161616" stroke="#B34B2D" stroke-width="1.6"/>
+<rect x="913.5" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#B34B2D" stroke="none" stroke-width="1.3"/>
+<text x="937.5" y="264.0" text-anchor="middle" fill="#FFFFFF" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">04</text>
+<g transform="translate(1011.8,332.0)" fill="none" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><rect x="-13.9" y="-23.6" width="27.7" height="47.1" rx="5.0" fill="#B34B2D"/><line x1="-4.4" y1="16.1" x2="4.4" y2="16.1"/></g>
+<text x="1011.8" y="396.0" text-anchor="middle" fill="#FFFFFF" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Sales gọi ngay</text>
+<text x="1011.8" y="440.0" text-anchor="middle" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Xử lý trong 5–15</text>
+<text x="1011.8" y="458.0" text-anchor="middle" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">phút</text>
 </svg>

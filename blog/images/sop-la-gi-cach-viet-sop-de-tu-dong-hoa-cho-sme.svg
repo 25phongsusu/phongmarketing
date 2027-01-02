@@ -1,30 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="SOP là gì? Cách viết quy trình chuẩn ngắn gọn để giao việc và tự động hóa cho SME">
-  <rect width="1200" height="630" fill="#F7F5EF"/>
-  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
-  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
-  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">SOP là gì?</text>
-  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Viết quy trình 1 trang trước khi nghĩ tới tự động hóa</text>
-  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. AI LÀM &amp; KHI NÀO</text>
-  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Rõ người, rõ mốc giờ</text>
-  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Ghi đích danh vai trò phụ trách</text>
-  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">và thời hạn hoàn thành từng bước</text>
-  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. TỪNG BƯỚC GỌN</text>
-  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
-  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Đủ để người mới làm theo</text>
-  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Kèm ảnh chụp, link file mẫu</text>
-  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">tránh viết dài 15 trang không ai đọc</text>
-  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. CHỐT ĐẦU RA</text>
-  <line x1="824" y="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Sẵn sàng đưa lên tool</text>
-  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Bước nào lặp lại máy móc thì</text>
-  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">chuyển sang Sheets, Make hoặc n8n</text>
-  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
-  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Muốn tự động hóa không bị rối, trước hết phải viết gọn được việc đó thành SOP 1 trang.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="SOP là gì? Khung viết quy trình 1 trang cho SME">
+<rect width="1200" height="630" fill="#FAF9F5"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5D1C8"/></pattern></defs>
+<rect x="20" y="20" width="1160" height="590" rx="16" fill="url(#dots)" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="582" rx="14" fill="none" stroke="#E0DCD3" stroke-width="1.5"/>
+<circle cx="1110" cy="92" r="6" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1135" cy="118" r="6" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1092" cy="114" r="6" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="68" y="72" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">AI &amp; TỰ ĐỘNG HÓA • QUY TRÌNH SME</text>
+<text x="1132" y="72" text-anchor="end" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">SOP là gì? Khung viết quy trình 1 trang cho</text>
+<text x="68" y="156" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">SME</text>
+<path d="M 68.0 170.8 Q 95.3 171.3 123.5 171.3 Q 151.2 170.5 179.0 171.2 Q 206.8 170.5 234.5 170.3 Q 262.2 170.3 290.0 171.1" stroke="#F9E79F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+<path d="M 68.0 171.1 Q 95.9 171.6 123.5 171.7 Q 151.0 171.6 179.0 171.8 Q 206.9 171.4 234.5 170.3 Q 262.5 171.0 290.0 171.1" stroke="#1A1A1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 68.0 563.8 Q 134.4 563.7 201.0 563.3 Q 267.1 563.9 334.0 564.6 Q 400.2 563.8 467.0 563.5 Q 533.3 564.5 600.0 564.7 Q 666.9 564.2 733.0 563.9 Q 799.8 563.3 866.0 563.3 Q 932.2 564.1 999.0 564.1 Q 1065.8 564.1 1132.0 564.0" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Chưa viết rõ SOP trên giấy thì mua phần mềm tự động hóa càng dễ rối.</text>
+<path d="M 100.7 211.2 Q 426.0 211.0 752.0 211.2 Q 768.3 211.9 768.8 227.6 Q 769.3 365.0 767.6 502.4 Q 768.1 517.5 751.9 517.5 Q 426.0 517.5 99.7 518.7 Q 84.5 517.7 84.1 501.5 Q 85.1 365.0 84.2 228.4 Q 83.6 211.6 99.6 211.4 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 363.5 193.8 Q 426.0 193.9 488.4 193.4 Q 495.2 194.6 495.8 201.5 Q 496.2 210.0 495.4 217.4 Q 496.2 226.1 488.1 226.8 Q 426.0 225.7 364.3 225.4 Q 355.8 225.5 356.2 218.0 Q 355.7 210.0 356.7 202.3 Q 355.9 194.4 363.5 194.7 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="2.0" stroke-linejoin="round"/>
+<path d="M 124.1 239.9 Q 132.0 239.8 139.6 240.6 Q 146.2 240.6 146.3 245.7 Q 146.4 254.0 146.4 262.2 Q 145.7 267.7 139.4 268.5 Q 132.0 268.5 124.0 267.7 Q 117.2 267.4 117.7 261.6 Q 116.9 254.0 117.5 246.6 Q 118.3 240.4 123.8 240.5 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 254 L130 261 L141 248" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="257" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">1. Đầu vào rõ ràng</text>
+<text x="164" y="278" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Khi nào bắt đầu? Dữ liệu đến từ đâu?</text>
+<path d="M 124.6 301.4 Q 132.0 301.6 139.4 302.4 Q 146.8 301.7 146.1 308.4 Q 146.2 316.0 145.4 323.4 Q 145.2 329.6 139.8 329.7 Q 132.0 331.1 123.5 330.1 Q 117.6 330.2 118.4 324.4 Q 119.2 316.0 118.1 308.3 Q 118.4 302.6 124.4 301.7 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 316 L130 323 L141 310" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="319" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">2. Các bước chuẩn</text>
+<text x="164" y="340" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Ai làm gì? Công cụ nào? Mất bao lâu?</text>
+<path d="M 123.6 364.0 Q 132.0 364.4 139.8 364.5 Q 145.8 363.9 146.3 369.4 Q 145.1 378.0 145.8 385.6 Q 146.5 391.8 140.3 392.6 Q 132.0 390.7 124.6 392.8 Q 117.3 392.8 117.5 385.4 Q 118.2 378.0 118.0 369.7 Q 118.4 363.9 123.4 364.7 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 378 L130 385 L141 372" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="381" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">3. Tiêu chí đạt</text>
+<text x="164" y="402" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Đầu ra thế nào mới gọi là làm xong?</text>
+<path d="M 123.4 426.2 Q 132.0 425.9 139.7 426.8 Q 146.8 425.8 145.6 432.0 Q 145.2 440.0 146.3 448.0 Q 146.1 454.5 140.4 454.8 Q 132.0 452.8 124.4 454.6 Q 117.7 453.6 118.1 448.5 Q 116.8 440.0 118.2 432.3 Q 118.4 426.4 123.4 425.6 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 440 L130 447 L141 434" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="443" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">4. Phương án lỗi</text>
+<text x="164" y="464" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Khách không nghe máy / hệ thống lỗi làm sao?</text>
+<g transform="rotate(2 950 365)">
+<path d="M 828.1 240.6 Q 963.0 239.4 1097.9 239.5 Q 1108.1 239.7 1107.4 249.6 Q 1107.6 363.0 1108.7 475.7 Q 1108.8 485.4 1097.5 485.7 Q 963.0 486.8 827.5 485.3 Q 818.2 485.6 818.6 476.3 Q 816.7 363.0 817.8 250.5 Q 818.3 240.3 828.6 240.7 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(963.0,300.0)" fill="none" stroke="#1A1A1A" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"><line x1="-12.5" y1="-20.3" x2="-12.5" y2="20.8"/><path d="M-12.5 -18.2 H16.1 L9.4 -7.3 L16.1 3.1 H-12.5 Z" fill="none"/></g>
+<text x="963" y="362" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">QUY TẮC</text>
+<text x="963" y="396" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">Viết ngắn gọn 1</text>
+<text x="963" y="420" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">trang để nhân viên</text>
+<text x="963" y="444" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">mới đọc là làm được</text>
+</g>
 </svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Bí ý tưởng vì chỉ quanh quẩn khen “hàng tốt, giá rẻ”">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">CREATIVE &amp; CRO • NỘI DUNG</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Bí ý tưởng vì chỉ quanh quẩn khen “hàng tốt,</text>
+<text x="68" y="156" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">giá rẻ”</text>
+<line x1="68" y1="172" x2="148" y2="172" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Khách hàng lướt qua lời tự khen nhưng sẽ dừng lại trước câu chuyện đúng vấn đề họ.</text>
+<path d="M 600.0 208.0 L 600.0 518.0" stroke="#D8D4CB" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<path d="M 76.0 363.0 L 1124.0 363.0" stroke="#D8D4CB" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+<rect x="86.0" y="214.0" width="486.0" height="128.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<rect x="104" y="234" width="66" height="88" rx="12" fill="#F4E7E2" opacity="0.9"/>
+<g transform="translate(137.0,278.0)" fill="none" stroke="#161616" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -14.5 L15.5 12.6 H-15.5 Z" fill="none"/><line x1="0" y1="-3.9" x2="0" y2="3.9"/><circle cx="0" cy="8.1" r="1.2" fill="#161616"/></g>
+<text x="188" y="252" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">GÓC 01</text>
+<text x="188" y="282" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Nỗi đau thật</text>
+<text x="188" y="308" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Vấn đề khách bực mỗi ngày</text>
+<rect x="628.0" y="214.0" width="486.0" height="128.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<rect x="646" y="234" width="66" height="88" rx="12" fill="#F7F5EF" opacity="0.9"/>
+<g transform="translate(679.0,278.0)" fill="none" stroke="#161616" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="14.7" fill="none"/><path d="M0 -8.1 V0 L5.8 4.3"/></g>
+<text x="730" y="252" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">GÓC 02</text>
+<text x="730" y="282" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Trước &amp; Sau</text>
+<text x="730" y="308" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Khác biệt rõ sau khi dùng</text>
+<rect x="86.0" y="382.0" width="486.0" height="128.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<rect x="104" y="402" width="66" height="88" rx="12" fill="#F7F5EF" opacity="0.9"/>
+<g transform="translate(137.0,446.0)" fill="none" stroke="#161616" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="-4.8" cy="-6.2" r="5.4" fill="none"/><path d="M-15.5 12.6 Q-4.8 1.5 5.8 12.6"/><circle cx="8.1" cy="-3.9" r="4.3"/><path d="M5.4 11.2 Q10.6 3.5 16.4 11.2"/></g>
+<text x="188" y="420" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">GÓC 03</text>
+<text x="188" y="450" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Phản hồi thật</text>
+<text x="188" y="476" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Khách cũ tự nói thay bạn</text>
+<rect x="628.0" y="382.0" width="486.0" height="128.0" rx="14.0" fill="#FFFFFF" stroke="#D8D4CB" stroke-width="1.4"/>
+<rect x="646" y="402" width="66" height="88" rx="12" fill="#F7F5EF" opacity="0.9"/>
+<g transform="translate(679.0,446.0)" fill="none" stroke="#161616" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><circle cx="-2.7" cy="-2.7" r="10.8" fill="none"/><line x1="5.4" y1="5.4" x2="14.7" y2="14.7"/></g>
+<text x="730" y="420" fill="#161616" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">GÓC 04</text>
+<text x="730" y="450" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700">Giải đáp ngờ vực</text>
+<text x="730" y="476" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Trả lời thẳng câu khách lo</text>
+</svg>

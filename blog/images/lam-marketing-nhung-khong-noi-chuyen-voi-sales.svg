@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Ngồi đoán ý tưởng thay vì hỏi thẳng đội Sales">
+<rect width="1200" height="630" fill="#FAF9F5"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5D1C8"/></pattern></defs>
+<rect x="20" y="20" width="1160" height="590" rx="16" fill="url(#dots)" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="582" rx="14" fill="none" stroke="#E0DCD3" stroke-width="1.5"/>
+<circle cx="1110" cy="92" r="6" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1135" cy="118" r="6" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1092" cy="114" r="6" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="68" y="72" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">NỀN TẢNG MARKETING • PHỐI HỢP</text>
+<text x="1132" y="72" text-anchor="end" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Ngồi đoán ý tưởng thay vì hỏi thẳng đội</text>
+<text x="68" y="156" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Sales</text>
+<path d="M 68.0 171.2 Q 95.5 170.9 123.5 170.8 Q 151.4 171.3 179.0 171.7 Q 206.3 171.4 234.5 170.2 Q 262.5 171.2 290.0 171.1" stroke="#F9E79F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+<path d="M 68.0 170.9 Q 96.0 170.8 123.5 170.8 Q 151.3 170.3 179.0 170.3 Q 206.4 171.0 234.5 171.6 Q 262.0 171.1 290.0 170.8" stroke="#1A1A1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 68.0 564.0 Q 134.9 564.4 201.0 564.2 Q 267.2 564.5 334.0 564.9 Q 400.7 563.8 467.0 563.3 Q 533.7 563.4 600.0 563.5 Q 666.3 563.8 733.0 563.9 Q 799.4 563.8 866.0 564.4 Q 932.6 564.2 999.0 564.2 Q 1065.9 564.5 1132.0 564.0" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Mỏ vàng insight khách hàng nằm ở lịch sử tin nhắn và cuộc gọi của Sales.</text>
+<path d="M 90.2 209.8 Q 311.0 209.9 532.5 209.7 Q 550.4 210.4 549.4 228.3 Q 551.1 360.0 550.7 491.8 Q 549.3 509.5 531.9 510.6 Q 311.0 510.0 90.6 510.7 Q 71.2 509.2 72.0 491.6 Q 72.7 360.0 72.4 227.8 Q 72.8 209.4 89.6 210.6 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 109.5 232.2 Q 174.0 232.1 239.5 232.6 Q 253.7 231.9 254.6 247.6 Q 255.3 247.0 254.2 247.5 Q 254.8 262.1 239.5 261.4 Q 174.0 261.5 109.4 262.8 Q 93.5 261.2 94.1 247.7 Q 95.3 247.0 93.9 247.1 Q 93.8 232.1 109.2 232.8 Z" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="174" y="252" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">NGỒI ĐOÁN MỘT MÌNH</text>
+<g transform="translate(484.0,274.0)" fill="none" stroke="#1A1A1A" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-21.8" y="-15.7" width="43.5" height="27.8" rx="3.6" fill="#A8D4F0"/><line x1="-28.7" y1="16.9" x2="28.7" y2="16.9"/></g>
+<text x="102" y="306" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Viết theo cảm tính</text>
+<path d="M 102.0 356.2 Q 136.7 355.6 171.7 355.7 Q 206.2 355.2 241.3 355.2 Q 276.0 355.4 311.0 355.7 Q 345.8 356.1 380.7 356.3 Q 415.8 355.8 450.3 355.4 Q 485.2 356.1 520.0 356.1" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<circle cx="110" cy="387" r="5" fill="#A8D4F0"/>
+<text x="128" y="392" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Tự nghĩ khách sẽ thích gì</text>
+<circle cx="110" cy="425" r="5" fill="#A8D4F0"/>
+<text x="128" y="430" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Hay khen tính năng sáo rỗng</text>
+<circle cx="110" cy="463" r="5" fill="#A8D4F0"/>
+<text x="128" y="468" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Lead về Sales chê không đúng</text>
+<path d="M 667.5 210.0 Q 889.0 208.9 1110.4 210.5 Q 1128.7 210.4 1128.0 228.0 Q 1126.9 360.0 1128.8 492.6 Q 1128.1 510.4 1110.1 510.3 Q 889.0 509.3 668.0 509.4 Q 649.3 509.6 650.7 491.4 Q 650.1 360.0 650.1 227.7 Q 650.3 210.6 668.4 209.3 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 687.3 232.6 Q 752.0 230.8 816.9 232.8 Q 831.5 232.1 831.8 247.1 Q 832.1 247.0 832.0 246.7 Q 832.3 262.8 816.3 262.6 Q 752.0 263.0 686.4 262.6 Q 672.4 261.9 671.9 247.5 Q 670.7 247.0 671.6 246.6 Q 672.2 231.5 686.7 231.4 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="752" y="252" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">NGỒI CÙNG SALES</text>
+<g transform="translate(1062.0,274.0)" fill="none" stroke="#1A1A1A" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="-7.6" cy="-9.7" r="8.5" fill="#F9E79F"/><path d="M-24.2 19.7 Q-7.6 2.4 9.1 19.7"/><circle cx="12.7" cy="-6.0" r="6.7"/><path d="M8.5 17.5 Q16.6 5.4 25.7 17.5"/></g>
+<text x="680" y="306" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Viết đúng nỗi đau</text>
+<path d="M 680.0 355.9 Q 714.9 355.9 749.7 356.5 Q 784.8 356.4 819.3 355.9 Q 854.0 356.1 889.0 356.7 Q 923.7 356.2 958.7 356.4 Q 993.3 355.8 1028.3 355.6 Q 1063.4 355.8 1098.0 356.2" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<circle cx="688" cy="387" r="5" fill="#F9E79F"/>
+<text x="706" y="392" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Gom 10 câu khách hay hỏi</text>
+<circle cx="688" cy="425" r="5" fill="#F9E79F"/>
+<text x="706" y="430" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Biết lý do thật khách từ chối</text>
+<circle cx="688" cy="463" r="5" fill="#F9E79F"/>
+<text x="706" y="468" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Kịch bản quảng cáo sát thực tế</text>
+<circle cx="600" cy="360" r="34" fill="#F9E79F" stroke="#FAF9F5" stroke-width="6"/>
+<circle cx="600" cy="360" r="31" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<text x="600" y="367" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="18" font-weight="700">VS</text>
+</svg>

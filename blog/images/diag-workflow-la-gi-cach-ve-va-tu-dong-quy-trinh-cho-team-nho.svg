@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Khung 4 ô để vẽ mọi quy trình trước khi gắn công cụ">
+<rect width="1200" height="630" fill="#FAF9F5"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5D1C8"/></pattern></defs>
+<rect x="20" y="20" width="1160" height="590" rx="16" fill="url(#dots)" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="582" rx="14" fill="none" stroke="#E0DCD3" stroke-width="1.5"/>
+<circle cx="1110" cy="92" r="6" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1135" cy="118" r="6" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1092" cy="114" r="6" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="68" y="72" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">SƠ ĐỒ MINH HỌA • CẤU TRÚC 1 WORKFLOW CHUẨN</text>
+<text x="1132" y="72" text-anchor="end" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Khung 4 ô để vẽ mọi quy trình trước khi gắn</text>
+<text x="68" y="156" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">công cụ</text>
+<path d="M 68.0 170.9 Q 95.3 170.8 123.5 170.1 Q 151.7 170.7 179.0 170.1 Q 207.2 171.4 234.5 171.4 Q 262.3 171.0 290.0 171.0" stroke="#F9E79F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+<path d="M 68.0 170.9 Q 96.1 171.1 123.5 170.8 Q 150.9 171.3 179.0 171.6 Q 206.7 170.9 234.5 170.5 Q 262.6 170.9 290.0 171.0" stroke="#1A1A1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 68.0 564.1 Q 134.3 564.3 201.0 563.8 Q 267.6 563.9 334.0 563.6 Q 400.4 563.2 467.0 563.2 Q 533.7 564.0 600.0 564.8 Q 666.8 564.6 733.0 563.9 Q 799.6 563.9 866.0 563.4 Q 932.9 563.5 999.0 564.2 Q 1065.2 563.7 1132.0 564.1" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Chỉ cần trả lời đúng 4 ô này, bạn sẽ không bao giờ bị rối khi dựng automation.</text>
+<path d="M 87.4 227.4 Q 188.2 229.1 288.4 228.5 Q 304.9 228.3 304.7 243.5 Q 303.3 353.0 304.2 461.7 Q 304.7 477.3 288.2 478.5 Q 188.2 478.3 87.4 478.7 Q 72.7 478.1 71.6 461.5 Q 73.1 353.0 72.5 243.4 Q 71.2 227.5 88.2 227.9 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 103.1 246.0 Q 114.0 245.5 124.9 246.6 Q 138.4 246.2 138.5 258.8 Q 138.7 259.0 138.3 259.5 Q 138.2 272.3 125.6 272.2 Q 114.0 271.6 102.8 272.2 Q 90.3 272.7 90.5 258.4 Q 89.6 259.0 89.3 258.9 Q 90.7 246.1 103.0 245.3 Z" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="114.0" y="264.0" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">01</text>
+<g transform="translate(188.2,332.0)" fill="none" stroke="#1A1A1A" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><line x1="-13.3" y1="-21.6" x2="-13.3" y2="22.2"/><path d="M-13.3 -19.4 H17.2 L10.0 -7.8 L17.2 3.3 H-13.3 Z" fill="#A8D4F0"/></g>
+<text x="188.2" y="396.0" text-anchor="middle" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">1. Khi nào chạy?</text>
+<text x="188.2" y="440.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Trigger: Form, đơn,</text>
+<text x="188.2" y="458.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">lịch</text>
+<path d="M 308.5 353.0 Q 325.5 343.0 342.5 353.0" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/><path d="M 332.5 352.7 L 342.5 353.0 L 337.4 344.4" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 362.3 228.5 Q 462.8 227.9 563.2 227.9 Q 579.5 228.3 579.4 244.5 Q 580.0 353.0 579.3 461.9 Q 579.8 477.8 562.4 478.0 Q 462.8 477.3 362.2 477.5 Q 346.3 478.2 346.4 461.8 Q 346.2 353.0 346.2 243.8 Q 347.3 227.9 362.2 228.4 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 377.1 245.8 Q 388.5 245.9 398.9 246.4 Q 413.3 246.5 412.8 259.5 Q 411.8 259.0 411.8 258.8 Q 412.9 272.3 399.9 272.3 Q 388.5 273.1 377.1 271.2 Q 363.9 272.8 365.1 259.3 Q 363.5 259.0 364.5 259.0 Q 364.2 246.5 377.2 245.6 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="388.5" y="264.0" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">02</text>
+<g transform="translate(462.8,332.0)" fill="none" stroke="#1A1A1A" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16.1 -22.2 h22.7 l9.4 9.4 v34.9 h-32.2 Z" fill="#F9E79F"/><line x1="-8.9" y1="-5.0" x2="8.9" y2="-5.0"/><line x1="-8.9" y1="4.2" x2="8.9" y2="4.2"/><line x1="-8.9" y1="12.8" x2="3.3" y2="12.8"/></g>
+<text x="462.8" y="396.0" text-anchor="middle" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">2. Lấy gì vào?</text>
+<text x="462.8" y="440.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Tên, SĐT, nguồn kênh</text>
+<path d="M 583.0 353.0 Q 600.0 343.0 617.0 353.0" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/><path d="M 607.0 352.7 L 617.0 353.0 L 611.9 344.4" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 637.6 228.4 Q 737.2 227.7 837.7 227.6 Q 853.3 227.8 852.7 244.2 Q 852.5 353.0 852.8 462.6 Q 854.3 478.8 837.3 477.3 Q 737.2 477.6 637.2 477.6 Q 621.0 477.2 621.4 462.6 Q 621.6 353.0 621.5 244.3 Q 621.4 227.4 636.5 227.3 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 651.4 245.5 Q 663.0 247.0 673.8 245.4 Q 686.3 245.6 686.5 258.7 Q 685.8 259.0 687.0 259.5 Q 687.7 271.8 674.6 271.6 Q 663.0 272.3 652.5 272.8 Q 639.6 272.6 638.6 258.5 Q 638.9 259.0 639.3 259.6 Q 639.3 246.2 651.9 246.2 Z" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="663.0" y="264.0" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">03</text>
+<g transform="translate(737.2,332.0)" fill="none" stroke="#1A1A1A" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-3.9" cy="-3.9" r="15.5" fill="#FADBD8"/><line x1="7.8" y1="7.8" x2="21.1" y2="21.1"/></g>
+<text x="737.2" y="396.0" text-anchor="middle" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">3. Cần kiểm gì?</text>
+<text x="737.2" y="440.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Trùng SĐT? Giờ làm</text>
+<text x="737.2" y="458.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">việc?</text>
+<path d="M 857.5 353.0 Q 874.5 343.0 891.5 353.0" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round"/><path d="M 881.5 352.7 L 891.5 353.0 L 886.4 344.4" fill="none" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 910.9 227.9 Q 1011.8 227.1 1111.5 228.1 Q 1128.6 227.6 1128.2 244.5 Q 1128.6 353.0 1127.4 461.4 Q 1127.8 477.7 1111.5 478.6 Q 1011.8 477.5 911.5 478.7 Q 895.3 478.8 896.2 461.8 Q 894.9 353.0 895.2 243.4 Q 895.2 227.6 911.9 227.4 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 926.3 246.6 Q 937.5 245.3 948.8 245.7 Q 962.1 245.4 961.1 259.3 Q 960.5 259.0 961.8 259.0 Q 961.5 272.1 948.0 271.2 Q 937.5 271.7 927.1 272.8 Q 912.7 271.8 912.8 258.8 Q 913.8 259.0 913.6 258.8 Q 913.8 245.5 926.7 246.0 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="937.5" y="264.0" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">04</text>
+<g transform="translate(1011.8,332.0)" fill="none" stroke="#1A1A1A" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="21.1" fill="#D5EDE2"/><path d="M-9.7 0.6 L-2.2 8.3 L11.1 -6.9"/></g>
+<text x="1011.8" y="396.0" text-anchor="middle" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">4. Trả kết quả</text>
+<text x="1011.8" y="420.0" text-anchor="middle" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">gì?</text>
+<text x="1011.8" y="440.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Lưu bảng &amp; báo người</text>
+<text x="1011.8" y="458.0" text-anchor="middle" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">xử lý</text>
+</svg>

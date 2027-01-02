@@ -1,34 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Workflow là gì? Cách vẽ và tự động hóa 3 quy trình cơ bản cho team nhỏ">
-  <rect width="1200" height="630" fill="#F7F5EF"/>
-  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
-  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
-  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Workflow là gì?</text>
-  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Cách vẽ &amp; tự động 3 quy trình cơ bản cho team nhỏ</text>
-
-  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. TRIGGER (KÍCH HOẠT)</text>
-  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Chuyện gì vừa xảy ra?</text>
-  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Khách điền form, tới 9h sáng thứ Hai</text>
-  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">hoặc có đơn hàng mới trên web</text>
-
-  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. XỬ LÝ &amp; ĐIỀU KIỆN</text>
-  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
-  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Lọc, kiểm tra, phân loại</text>
-  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Bỏ số trùng, kiểm tra đủ thông tin</text>
-  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">và chia đúng người phụ trách</text>
-
-  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. HÀNH ĐỘNG ĐẦU RA</text>
-  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Ghi số &amp; báo đúng người</text>
-  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Ghi Google Sheets, gửi báo Zalo/Telegram</text>
-  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">hoặc tạo nháp báo cáo cuối tuần</text>
-
-  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
-  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Vẽ rõ 3 ô Trigger → Xử lý → Đầu ra trên giấy trước rồi mới mở công cụ kéo thả.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Workflow là gì? Vẽ đúng luồng trước khi tự động hóa">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">AI &amp; TỰ ĐỘNG HÓA • QUY TRÌNH</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Workflow là gì? Vẽ đúng luồng trước khi tự</text>
+<text x="68" y="156" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">động hóa</text>
+<line x1="68" y1="172" x2="148" y2="172" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Quy tắc vàng: Trigger (Kích hoạt) → Xử lý → Điều kiện → Hành động cuối.</text>
+<rect x="72.0" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="90.0" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="114.0" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">01</text>
+<g transform="translate(188.2,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><line x1="-13.3" y1="-21.6" x2="-13.3" y2="22.2"/><path d="M-13.3 -19.4 H17.2 L10.0 -7.8 L17.2 3.3 H-13.3 Z" fill="#F4E7E2"/></g>
+<text x="188.2" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Trigger</text>
+<text x="188.2" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Sự kiện bắt đầu</text>
+<text x="188.2" y="458.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">luồng</text>
+<path d="M 308.5 353.0 L 342.5 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 333.7 357.8 L 342.5 353.0 L 333.7 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="346.5" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="364.5" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="388.5" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">02</text>
+<g transform="translate(462.8,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="15.2" fill="#F4E7E2"/><circle cx="0" cy="0" r="6.1"/><line x1="16.1" y1="0.0" x2="23.8" y2="0.0"/><line x1="11.4" y1="11.4" x2="16.9" y2="16.9"/><line x1="0.0" y1="16.1" x2="0.0" y2="23.8"/><line x1="-11.4" y1="11.4" x2="-16.9" y2="16.9"/><line x1="-16.1" y1="0.0" x2="-23.8" y2="0.0"/><line x1="-11.4" y1="-11.4" x2="-16.9" y2="-16.9"/><line x1="-0.0" y1="-16.1" x2="-0.0" y2="-23.8"/><line x1="11.4" y1="-11.4" x2="16.9" y2="-16.9"/></g>
+<text x="462.8" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Xử lý dữ liệu</text>
+<text x="462.8" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Làm sạch, gắn nhãn</text>
+<path d="M 583.0 353.0 L 617.0 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 608.2 357.8 L 617.0 353.0 L 608.2 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="621.0" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.6"/>
+<rect x="639.0" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#F4E7E2" stroke="none" stroke-width="1.3"/>
+<text x="663.0" y="264.0" text-anchor="middle" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">03</text>
+<g transform="translate(737.2,332.0)" fill="none" stroke="#B34B2D" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="-3.9" cy="-3.9" r="15.5" fill="#F4E7E2"/><line x1="7.8" y1="7.8" x2="21.1" y2="21.1"/></g>
+<text x="737.2" y="396.0" text-anchor="middle" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Điều kiện</text>
+<text x="737.2" y="440.0" text-anchor="middle" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Rẽ nhánh nếu/thì</text>
+<path d="M 857.5 353.0 L 891.5 353.0" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/><path d="M 882.7 357.8 L 891.5 353.0 L 882.7 348.2" fill="none" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="895.5" y="228.0" width="232.5" height="250.0" rx="16.0" fill="#161616" stroke="#B34B2D" stroke-width="1.6"/>
+<rect x="913.5" y="246.0" width="48.0" height="26.0" rx="13.0" fill="#B34B2D" stroke="none" stroke-width="1.3"/>
+<text x="937.5" y="264.0" text-anchor="middle" fill="#FFFFFF" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">04</text>
+<g transform="translate(1011.8,332.0)" fill="none" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="21.1" fill="#B34B2D"/><path d="M-9.7 0.6 L-2.2 8.3 L11.1 -6.9"/></g>
+<text x="1011.8" y="396.0" text-anchor="middle" fill="#FFFFFF" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Hành động</text>
+<text x="1011.8" y="440.0" text-anchor="middle" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="13">Lưu CRM, báo Zalo</text>
 </svg>

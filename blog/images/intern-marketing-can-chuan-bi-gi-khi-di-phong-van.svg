@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Checklist đi phỏng vấn Intern Marketing chưa có kinh nghiệm">
+<rect width="1200" height="630" fill="#FAF9F5"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5D1C8"/></pattern></defs>
+<rect x="20" y="20" width="1160" height="590" rx="16" fill="url(#dots)" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="582" rx="14" fill="none" stroke="#E0DCD3" stroke-width="1.5"/>
+<circle cx="1110" cy="92" r="6" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1135" cy="118" r="6" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1092" cy="114" r="6" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="68" y="72" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">NỀN TẢNG MARKETING • SỰ NGHIỆP</text>
+<text x="1132" y="72" text-anchor="end" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Checklist đi phỏng vấn Intern Marketing chưa</text>
+<text x="68" y="156" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">có kinh nghiệm</text>
+<path d="M 68.0 170.8 Q 95.0 171.1 123.5 171.8 Q 150.8 171.0 179.0 171.5 Q 207.2 170.3 234.5 169.4 Q 261.6 169.5 290.0 170.7" stroke="#F9E79F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+<path d="M 68.0 171.1 Q 95.8 171.3 123.5 171.8 Q 151.6 171.1 179.0 170.0 Q 206.6 170.1 234.5 170.5 Q 262.3 170.8 290.0 171.2" stroke="#1A1A1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 68.0 563.9 Q 134.3 563.6 201.0 563.3 Q 267.6 563.4 334.0 563.2 Q 400.2 563.3 467.0 563.8 Q 533.2 563.5 600.0 563.9 Q 666.9 563.4 733.0 563.2 Q 799.6 563.4 866.0 563.1 Q 932.5 563.2 999.0 563.3 Q 1065.3 564.0 1132.0 564.0" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Nhà tuyển dụng không đòi số liệu lớn, họ tìm tư duy rõ ràng và thái độ ham học.</text>
+<path d="M 100.5 211.5 Q 426.0 211.6 752.3 212.2 Q 767.9 211.6 768.0 228.5 Q 768.9 365.0 767.5 501.8 Q 767.9 517.6 752.4 518.1 Q 426.0 519.1 100.6 518.6 Q 84.7 518.5 83.7 501.5 Q 84.8 365.0 84.4 228.0 Q 84.0 212.2 100.3 212.5 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M 364.5 193.9 Q 426.0 193.1 488.4 193.3 Q 495.3 193.8 496.0 202.2 Q 495.1 210.0 496.6 217.4 Q 495.6 226.7 487.4 226.1 Q 426.0 226.1 363.8 225.4 Q 356.1 226.8 355.6 217.4 Q 356.1 210.0 355.7 201.7 Q 355.8 193.9 363.5 193.9 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="2.0" stroke-linejoin="round"/>
+<path d="M 123.9 239.5 Q 132.0 240.7 140.4 240.7 Q 145.6 239.8 146.0 245.8 Q 146.3 254.0 146.1 262.3 Q 145.9 268.1 139.8 268.8 Q 132.0 268.8 123.4 268.5 Q 118.7 268.4 117.9 262.4 Q 119.0 254.0 117.6 246.0 Q 117.8 240.3 124.1 239.9 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 254 L130 261 L141 248" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="257" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">Hiểu kỹ sản phẩm công ty</text>
+<text x="164" y="278" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Xem fanpage, web, khách hàng mục tiêu trước buổi gặp</text>
+<path d="M 123.4 301.5 Q 132.0 301.9 139.9 301.3 Q 146.0 301.3 145.7 307.4 Q 146.3 316.0 145.6 324.0 Q 146.6 330.1 140.0 330.1 Q 132.0 329.6 124.3 329.8 Q 118.4 329.8 118.5 324.4 Q 118.1 316.0 117.6 308.4 Q 118.3 302.6 123.6 301.7 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 316 L130 323 L141 310" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="319" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">Mang 1 bài phân tích nhỏ</text>
+<text x="164" y="340" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Chỉ ra 1 điểm làm tốt &amp; 1 ý tưởng cải thiện cụ thể</text>
+<path d="M 124.1 364.1 Q 132.0 364.1 140.6 364.2 Q 146.5 364.5 145.8 370.0 Q 144.9 378.0 145.4 385.9 Q 146.8 392.4 139.9 392.8 Q 132.0 393.0 124.3 391.7 Q 117.8 392.4 118.2 385.5 Q 119.3 378.0 117.9 369.5 Q 117.8 363.5 123.5 363.9 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 378 L130 385 L141 372" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="381" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">Nắm chắc chỉ số cơ bản</text>
+<text x="164" y="402" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Biết CPM, CPC, CTR, CPA khác nhau ở đâu</text>
+<path d="M 124.3 426.7 Q 132.0 424.9 140.1 426.8 Q 145.5 426.6 145.6 432.0 Q 146.8 440.0 145.5 447.9 Q 146.0 454.4 139.4 453.8 Q 132.0 452.9 123.4 453.5 Q 118.1 454.7 118.8 448.0 Q 116.7 440.0 118.3 432.2 Q 118.3 426.4 123.4 426.7 Z" fill="#D5EDE2" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M124 440 L130 447 L141 434" fill="none" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round"/>
+<text x="164" y="443" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700">Chuẩn bị câu hỏi ngược lại</text>
+<text x="164" y="464" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14">Hỏi về quy trình kèm cặp và đầu việc 30 ngày đầu</text>
+<g transform="rotate(2 950 365)">
+<path d="M 827.8 240.8 Q 963.0 240.1 1098.0 240.2 Q 1107.2 240.2 1107.9 250.5 Q 1109.3 363.0 1107.5 475.6 Q 1107.2 486.8 1097.8 485.5 Q 963.0 485.5 827.9 485.8 Q 818.6 485.6 817.6 476.2 Q 818.4 363.0 817.6 249.7 Q 818.2 239.5 828.1 239.2 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<g transform="translate(963.0,300.0)" fill="none" stroke="#1A1A1A" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -21.4 C11.7 -10.4 10.9 7.8 6.8 15.1 H-6.8 C-10.9 7.8 -11.7 -10.4 0 -21.4 Z" fill="none"/><circle cx="0" cy="-4.7" r="4.2"/></g>
+<text x="963" y="362" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">ĐIỂM CỘNG</text>
+<text x="963" y="396" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">Thật thà về phần</text>
+<text x="963" y="420" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">chưa biết và nêu rõ</text>
+<text x="963" y="444" text-anchor="middle" fill="#333333" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">cách bạn sẽ tự học.</text>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Kế hoạch Marketing 1 trang: STP, 4P và 4C dễ hiểu">
+<rect width="1200" height="630" fill="#FAF9F5"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#D5D1C8"/></pattern></defs>
+<rect x="20" y="20" width="1160" height="590" rx="16" fill="url(#dots)" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="582" rx="14" fill="none" stroke="#E0DCD3" stroke-width="1.5"/>
+<circle cx="1110" cy="92" r="6" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1135" cy="118" r="6" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.4"/>
+<circle cx="1092" cy="114" r="6" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.4"/>
+<text x="68" y="72" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">NỀN TẢNG MARKETING • CHIẾN LƯỢC</text>
+<text x="1132" y="72" text-anchor="end" fill="#4A4A4A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Kế hoạch Marketing 1 trang: STP, 4P và 4C dễ</text>
+<text x="68" y="156" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">hiểu</text>
+<path d="M 68.0 170.9 Q 95.5 171.4 123.5 171.6 Q 151.2 171.4 179.0 170.1 Q 206.3 169.8 234.5 169.6 Q 262.4 169.7 290.0 170.6" stroke="#F9E79F" stroke-width="7" fill="none" stroke-linecap="round" opacity="0.9"/>
+<path d="M 68.0 171.2 Q 95.9 170.8 123.5 170.5 Q 150.9 171.1 179.0 171.4 Q 207.1 171.4 234.5 170.8 Q 262.3 171.3 290.0 171.0" stroke="#1A1A1A" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+<path d="M 68.0 563.9 Q 134.9 563.9 201.0 563.9 Q 267.2 564.0 334.0 564.1 Q 400.2 564.4 467.0 564.9 Q 533.8 564.8 600.0 564.6 Q 666.2 564.2 733.0 564.1 Q 799.6 564.8 866.0 564.9 Q 932.4 564.4 999.0 564.5 Q 1065.5 564.2 1132.0 563.9" stroke="#C8C4BA" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Kế hoạch tốt là kế hoạch cả đội đọc xong 3 phút là biết tuần này làm gì.</text>
+<path d="M 100.0 300.0 Q 590.0 225.0 1080.0 194.0" fill="none" stroke="#4A4A4A" stroke-width="2.0" stroke-linecap="round"/><path d="M 1071.5 199.3 L 1080.0 194.0 L 1070.9 189.8" fill="none" stroke="#4A4A4A" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 92.5 284.3 Q 241.0 284.3 390.5 283.6 Q 405.9 284.2 406.5 299.7 Q 406.5 400.0 406.3 499.9 Q 405.3 516.2 389.6 516.6 Q 241.0 515.0 91.7 515.8 Q 76.8 516.3 75.8 500.0 Q 76.3 400.0 76.5 299.3 Q 76.7 283.7 92.6 284.2 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 109.0 302.2 Q 161.0 303.3 212.8 301.6 Q 226.0 302.0 225.9 315.0 Q 227.2 315.0 225.8 315.0 Q 225.3 328.6 212.4 328.0 Q 161.0 329.1 109.5 327.6 Q 95.9 328.1 96.1 315.1 Q 95.4 315.0 96.0 315.6 Q 96.6 302.1 108.9 302.2 Z" fill="#A8D4F0" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="161" y="320" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">01 • STP</text>
+<g transform="translate(354.0,342.0)" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="18.1" fill="#A8D4F0"/><circle cx="0" cy="0" r="10.9"/><circle cx="0" cy="0" r="3.6" fill="#1A1A1A"/></g>
+<text x="100" y="382" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Bán cho ai?</text>
+<text x="100" y="426" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Phân khúc khách, chọn đúng</text>
+<text x="100" y="447" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">tệp và định vị khác biệt.</text>
+<path d="M 450.0 246.2 Q 599.0 245.0 747.6 246.3 Q 763.4 246.4 764.2 261.9 Q 765.3 381.0 764.2 500.4 Q 763.3 516.0 748.2 515.8 Q 599.0 515.1 450.1 516.6 Q 434.3 516.4 434.4 499.7 Q 434.9 381.0 434.2 261.9 Q 434.1 246.4 449.7 245.6 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 467.4 264.2 Q 519.0 263.9 570.4 264.5 Q 584.4 264.2 584.6 277.3 Q 583.6 277.0 584.3 277.6 Q 584.0 289.3 571.2 289.2 Q 519.0 291.3 466.8 289.7 Q 454.2 290.4 453.4 276.5 Q 455.0 277.0 453.6 276.8 Q 453.7 263.8 467.7 264.1 Z" fill="#F9E79F" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="519" y="282" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">02 • 4P</text>
+<g transform="translate(712.0,304.0)" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="0,-17.0 16.3,-7.9 0,1.1 -16.3,-7.9" fill="#F9E79F"/><path d="M-16.3 -7.9 V9.5 L0 18.1 L16.3 9.5 V-7.9"/><line x1="0" y1="1.1" x2="0" y2="18.1"/></g>
+<text x="458" y="344" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Bán bằng gì?</text>
+<text x="458" y="388" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Sản phẩm, mức giá, kênh bán</text>
+<text x="458" y="409" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">và cách truyền thông.</text>
+<path d="M 807.4 208.2 Q 957.0 206.7 1106.5 207.7 Q 1121.9 207.5 1121.6 223.6 Q 1122.8 362.0 1121.2 500.2 Q 1122.8 516.4 1105.9 516.4 Q 957.0 516.7 807.6 515.5 Q 792.1 515.6 792.5 500.5 Q 790.9 362.0 792.6 223.5 Q 792.1 208.3 807.4 208.8 Z" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M 824.9 226.3 Q 877.0 224.7 928.5 225.9 Q 941.5 225.4 941.9 238.8 Q 941.7 239.0 942.4 239.2 Q 942.1 252.4 929.6 251.9 Q 877.0 252.5 824.8 252.7 Q 812.2 252.2 811.5 239.3 Q 811.3 239.0 811.2 238.5 Q 811.8 226.3 824.5 225.8 Z" fill="#FADBD8" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="877" y="244" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="12" font-weight="700">03 • 4C</text>
+<g transform="translate(1070.0,266.0)" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 15.4 C-21.5 1.1 -17.0 -17.7 0 -6.8 C17.0 -17.7 21.5 1.1 0 15.4 Z" fill="#FADBD8"/></g>
+<text x="816" y="306" fill="#1A1A1A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Khách cần gì?</text>
+<text x="816" y="350" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Giải pháp, chi phí thực, sự</text>
+<text x="816" y="371" fill="#4A4A4A" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">tiện lợi và đối thoại.</text>
+</svg>

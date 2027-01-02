@@ -1,34 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="AI Agent là gì? Khác gì ChatGPT thường và 3 việc thật có thể giao cho AI Agent">
-  <rect width="1200" height="630" fill="#F7F5EF"/>
-  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
-  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
-  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">AI Agent là gì?</text>
-  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Khác gì ChatGPT thường &amp; nên giao việc nào trước?</text>
-
-  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. CHATBOT / AI CHAT</text>
-  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Hỏi câu nào đáp câu đó</text>
-  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Giỏi viết nháp, tóm tắt văn bản</text>
-  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Người dùng vẫn tự copy sang tool khác</text>
-
-  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. AI AGENT</text>
-  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
-  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Nhận mục tiêu, tự gọi tool</text>
-  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Tự đọc file, tra số, gửi email/báo cáo</text>
-  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">theo nhiều bước đã định sẵn</text>
-
-  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. NGƯỜI DUYỆT CUỐI</text>
-  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Chốt trước khi xuất bản</text>
-  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Giữ quyền duyệt chi tiền, gửi khách</text>
-  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">để tránh AI hiểu sai hoặc trả lời ẩu</text>
-
-  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
-  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Dùng AI Agent an toàn nhất là để nó gom việc và đề xuất, còn bạn là người bấm nút duyệt.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="AI Agent là gì? Khác gì ChatGPT thường?">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">AI &amp; TỰ ĐỘNG HÓA • SO SÁNH</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="122" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700">AI Agent là gì? Khác gì ChatGPT thường?</text>
+<line x1="68" y1="138" x2="148" y2="138" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Chatbot chỉ trả lời câu hỏi; AI Agent tự lập bước và gọi công cụ làm việc.</text>
+<rect x="72.0" y="210.0" width="478.0" height="300.0" rx="18.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.8"/>
+<text x="102" y="254" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1">CHATBOT THƯỜNG</text>
+<g transform="translate(484.0,274.0)" fill="none" stroke="#161616" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-25.7 -16.6 h51.4 a6.0 6.0 0 0 1 6.0 6.0 v22.7 a6.0 6.0 0 0 1 -6.0 6.0 h-28.7 l-12.7 11.5 v-11.5 h-10.0 a6.0 6.0 0 0 1 -6.0 -6.0 v-22.7 a6.0 6.0 0 0 1 6.0 -6.0 Z" fill="none"/><line x1="-13.6" y1="-4.5" x2="13.6" y2="-4.5"/><line x1="-13.6" y1="5.4" x2="6.0" y2="5.4"/></g>
+<text x="102" y="306" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Hỏi 1 câu, trả lời 1</text>
+<text x="102" y="336" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">câu</text>
+<path d="M 102.0 356.0 L 520.0 356.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<circle cx="110" cy="387" r="5" fill="#161616"/>
+<text x="128" y="392" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Chờ bạn nhắc từng bước</text>
+<circle cx="110" cy="425" r="5" fill="#161616"/>
+<text x="128" y="430" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Không tự mở app khác</text>
+<circle cx="110" cy="463" r="5" fill="#161616"/>
+<text x="128" y="468" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Hợp viết nháp &amp; tra cứu</text>
+<rect x="650.0" y="210.0" width="478.0" height="300.0" rx="18.0" fill="#FAF9F5" stroke="#B34B2D" stroke-width="1.8"/>
+<text x="680" y="254" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1">AI AGENT</text>
+<g transform="translate(1062.0,274.0)" fill="none" stroke="#B34B2D" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><rect x="-24.2" y="-13.6" width="48.4" height="36.3" rx="7.6" fill="#F4E7E2"/><line x1="0" y1="-13.6" x2="0" y2="-25.7"/><circle cx="0" cy="-27.8" r="3.6" fill="#B34B2D"/><circle cx="-9.1" cy="2.4" r="3.6" fill="#B34B2D"/><circle cx="9.1" cy="2.4" r="3.6" fill="#B34B2D"/><line x1="-8.5" y1="12.7" x2="8.5" y2="12.7"/></g>
+<text x="680" y="306" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Nhận mục tiêu, tự</text>
+<text x="680" y="336" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">hoàn thành</text>
+<path d="M 680.0 356.0 L 1098.0 356.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<circle cx="688" cy="387" r="5" fill="#B34B2D"/>
+<text x="706" y="392" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Tự chia nhỏ kế hoạch</text>
+<circle cx="688" cy="425" r="5" fill="#B34B2D"/>
+<text x="706" y="430" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Gọi API, đọc/ghi Sheets</text>
+<circle cx="688" cy="463" r="5" fill="#B34B2D"/>
+<text x="706" y="468" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Hợp quy trình lặp hàng ngày</text>
+<circle cx="600" cy="360" r="34" fill="#B34B2D" stroke="#FFFFFF" stroke-width="6"/>
+<text x="600" y="367" text-anchor="middle" fill="#FFFFFF" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="18" font-weight="700">VS</text>
 </svg>

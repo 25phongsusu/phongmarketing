@@ -34,9 +34,13 @@ def strip_scheduled_meta(text: str) -> str:
 
 
 def build_card(slug: str, title: str, pillar: str, pillar_label: str, audience: str, excerpt: str, pub_date: str) -> str:
-    img_name = slug.replace(".html", ".webp")
     svg_name = slug.replace(".html", ".svg")
-    if not (BLOG_DIR / "images" / img_name).exists() and (BLOG_DIR / "images" / svg_name).exists():
+    webp_name = slug.replace(".html", ".webp")
+    if (BLOG_DIR / "images" / svg_name).exists():
+        img_name = svg_name
+    elif (BLOG_DIR / "images" / webp_name).exists():
+        img_name = webp_name
+    else:
         img_name = svg_name
     return (
         f'      <article class="blog-card" data-pillar="{html.escape(pillar)}">\n'

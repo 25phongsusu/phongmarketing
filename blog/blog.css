@@ -188,6 +188,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .article-cover img {
   width: 100%; height: auto; aspect-ratio: 1200 / 630; display: block; object-fit: cover;
 }
+.article-diagram {
+  margin: 28px 0; border-radius: var(--radius-md); overflow: hidden;
+  border: 1px solid var(--line); background: var(--paper-card);
+}
+.article-diagram img {
+  width: 100%; height: auto; aspect-ratio: 1200 / 630; display: block; object-fit: contain;
+}
+.article-diagram figcaption {
+  padding: 10px 16px; border-top: 1px solid var(--line);
+  font: 500 0.82rem/1.45 var(--mono); color: var(--ink-muted);
+  background: var(--paper);
+}
 .tldr-box {
   background: var(--paper-card); border: 1px solid var(--line);
   border-left: 4px solid var(--accent); border-radius: var(--radius-md);

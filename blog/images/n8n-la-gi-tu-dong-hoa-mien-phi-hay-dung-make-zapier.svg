@@ -1,34 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="n8n là gì? Nên tự host miễn phí hay chọn Make và Zapier cho SME">
-  <rect width="1200" height="630" fill="#F7F5EF"/>
-  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
-  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
-  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">n8n là gì?</text>
-  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">So sánh n8n, Make và Zapier cho người mới làm SME</text>
-
-  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. ZAPIER</text>
-  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Dễ nhất, đắt dần</text>
-  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Nối hàng nghìn app có sẵn</text>
-  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Tốn tiền nhanh khi nhiều lượt chạy</text>
-
-  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. N8N (MÃ NGUỒN MỞ)</text>
-  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
-  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Linh hoạt &amp; tiết kiệm</text>
-  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Tự host trên VPS nhỏ, nối AI Agent</text>
-  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">thoải mái mà không sợ hết lượt</text>
-
-  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
-  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. MAKE</text>
-  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
-  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Cân bằng, trực quan</text>
-  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Kéo thả đẹp mắt, không lo dựng server</text>
-  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Hợp người mới chưa rành kỹ thuật</text>
-
-  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
-  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
-  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Mới tập thì dùng Make cho nhanh; chạy nhiều và biết chút kỹ thuật thì n8n tiết kiệm hơn hẳn.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="n8n là gì? So sánh n8n, Make và Zapier cho SME">
+<rect width="1200" height="630" fill="#FFFFFF"/>
+<rect x="24" y="24" width="1152" height="582" fill="none" stroke="#E5E2DC" stroke-width="1.2"/>
+<rect x="24" y="24" width="6" height="84" fill="#B34B2D"/>
+<text x="68" y="72" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">AI &amp; TỰ ĐỘNG HÓA • CÔNG CỤ</text>
+<text x="1132" y="72" text-anchor="end" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">n8n là gì? So sánh n8n, Make và Zapier cho</text>
+<text x="68" y="156" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">SME</text>
+<line x1="68" y1="172" x2="148" y2="172" stroke="#B34B2D" stroke-width="2.5"/>
+<path d="M 68.0 564.0 L 1132.0 564.0" stroke="#D8D4CB" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Chọn Zapier khi cần nhanh, Make khi vừa túi tiền, n8n khi chạy lớn &amp; tự chủ.</text>
+<path d="M 100.0 300.0 Q 590.0 225.0 1080.0 194.0" fill="none" stroke="#B34B2D" stroke-width="2.0" stroke-linecap="round"/><path d="M 1071.5 199.3 L 1080.0 194.0 L 1070.9 189.8" fill="none" stroke="#B34B2D" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="76.0" y="284.0" width="330.0" height="232.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.7"/>
+<text x="100" y="320" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">ZAPIER</text>
+<g transform="translate(354.0,342.0)" fill="none" stroke="#161616" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="-17.7" y="-5.4" width="19.5" height="10.9" rx="5.4" fill="none"/><rect x="-1.8" y="-5.4" width="19.5" height="10.9" rx="5.4"/></g>
+<text x="100" y="382" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Dễ nhất, giá cao</text>
+<text x="100" y="426" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Kéo thả cực nhanh, hợp chủ</text>
+<text x="100" y="447" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">shop không rành kỹ thuật.</text>
+<rect x="434.0" y="246.0" width="330.0" height="270.0" rx="16.0" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="1.7"/>
+<text x="458" y="282" fill="#6B6B6B" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">MAKE</text>
+<g transform="translate(712.0,304.0)" fill="none" stroke="#161616" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="12.5" fill="none"/><circle cx="0" cy="0" r="5.0"/><line x1="13.2" y1="0.0" x2="19.5" y2="0.0"/><line x1="9.3" y1="9.3" x2="13.8" y2="13.8"/><line x1="0.0" y1="13.2" x2="0.0" y2="19.5"/><line x1="-9.3" y1="9.3" x2="-13.8" y2="13.8"/><line x1="-13.2" y1="0.0" x2="-19.5" y2="0.0"/><line x1="-9.3" y1="-9.3" x2="-13.8" y2="-13.8"/><line x1="-0.0" y1="-13.2" x2="-0.0" y2="-19.5"/><line x1="9.3" y1="-9.3" x2="13.8" y2="-13.8"/></g>
+<text x="458" y="344" fill="#161616" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Cân bằng cho SME</text>
+<text x="458" y="388" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Trực quan dạng luồng tròn,</text>
+<text x="458" y="409" fill="#6B6B6B" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">chi phí dễ chịu hơn Zapier.</text>
+<rect x="792.0" y="208.0" width="330.0" height="308.0" rx="16.0" fill="#161616" stroke="#B34B2D" stroke-width="1.7"/>
+<text x="816" y="244" fill="#B34B2D" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="700">N8N (SELF-HOST)</text>
+<g transform="translate(1070.0,266.0)" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-7.3 -10.2 L-17.2 0 L-7.3 10.2"/><path d="M7.3 -10.2 L17.2 0 L7.3 10.2"/><line x1="3.2" y1="-11.8" x2="-3.2" y2="11.8"/></g>
+<text x="816" y="306" fill="#FFFFFF" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">Linh hoạt &amp; Tiết</text>
+<text x="816" y="334" fill="#FFFFFF" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700">kiệm</text>
+<text x="816" y="350" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Chạy trên VPS riêng, nối AI</text>
+<text x="816" y="371" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">Agent mạnh, không lo phí tác</text>
+<text x="816" y="392" fill="#D8D4CB" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="14.5">vụ.</text>
 </svg>
