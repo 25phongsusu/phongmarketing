@@ -1,9 +1,9 @@
 const RATE_LIMIT_MAX = 20;
-const RATE_LIMIT_WINDOW_MS = 60 * 1000;
+const RATE_LIMIT_WINDOW_SEC = 60;
+const RATE_LIMIT_WINDOW_MS = RATE_LIMIT_WINDOW_SEC * 1000;
 const MAX_BUCKETS = 5000;
 const ALLOWED_ORIGIN = 'https://phongpham-marketing.online';
 
-// shortcut: in-memory limiter resets on cold start; upgrade to Upstash Redis if abused
 const rateBuckets = new Map();
 
 function getClientIp(req) {
@@ -19,9 +19,8 @@ function getClientIp(req) {
   return req.socket?.remoteAddress || 'unknown';
 }
 
-function checkRateLimit(ip) {
+function checkMemoryRateLimit(ip) {
   const now = Date.now();
-  // Prune stale buckets when map grows so warm instances stay bounded
   if (rateBuckets.size >= 500) {
     for (const [k, tsList] of rateBuckets) {
       const alive = tsList.filter((ts) => now - ts < RATE_LIMIT_WINDOW_MS);
@@ -39,6 +38,48 @@ function checkRateLimit(ip) {
   recent.push(now);
   rateBuckets.set(ip, recent);
   return { allowed: true, retryAfterSec: 0 };
+}
+
+async function checkUpstashRateLimit(ip) {
+  const url = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
+  const token = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+  if (!url || !token) return null;
+
+  const key = `rl:fb-id:${ip}`;
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 1500);
+  try {
+    const res = await fetch(`${url.replace(/\/$/, '')}/pipeline`, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify([
+        ['INCR', key],
+        ['EXPIRE', key, RATE_LIMIT_WINDOW_SEC, 'NX'],
+        ['TTL', key],
+      ]),
+      signal: ctrl.signal,
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const count = Number(data?.[0]?.result || 0);
+    const ttl = Number(data?.[2]?.result || RATE_LIMIT_WINDOW_SEC);
+    if (count > RATE_LIMIT_MAX) {
+      return { allowed: false, retryAfterSec: Math.max(1, ttl > 0 ? ttl : RATE_LIMIT_WINDOW_SEC) };
+    }
+    return { allowed: true, retryAfterSec: 0 };
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function checkRateLimit(ip) {
+  const distributed = await checkUpstashRateLimit(ip);
+  return distributed || checkMemoryRateLimit(ip);
 }
 
 function statusForError(code) {
@@ -64,7 +105,7 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ ok: false, code: 'METHOD_NOT_ALLOWED', error: 'Chỉ hỗ trợ POST.' });
   }
 
-  const rl = checkRateLimit(getClientIp(req));
+  const rl = await checkRateLimit(getClientIp(req));
   if (!rl.allowed) {
     res.setHeader('Retry-After', String(rl.retryAfterSec));
     return res.status(429).json({
