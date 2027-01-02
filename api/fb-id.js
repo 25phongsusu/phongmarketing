@@ -1,5 +1,3 @@
-import { resolveFacebookId } from './_fb-extractor.mjs';
-
 const RATE_LIMIT_MAX = 20;
 const RATE_LIMIT_WINDOW_MS = 60 * 1000;
 const ALLOWED_ORIGIN = 'https://phongpham-marketing.online';
@@ -31,7 +29,7 @@ function statusForError(code) {
   return 502;
 }
 
-export default async function handler(req, res) {
+module.exports = async function handler(req, res) {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
@@ -58,15 +56,22 @@ export default async function handler(req, res) {
     });
   }
 
-  let link = '';
-  if (req.method === 'GET') {
-    link = String(req.query?.url || req.query?.link || '');
-  } else {
-    const body = typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body); } catch { return {}; } })() : (req.body || {});
-    link = String(body.url || body.link || '');
-  }
+  try {
+    const { resolveFacebookId } = await import('./_fb-extractor.mjs');
+    let link = '';
+    if (req.method === 'GET') {
+      link = String(req.query?.url || req.query?.link || '');
+    } else {
+      const body = typeof req.body === 'string'
+        ? (() => { try { return JSON.parse(req.body); } catch { return {}; } })()
+        : (req.body || {});
+      link = String(body.url || body.link || '');
+    }
 
-  const result = await resolveFacebookId(link);
-  const status = result.ok ? 200 : statusForError(result.code);
-  return res.status(status).json(result);
-}
+    const result = await resolveFacebookId(link);
+    const status = result.ok ? 200 : statusForError(result.code);
+    return res.status(status).json(result);
+  } catch (err) {
+    return res.status(500).json({ ok: false, code: 'INTERNAL_ERROR', error: String(err?.message || err) });
+  }
+};
