@@ -439,17 +439,17 @@
 
     /* 01 HERO SECTION */
     .hero {
-      min-height: auto; padding-top: 0; display: grid;
+      min-height: auto; padding-top: 76px; display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
       align-items: stretch; border-bottom: 1px solid var(--line);
     }
     .hero-copy {
-      align-self: center; padding: clamp(28px, 4vw, 56px) var(--pad);
+      align-self: center; padding: 32px var(--pad);
       padding-left: max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));
     }
     .hero h1 {
-      max-width: 780px; margin-bottom: 16px;
-      font: 700 clamp(2.1rem, 3.4vw, 3.5rem)/1.08 var(--font-display);
+      max-width: 780px; margin-bottom: 14px;
+      font: 700 clamp(2.05rem, 3.2vw, 3.35rem)/1.08 var(--font-display);
       letter-spacing: -0.025em; text-wrap: balance;
     }
     .hero-lead {
@@ -466,7 +466,7 @@
     .hero-cta-group { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
     
     .hero-visual {
-      position: relative; height: min(calc(100dvh - 76px), 700px); min-height: 460px; overflow: hidden;
+      position: relative; height: min(calc(100dvh - 76px), 620px); min-height: 460px; overflow: hidden;
       background: var(--panel); border-left: 1px solid var(--line);
     }
     .hero-visual img {
