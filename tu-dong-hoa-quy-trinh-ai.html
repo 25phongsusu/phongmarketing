@@ -31,6 +31,14 @@
   <style>
     .svc-shell { max-width: 1040px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
     .svc-lead { color: var(--muted); max-width: 68ch; font-size: 1rem; line-height: 1.68; margin: 0 0 24px; }
+    .svc-switch {
+      display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      padding: 10px 16px; border-radius: 10px; background: var(--color-primary-soft);
+      border: 1px solid var(--color-primary-muted); font-size: 0.9rem; color: var(--color-text-on-tint);
+      margin-bottom: 24px;
+    }
+    .svc-switch a { color: var(--color-primary); font-weight: 700; text-decoration: none; }
+    .svc-switch a:hover { text-decoration: underline; }
     .svc-section { padding: 38px 0 42px; border-top: 1px solid var(--line); scroll-margin-top: 88px; }
     .svc-section h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.6vw, 2rem); margin: 0 0 12px; color: var(--ink); font-variant-numeric: lining-nums; }
     .svc-fig { margin: 22px 0 26px; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line); background: var(--color-bg-surface); box-shadow: var(--shadow-sm); }
@@ -132,7 +140,8 @@
           <a href="dich-vu.html" class="active nav-dropdown-trigger">Dịch vụ</a>
           <div class="nav-dropdown-menu" role="menu">
             <a href="dich-vu.html" role="menuitem">Làm web</a>
-            <a href="tu-dong-hoa-quy-trinh-ai.html" role="menuitem">Tự động hoá quy trình &amp; AI</a>
+            <a href="tu-dong-hoa-quy-trinh-ai.html" role="menuitem">Tự động hoá cho SME &amp; DN</a>
+            <a href="tu-dong-hoa-ca-nhan.html" role="menuitem">Tự động hoá cá nhân</a>
           </div>
         </div>
         <a href="blog/">Blog</a>
@@ -150,7 +159,8 @@
     <a href="tools.html">Công cụ</a>
     <a href="dich-vu.html" class="active">Dịch vụ</a>
     <a href="dich-vu.html" class="mobile-sublink">&mdash; Làm web</a>
-    <a href="tu-dong-hoa-quy-trinh-ai.html" class="mobile-sublink">&mdash; Tự động hoá quy trình &amp; AI</a>
+    <a href="tu-dong-hoa-quy-trinh-ai.html" class="mobile-sublink">&mdash; Tự động hoá cho SME &amp; DN</a>
+    <a href="tu-dong-hoa-ca-nhan.html" class="mobile-sublink">&mdash; Tự động hoá cá nhân</a>
     <a href="blog/">Blog</a>
     <a href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Nhắn Zalo &rarr;</a>
   </nav>
@@ -160,6 +170,11 @@
     <p class="eyebrow">Workflow Automation &bull; AI Workflow &bull; AI Automation</p>
     <h1 style="font-size: clamp(2rem, 3.8vw, 2.85rem); line-height: 1.14; margin: 0 0 14px; color: var(--ink);">Tự động hoá workflow &amp; AI theo đúng bài toán doanh nghiệp.</h1>
     <p class="svc-lead"><strong>Dịch vụ AI Automation &amp; Workflow</strong> giúp đội ngũ giảm tối đa thao tác sao chép, phân loại khách hàng và làm báo cáo bằng tay. Mọi quy trình đều được vẽ sơ đồ rõ ràng trước khi triển khai để chạy ổn định, dễ kiểm soát và không mua nhầm phần mềm đắt đỏ.</p>
+
+    <div class="svc-switch">
+      <span>Chỉ cần set up workflow cho cá nhân, học tập hoặc đời sống hằng ngày?</span>
+      <a href="tu-dong-hoa-ca-nhan.html">Xem trang Tự động hoá cá nhân &rarr;</a>
+    </div>
 
     <figure class="svc-fig">
       <img src="blog/images/svc-ai-workflow.svg" width="1200" height="630" alt="Sơ đồ kiến trúc một luồng AI Workflow thực tế gồm Trigger, AI xử lý, lưu trữ và hành động tức thì" loading="eager">

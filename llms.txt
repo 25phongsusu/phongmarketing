@@ -25,7 +25,8 @@
 
 - [Lấy ID Facebook (UID, Fanpage, Post, Group)](https://phongpham-marketing.online/lay-id-facebook-uid.html)
 - [Dịch Vụ Làm Web & Landing Page Chuẩn SEO/GEO](https://phongpham-marketing.online/dich-vu.html)
-- [Dịch Vụ Tự Động Hóa Workflow, AI Workflow & AI Automation](https://phongpham-marketing.online/tu-dong-hoa-quy-trinh-ai.html)
+- [Dịch Vụ Tự Động Hóa Workflow, AI Workflow & AI Automation (SME & Doanh nghiệp)](https://phongpham-marketing.online/tu-dong-hoa-quy-trinh-ai.html)
+- [Dịch Vụ Tự Động Hóa Workflow & AI Cho Cá Nhân](https://phongpham-marketing.online/tu-dong-hoa-ca-nhan.html)
 ## Blog & Chia sẻ kiến thức (Kênh chính)
 - [CRM là gì? Chọn Excel, Google Sheets hay phần mềm CRM cho SME?](https://phongpham-marketing.online/blog/crm-la-gi-excel-google-sheets-hay-crm-cho-sme.html)
 - [API là gì? Giải thích bằng quán ăn cho Marketer & chủ shop](https://phongpham-marketing.online/blog/api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html)
