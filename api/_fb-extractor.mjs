@@ -83,6 +83,9 @@ async function assertSafeTargetUrl(urlStr) {
   if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
     throw Object.assign(new Error('Chỉ hỗ trợ giao thức http/https.'), { code: 'INVALID_URL' });
   }
+  if (parsed.port && parsed.port !== '80' && parsed.port !== '443') {
+    throw Object.assign(new Error('Cổng (port) không được phép truy cập.'), { code: 'INVALID_URL' });
+  }
   if (parsed.username || parsed.password) {
     throw Object.assign(new Error('URL không được chứa thông tin đăng nhập.'), { code: 'INVALID_URL' });
   }
@@ -121,6 +124,7 @@ export function normalizeUrl(raw) {
     return null;
   }
   if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') return null;
+  if (parsed.port && parsed.port !== '80' && parsed.port !== '443') return null;
   if (parsed.username || parsed.password) return null;
   if (!isAllowedFacebookHost(parsed.hostname)) return null;
 

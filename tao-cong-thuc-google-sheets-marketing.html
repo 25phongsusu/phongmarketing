@@ -271,11 +271,21 @@
         return vals;
       }
 
+      function esc(s) {
+        return String(s || "").replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
       function renderFormula() {
         var cfg = configs[typeSel.value];
-        var res = cfg.build(getVals(), sep);
+        var rawVals = getVals();
+        var safeVals = {};
+        Object.keys(rawVals).forEach(function (k) { safeVals[k] = esc(rawVals[k]); });
+        var res = cfg.build(rawVals, sep);
+        var resSafe = cfg.build(safeVals, sep);
         out.textContent = res.f;
-        explain.innerHTML = res.e;
+        explain.innerHTML = resSafe.e;
       }
 
       function buildInputs() {

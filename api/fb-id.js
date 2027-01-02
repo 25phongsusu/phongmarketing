@@ -1,18 +1,37 @@
 const RATE_LIMIT_MAX = 20;
 const RATE_LIMIT_WINDOW_MS = 60 * 1000;
+const MAX_BUCKETS = 5000;
 const ALLOWED_ORIGIN = 'https://phongpham-marketing.online';
 
-// shortcut: in-memory limiter resets on cold start; upgrade to Upstash/Vercel KV if abused
+// shortcut: in-memory limiter resets on cold start; upgrade to Upstash Redis if abused
 const rateBuckets = new Map();
 
 function getClientIp(req) {
+  const realIp = req.headers['x-real-ip'];
+  if (typeof realIp === 'string' && realIp.trim()) return realIp.trim();
+  const vercelIp = req.headers['x-vercel-forwarded-for'];
+  if (typeof vercelIp === 'string' && vercelIp.trim()) return vercelIp.split(',')[0].trim();
   const xff = req.headers['x-forwarded-for'];
-  if (typeof xff === 'string' && xff.trim()) return xff.split(',')[0].trim();
-  return req.headers['x-real-ip'] || req.socket?.remoteAddress || 'unknown';
+  if (typeof xff === 'string' && xff.trim()) {
+    const parts = xff.split(',').map((s) => s.trim()).filter(Boolean);
+    if (parts.length) return parts[parts.length - 1];
+  }
+  return req.socket?.remoteAddress || 'unknown';
 }
 
 function checkRateLimit(ip) {
   const now = Date.now();
+  // Prune stale buckets when map grows so warm instances stay bounded
+  if (rateBuckets.size >= 500) {
+    for (const [k, tsList] of rateBuckets) {
+      const alive = tsList.filter((ts) => now - ts < RATE_LIMIT_WINDOW_MS);
+      if (alive.length) rateBuckets.set(k, alive);
+      else rateBuckets.delete(k);
+    }
+    while (rateBuckets.size >= MAX_BUCKETS) {
+      rateBuckets.delete(rateBuckets.keys().next().value);
+    }
+  }
   const recent = (rateBuckets.get(ip) || []).filter((ts) => now - ts < RATE_LIMIT_WINDOW_MS);
   if (recent.length >= RATE_LIMIT_MAX) {
     return { allowed: false, retryAfterSec: Math.max(1, Math.ceil((RATE_LIMIT_WINDOW_MS - (now - recent[0])) / 1000)) };
@@ -40,9 +59,9 @@ module.exports = async function handler(req, res) {
     res.setHeader('Vary', 'Origin');
   }
 
-  if (req.method !== 'POST' && req.method !== 'GET') {
-    res.setHeader('Allow', 'GET, POST');
-    return res.status(405).json({ ok: false, code: 'METHOD_NOT_ALLOWED', error: 'Chỉ hỗ trợ GET hoặc POST.' });
+  if (req.method !== 'POST') {
+    res.setHeader('Allow', 'POST');
+    return res.status(405).json({ ok: false, code: 'METHOD_NOT_ALLOWED', error: 'Chỉ hỗ trợ POST.' });
   }
 
   const rl = checkRateLimit(getClientIp(req));
@@ -58,20 +77,15 @@ module.exports = async function handler(req, res) {
 
   try {
     const { resolveFacebookId } = await import('./_fb-extractor.mjs');
-    let link = '';
-    if (req.method === 'GET') {
-      link = String(req.query?.url || req.query?.link || '');
-    } else {
-      const body = typeof req.body === 'string'
-        ? (() => { try { return JSON.parse(req.body); } catch { return {}; } })()
-        : (req.body || {});
-      link = String(body.url || body.link || '');
-    }
+    const body = typeof req.body === 'string'
+      ? (() => { try { return JSON.parse(req.body); } catch { return {}; } })()
+      : (req.body || {});
+    const link = String(body.url || body.link || '');
 
     const result = await resolveFacebookId(link);
     const status = result.ok ? 200 : statusForError(result.code);
     return res.status(status).json(result);
-  } catch (err) {
-    return res.status(500).json({ ok: false, code: 'INTERNAL_ERROR', error: String(err?.message || err) });
+  } catch {
+    return res.status(500).json({ ok: false, code: 'INTERNAL_ERROR', error: 'Lỗi máy chủ, vui lòng thử lại.' });
   }
 };
