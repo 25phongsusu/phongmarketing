@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Giải thích rõ n8n là gì, ưu nhược điểm khi tự host trên VPS và bảng so sánh n8n, Make, Zapier giúp người làm Marketing và chủ SME chọn đúng công cụ.">
+  <meta name="keywords" content="n8n là gì, so sánh n8n và make, zapier là gì, công cụ tự động hóa">
+  <meta name="author" content="Phong Phạm">
+  <link rel="canonical" href="https://phongpham-marketing.online/blog/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Phong Phạm Marketing">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="n8n là gì? So sánh n8n, Make và Zapier cho người mới làm SME">
+  <meta property="og:description" content="Giải thích rõ n8n là gì, ưu nhược điểm khi tự host trên VPS và bảng so sánh n8n, Make, Zapier giúp người làm Marketing và chủ SME chọn đúng công cụ.">
+  <meta property="og:url" content="https://phongpham-marketing.online/blog/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="n8n là gì? So sánh n8n, Make và Zapier cho người mới làm SME">
+  <meta name="twitter:description" content="Giải thích rõ n8n là gì, ưu nhược điểm khi tự host trên VPS và bảng so sánh n8n, Make, Zapier giúp người làm Marketing và chủ SME chọn đúng công cụ.">
+  <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta name="theme-color" content="#F7F5EF">
+  <title>n8n là gì? So sánh n8n, Make và Zapier | Phong Phạm</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "n8n là gì? So sánh n8n, Make và Zapier cho người mới làm SME",
+        "description": "Giải thích rõ n8n là gì, ưu nhược điểm khi tự host trên VPS và bảng so sánh n8n, Make, Zapier giúp người làm Marketing và chủ SME chọn đúng công cụ.",
+        "datePublished": "2027-01-02",
+        "dateModified": "2027-01-02",
+        "inLanguage": "vi",
+        "image": "https://phongpham-marketing.online/portrait.png",
+        "mainEntityOfPage": "https://phongpham-marketing.online/blog/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html",
+        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" },
+        "publisher": { "@type": "Organization", "name": "Phong Phạm Marketing", "url": "https://phongpham-marketing.online/", "logo": { "@type": "ImageObject", "url": "https://phongpham-marketing.online/logo.png" } }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://phongpham-marketing.online/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "n8n là gì" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "n8n có miễn phí hoàn toàn không?", "acceptedAnswer": { "@type": "Answer", "text": "Bản mã nguồn mở tự cài trên máy tính cá nhân hoặc VPS riêng có thể dùng miễn phí phần mềm, bạn chỉ tốn tiền thuê VPS nhỏ khoảng 100.000đ đến 200.000đ mỗi tháng. Nếu không muốn tự quản lý server thì chọn gói n8n Cloud trả phí." } },
+          { "@type": "Question", "name": "Chưa từng dùng server thì nên học n8n hay Make trước?", "acceptedAnswer": { "@type": "Answer", "text": "Nên bắt đầu bằng Make hoặc Google Apps Script trước để hiểu tư duy nối dữ liệu. Khi quy trình đã chạy ổn và tốn nhiều lượt thực thi mỗi tháng thì hãy chuyển sang tự host n8n." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="blog.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới"><span class="status-pulse"></span><span>Sẵn sàng công việc</span></div>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+      <a class="nav-cta-btn" href="../#contact"><span>Liên hệ</span><span>&rarr;</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
+  <main class="article-shell">
+    <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / n8n là gì</div>
+    <span class="article-tag">Pillar 07 &bull; AI &amp; Tự động hóa</span>
+    <h1>n8n là gì? So sánh n8n, Make và Zapier cho người mới làm SME</h1>
+    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: <time datetime="2027-01-02">02/01/2027</time> &bull; Dành cho: Marketer, MarTech &amp; SME</div>
+    <figure class="article-cover">
+      <img src="images/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.svg" width="1200" height="630" alt="So sánh n8n, Make và Zapier cho doanh nghiệp SME" loading="eager">
+    </figure>
+    <aside class="tldr-box">
+      <div class="tldr-title">Tóm tắt nhanh</div>
+      <ul>
+        <li><strong>n8n</strong> là công cụ kéo thả giúp nối các ứng dụng (Google Sheets, Zalo/Telegram, CRM, OpenAI, Gmail...) thành quy trình tự động chạy nền.</li>
+        <li>Điểm khiến n8n nổi bật hơn Make và Zapier là có thể <strong>tự cài trên VPS riêng</strong> để tiết kiệm chi phí khi có hàng nghìn lượt chạy mỗi tháng và tùy biến sâu cho AI Agent.</li>
+        <li>Nếu mới tập và không muốn đụng đến máy chủ, hãy thử <strong>Make</strong> (gói miễn phí vừa đủ); khi chạy ổn và cần tối ưu chi phí dài hạn mới chuyển sang n8n.</li>
+      </ul>
+    </aside>
+    <nav class="toc-box" aria-label="Mục lục bài viết">
+      <div class="toc-title">Nội dung chính trong bài</div>
+      <ol>
+        <li><a href="#muc-1">1. Hiểu nhanh n8n là gì</a></li>
+        <li><a href="#muc-2">2. So sánh n8n, Make và Zapier trong thực tế SME</a></li>
+        <li><a href="#muc-3">3. Khi nào không nên vội tự host n8n?</a></li>
+        <li><a href="#muc-4">4. Ba quy trình Marketing dễ làm nhất để thử n8n</a></li>
+      </ol>
+    </nav>
+    <article class="prose">
+      <p>Nếu bạn từng thấy người khác vẽ một sơ đồ có các ô vuông nối dây với nhau: khách điền form là tự nhảy vào Google Sheets, AI tự tóm tắt nhu cầu rồi bắn tin vào nhóm Telegram cho Sales, phần lớn các sơ đồ đó được dựng bằng <strong>n8n</strong> hoặc Make. Vậy <strong>n8n là gì</strong> mà cộng đồng làm tự động hóa tại Việt Nam nhắc nhiều đến vậy?</p>
+      <h2 id="muc-1">1. Hiểu nhanh n8n là gì</h2>
+      <p>n8n (đọc là "n-eight-n") là nền tảng tự động hóa <a href="workflow-la-gi-cach-ve-va-tu-dong-quy-trinh-cho-team-nho.html">workflow</a> cho phép bạn nối hơn vài trăm ứng dụng thông qua <a href="api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html">API</a> hoặc webhook mà không phải viết cả hệ thống backend từ đầu. Khác với các công cụ đóng kín hoàn toàn, n8n cung cấp bản tự lưu trữ (self-hosted) để doanh nghiệp tự chủ dữ liệu khách hàng và không bị tính tiền đắt đỏ theo từng thao tác nhỏ lẻ.</p>
+      <h2 id="muc-2">2. So sánh n8n, Make và Zapier trong thực tế SME</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tiêu chí</th><th>Zapier</th><th>Make</th><th>n8n</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Độ dễ dùng</strong></td><td>Rất dễ, nhiều mẫu sẵn</td><td>Trực quan, dễ nhìn luồng nhánh</td><td>Cần hiểu sơ JSON &amp; webhook</td></tr>
+            <tr><td><strong>Chi phí khi chạy nhiều</strong></td><td>Tăng rất nhanh</td><td>Dễ chịu hơn Zapier</td><td>Rẻ nhất nếu tự host trên VPS nhỏ</td></tr>
+            <tr><td><strong>Hỗ trợ AI Agent</strong></td><td>Cơ bản</td><td>Khá tốt</td><td>Rất mạnh, ghép node AI trực tiếp</td></tr>
+            <tr><td><strong>Phù hợp nhất cho</strong></td><td>Người không kỹ thuật, ít lượt chạy</td><td>Team nhỏ muốn làm nhanh</td><td>Marketer rành kỹ thuật, SME cần tiết kiệm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 id="muc-3">3. Khi nào không nên vội tự host n8n?</h2>
+      <p>Nhiều bạn đọc xong bài hướng dẫn tự cài n8n liền thuê VPS ngay nhưng sau đó lại bỏ dở vì không biết cập nhật bảo mật, lỗi chứng chỉ HTTPS hay mất dữ liệu khi quên sao lưu. Nếu nhu cầu hiện tại chỉ là đẩy vài chục lead mỗi tuần từ Landing Page về Google Sheets, bạn hoàn toàn có thể dùng <strong>Google Apps Script</strong> miễn phí hoặc gói Free của Make. Chỉ tự host n8n khi bạn (hoặc đội kỹ thuật) sẵn sàng dành thời gian trông nom server và biết bảo mật API Key cẩn thận.</p>
+      <h2 id="muc-4">4. Ba quy trình Marketing dễ làm nhất để thử n8n</h2>
+      <p>Khi đã muốn bắt tay thực hành, hãy chọn bài toán nhỏ gọn thay vì cố tự động hóa cả công ty ngay tuần đầu: (1) nhận dữ liệu từ form quảng cáo, lọc trùng số điện thoại rồi ghi vào Google Sheets kèm thông báo Telegram; (2) sáng thứ Hai tự lấy số liệu tuần gửi nháp báo cáo về email; và (3) gắn một <a href="ai-agent-la-gi-khac-gi-chatgpt-thuong-cho-nguoi-moi.html">AI Agent nhỏ</a> đọc bình luận hoặc phản hồi khách để gom các câu hỏi lặp lại giúp đội Content lên ý tưởng mới. Cách này giúp bạn gắn chặt tự động hóa với công việc thật và ra kết quả nhìn thấy được ngay.</p>
+      <p class="source-note">Tham chiếu chuyên môn: So sánh kiến trúc và mô hình tính phí công khai của n8n, Make và Zapier kết hợp kinh nghiệm triển khai tự động hóa cho SME.</p>
+      <section class="faq-section">
+        <h2>Câu hỏi thường gặp</h2>
+        <h3>n8n có miễn phí hoàn toàn không?</h3>
+        <p>Bản mã nguồn mở tự cài trên máy tính cá nhân hoặc VPS riêng có thể dùng miễn phí phần mềm, bạn chỉ tốn tiền thuê VPS nhỏ khoảng 100.000đ đến 200.000đ mỗi tháng. Nếu không muốn tự quản lý server thì chọn gói n8n Cloud trả phí.</p>
+        <h3>Chưa từng dùng server thì nên học n8n hay Make trước?</h3>
+        <p>Nên bắt đầu bằng Make hoặc Google Apps Script trước để hiểu tư duy nối dữ liệu. Khi quy trình đã chạy ổn và tốn nhiều lượt thực thi mỗi tháng thì hãy chuyển sang tự host n8n.</p>
+      </section>
+      <section class="related-posts">
+        <h2>Bài viết liên quan cùng chủ đề</h2>
+        <ul>
+          <li><a href="workflow-la-gi-cach-ve-va-tu-dong-quy-trinh-cho-team-nho.html">Workflow là gì? Cách vẽ và tự động 3 quy trình cho team nhỏ</a></li>
+          <li><a href="api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html">API là gì? Giải thích bằng quán ăn cho Marketer &amp; chủ shop</a></li>
+          <li><a href="ai-agent-la-gi-khac-gi-chatgpt-thuong-cho-nguoi-moi.html">AI Agent là gì? Khác gì ChatGPT thường?</a></li>
+          <li><a href="marketing-automation-la-gi-sme-nen-tu-dong-hoa-khau-nao-truoc.html">Marketing Automation là gì? Công cụ cho SME</a></li>
+        </ul>
+      </section>
+    </article>
+    <aside class="author-box" aria-label="Thông tin tác giả">
+      <img src="../portrait.png" width="56" height="56" alt="Ảnh chân dung Phong Phạm" loading="lazy">
+      <div>
+        <div class="author-name">Phong Phạm &bull; Digital, Performance Marketing &amp; MarTech</div>
+        <p>Hơn 3 năm thực chiến lập kế hoạch, định hướng nội dung và quản lý hơn 2,5 tỷ VNĐ ngân sách quảng cáo đa kênh tại TP. Hồ Chí Minh. Xem <a href="../">hồ sơ năng lực</a> hoặc <a href="../privacy.html">quy chuẩn biên tập</a>.</p>
+      </div>
+    </aside>
+    <section class="article-cta">
+      <div><h3>Cần gợi ý công cụ tự động hóa đúng quy mô team?</h3><p>Tham khảo Portfolio và bộ công cụ MarTech miễn phí chạy trực tiếp trên web.</p></div>
+      <a class="cta-btn" href="../tools.html">Mở MarTech Tools &rarr;</a>
+    </section>
+  </main>
+  <script>(function(){var b=document.querySelector('.menu-button'),m=document.getElementById('mobile-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false');});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('is-open');b.setAttribute('aria-expanded','false');});});})();</script>
+</body>
+</html>

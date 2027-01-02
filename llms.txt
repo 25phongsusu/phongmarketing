@@ -24,6 +24,11 @@
 - Kết quả nổi bật khác: Thử nghiệm ma trận 12 kịch bản video ngắn giúp doanh thu tháng tăng 150% (Dịch vụ Ô tô); Tái cấu trúc thông điệp 4C đạt ROAS 3.5x và giảm tỷ lệ chi phí/doanh thu từ 32% xuống 22% (Thời trang bán lẻ); Chuẩn hóa lọc form và bàn giao Sales giảm 35% chi phí mỗi lịch hẹn (Thẩm mỹ & Spa).
 
 ## Blog & Chia sẻ kiến thức (Kênh chính)
+- [CRM là gì? Chọn Excel, Google Sheets hay phần mềm CRM cho SME?](https://phongpham-marketing.online/blog/crm-la-gi-excel-google-sheets-hay-crm-cho-sme.html)
+- [API là gì? Giải thích bằng quán ăn cho Marketer & chủ shop](https://phongpham-marketing.online/blog/api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html)
+- [AI Agent là gì? Khác gì ChatGPT thường & nên giao việc nào trước?](https://phongpham-marketing.online/blog/ai-agent-la-gi-khac-gi-chatgpt-thuong-cho-nguoi-moi.html)
+- [n8n là gì? So sánh n8n, Make và Zapier cho người mới làm SME](https://phongpham-marketing.online/blog/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html)
+- [Workflow là gì? Cách vẽ và tự động 3 quy trình cho team nhỏ](https://phongpham-marketing.online/blog/workflow-la-gi-cach-ve-va-tu-dong-quy-trinh-cho-team-nho.html)
 - [Bí ý tưởng viết bài quảng cáo vì chỉ xoay quanh câu chuyện &quot;hàng tốt, giá rẻ&quot;](https://phongpham-marketing.online/blog/can-y-tuong-content-vi-chi-biet-khen-san-pham-tot.html)
 - [Trang đích có hàng nghìn lượt xem nhưng tỷ lệ điền form dưới 1%: Sửa từ đâu?](https://phongpham-marketing.online/blog/landing-page-nhieu-luot-vao-nhung-khong-ai-dien-form.html)
 - [Marketing Executive là gì? Công việc thực tế, kỹ năng & lộ trình từ Intern](https://phongpham-marketing.online/blog/marketing-executive-la-gi-cong-viec-ky-nang-lo-trinh.html)

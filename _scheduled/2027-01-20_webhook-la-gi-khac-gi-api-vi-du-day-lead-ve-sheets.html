@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="publish-date" content="2027-01-20">
+  <meta name="blog-title" content="Webhook là gì? Khác gì API và ví dụ đẩy Lead tức thì về Google Sheets">
+  <meta name="blog-pillar" content="ai-co-ban">
+  <meta name="blog-pillar-label" content="AI &amp; Tự động hóa">
+  <meta name="blog-audience" content="Cho Marketer &amp; MarTech">
+  <meta name="blog-excerpt" content="Phân biệt dễ hiểu webhook và API qua ví dụ chuông cửa, kèm cách dùng webhook nhận thông tin khách từ LadiPage đổ thẳng về Google Sheets.">
+  <meta name="description" content="Giải thích webhook là gì, khác gì API bằng ví dụ đời thường và cách ứng dụng webhook đẩy Lead quảng cáo về Google Sheets, Telegram trong 1 giây.">
+  <meta name="keywords" content="webhook là gì, webhook khác gì api, đẩy lead bằng webhook, tự động hóa marketing">
+  <meta name="author" content="Phong Phạm">
+  <link rel="canonical" href="https://phongpham-marketing.online/blog/webhook-la-gi-khac-gi-api-vi-du-day-lead-ve-sheets.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Phong Phạm Marketing">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Webhook là gì? Khác gì API và ví dụ đẩy Lead tức thì về Google Sheets">
+  <meta property="og:description" content="Giải thích webhook là gì, khác gì API bằng ví dụ đời thường và cách ứng dụng webhook đẩy Lead quảng cáo về Google Sheets, Telegram trong 1 giây.">
+  <meta property="og:url" content="https://phongpham-marketing.online/blog/webhook-la-gi-khac-gi-api-vi-du-day-lead-ve-sheets.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Webhook là gì? Khác gì API và ví dụ đẩy Lead tức thì về Google Sheets">
+  <meta name="twitter:description" content="Giải thích webhook là gì, khác gì API bằng ví dụ đời thường và cách ứng dụng webhook đẩy Lead quảng cáo về Google Sheets, Telegram trong 1 giây.">
+  <meta name="twitter:image" content="https://phongpham-marketing.online/portrait.png">
+  <meta name="theme-color" content="#F7F5EF">
+  <title>Webhook là gì? Khác gì API | Phong Phạm</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": "Webhook là gì? Khác gì API và ví dụ đẩy Lead tức thì về Google Sheets",
+        "description": "Giải thích webhook là gì, khác gì API bằng ví dụ đời thường và cách ứng dụng webhook đẩy Lead quảng cáo về Google Sheets, Telegram trong 1 giây.",
+        "datePublished": "2027-01-20",
+        "dateModified": "2027-01-20",
+        "inLanguage": "vi",
+        "image": "https://phongpham-marketing.online/portrait.png",
+        "mainEntityOfPage": "https://phongpham-marketing.online/blog/webhook-la-gi-khac-gi-api-vi-du-day-lead-ve-sheets.html",
+        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" },
+        "publisher": { "@type": "Organization", "name": "Phong Phạm Marketing", "url": "https://phongpham-marketing.online/", "logo": { "@type": "ImageObject", "url": "https://phongpham-marketing.online/logo.png" } }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://phongpham-marketing.online/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Webhook là gì" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Dùng webhook có tốn phí không?", "acceptedAnswer": { "@type": "Answer", "text": "Bản thân cơ chế webhook không tốn phí. Nhiều nền tảng như LadiPage, Shopify, Google Apps Script hoặc n8n tự host đều hỗ trợ tạo đường link webhook miễn phí." } },
+          { "@type": "Question", "name": "Đường link webhook bị lộ thì có sao không?", "acceptedAnswer": { "@type": "Answer", "text": "Có thể bị người lạ gửi dữ liệu rác vào bảng tính hoặc nhóm chat của bạn. Nên giữ riêng URL webhook và bật mã xác thực bí mật (secret header) nếu nền tảng hỗ trợ." } }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="blog.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="../" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge" title="Đang sẵn sàng nhận dự án hoặc cơ hội việc làm mới"><span class="status-pulse"></span><span>Sẵn sàng công việc</span></div>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="../#hr-summary">Tóm tắt</a>
+        <a href="../#capabilities">Kỹ năng</a>
+        <a href="../#case-studies">Case Study</a>
+        <a href="../#real-data">Số liệu thật</a>
+        <a href="./" class="active">Blog</a>
+        <a href="../tools.html">MarTech Tools</a>
+        <a href="../#certifications">Chứng chỉ</a>
+      </nav>
+      <a class="nav-cta-btn" href="../#contact"><span>Liên hệ</span><span>&rarr;</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="../#hr-summary">Tóm tắt nhanh</a>
+    <a href="../#capabilities">Kỹ năng Marketing</a>
+    <a href="../#case-studies">Case Study</a>
+    <a href="../#real-data">Số liệu thật</a>
+    <a href="./" class="active">Blog</a>
+    <a href="../tools.html">MarTech Tools</a>
+    <a href="../#certifications">Chứng chỉ</a>
+    <a href="../#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
+  <main class="article-shell">
+    <div class="breadcrumb"><a href="../">Portfolio</a> / <a href="./">Blog</a> / Webhook là gì</div>
+    <span class="article-tag">Pillar 07 &bull; AI &amp; Tự động hóa</span>
+    <h1>Webhook là gì? Khác gì API và ví dụ đẩy Lead tức thì về Google Sheets</h1>
+    <div class="article-meta">Tác giả: Phong Phạm &bull; Ngày đăng: <time datetime="2027-01-20">20/01/2027</time> &bull; Dành cho: Marketer &amp; MarTech</div>
+    <figure class="article-cover">
+      <img src="images/webhook-la-gi-khac-gi-api-vi-du-day-lead-ve-sheets.svg" width="1200" height="630" alt="Webhook là gì? So sánh API và Webhook" loading="eager">
+    </figure>
+    <aside class="tldr-box">
+      <div class="tldr-title">Tóm tắt nhanh</div>
+      <ul>
+        <li><strong>Webhook</strong> là một đường link nhận tin tự động: cứ có sự kiện mới (khách gửi form, chuyển khoản thành công) là hệ thống gốc tự bắn dữ liệu tới ngay trong 1 giây.</li>
+        <li>Khác với kiểu gọi <a href="api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html">API</a> định kỳ (cứ 5 phút phải chạy ra kiểm tra hòm thư một lần), Webhook hoạt động giống <strong>chuông cửa</strong>: có người bấm thì mới reo.</li>
+        <li>Đây là cách gọn và tiết kiệm nhất để rút ngắn thời gian Sales gọi lại khách mới từ vài tiếng xuống dưới 1 phút.</li>
+      </ul>
+    </aside>
+    <nav class="toc-box" aria-label="Mục lục bài viết">
+      <div class="toc-title">Nội dung chính trong bài</div>
+      <ol>
+        <li><a href="#muc-1">1. Hiểu nhanh Webhook khác gì API</a></li>
+        <li><a href="#muc-2">2. Ví dụ thực tế: Đẩy Lead từ Landing Page về Google Sheets</a></li>
+        <li><a href="#muc-3">3. Ba tình huống SME nên ưu tiên dùng Webhook</a></li>
+        <li><a href="#muc-4">4. Hai lưu ý an toàn khi dán link Webhook</a></li>
+      </ol>
+    </nav>
+    <article class="prose">
+      <p>Khi mở cài đặt của LadiPage, WordPress, Make hay <a href="n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html">n8n</a>, bạn rất hay gặp một ô ghi <em>"Webhook URL"</em>. Thực tế bạn không cần làm lập trình viên vẫn hiểu và dùng ngon lành khái niệm <strong>webhook là gì</strong> chỉ bằng hình ảnh chiếc chuông cửa.</p>
+      <h2 id="muc-1">1. Hiểu nhanh Webhook khác gì API</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Tiêu chí</th><th>Gọi API định kỳ (Polling)</th><th>Webhook (Event-driven)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Cách hoạt động</strong></td><td>Bên nhận cứ 5–15 phút lại hỏi "có dữ liệu mới chưa?"</td><td>Bên gửi tự bắn dữ liệu ngay khi có sự kiện</td></tr>
+            <tr><td><strong>Độ trễ</strong></td><td>Chậm theo chu kỳ quét</td><td>Gần như tức thì (1 đến 3 giây)</td></tr>
+            <tr><td><strong>Tốn lượt chạy</strong></td><td>Tốn nhiều lượt dù không có khách mới</td><td>Chỉ chạy khi thực sự có khách hoặc đơn hàng</td></tr>
+            <tr><td><strong>Ví dụ dễ nhớ</strong></td><td>Liên tục ra mở cửa ngóng shipper</td><td>Ngồi trong nhà đợi shipper bấm chuông</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 id="muc-2">2. Ví dụ thực tế: Đẩy Lead từ Landing Page về Google Sheets</h2>
+      <p>Giả sử bạn tạo một trang đích quảng cáo bằng LadiPage. Bạn lấy đường link Webhook từ Google Apps Script, Make hoặc n8n rồi dán vào phần cấu hình Form. Ngay giây phút khách bấm nút "Gửi thông tin", LadiPage đóng gói họ tên, số điện thoại và các tham số UTM thành một gói dữ liệu nhỏ rồi bắn thẳng vào link Webhook đó. Chưa tới 2 giây sau, dòng mới đã hiện sẵn trong Google Sheets và chuông Telegram báo cho nhân viên Sales.</p>
+      <h2 id="muc-3">3. Ba tình huống SME nên ưu tiên dùng Webhook</h2>
+      <ul>
+        <li><strong>Khách gửi form tư vấn:</strong> Đổ tức thì sang bảng tính hoặc <a href="crm-la-gi-excel-google-sheets-hay-crm-cho-sme.html">CRM</a> để gọi lại ngay lúc khách còn nhớ quảng cáo.</li>
+        <li><strong>Xác nhận chuyển khoản tự động:</strong> Nhận thông báo tiền vào từ ngân hàng/cổng thanh toán để cập nhật trạng thái đơn hàng thành "Đã thanh toán".</li>
+        <li><strong>Theo dõi đơn hàng sàn / web:</strong> Gửi tin nhắn xác nhận tự động qua <a href="zalo-oa-la-gi-cach-sme-cham-soc-khach-tu-dong.html">Zalo OA</a> ngay khi tạo vận đơn mới.</li>
+      </ul>
+      <h2 id="muc-4">4. Hai lưu ý an toàn khi dán link Webhook</h2>
+      <p>Vì link Webhook thường không yêu cầu đăng nhập tài khoản Google như bình thường, hãy giữ kín URL đó trong cài đặt công cụ, tránh đăng công khai lên diễn đàn hay video hướng dẫn chưa che mờ. Đồng thời nhớ kiểm tra thử 1 form mẫu sau mỗi lần đổi tên cột trên Google Sheets để không bị lệch dữ liệu.</p>
+      <p><strong>Checklist kiểm thử 3 bước trước khi bật quảng cáo:</strong> Thứ nhất, tự điền thử một form bằng số điện thoại kiểm tra có kèm tham số UTM để xem toàn bộ cột dữ liệu có rơi đúng ô trên bảng tính không. Thứ hai, thử gửi 2 lần liên tiếp cùng một số điện thoại để chắc chắn luồng lọc trùng không tạo 2 dòng khiến Sales gọi đè nhau. Thứ ba, mở lịch sử thực thi (Execution Log) trên Make hoặc n8n sau 24 giờ đầu chạy thật để đảm bảo mã trả về đều báo thành công (<code>HTTP 200</code>), không có dữ liệu nào bị nghẽn hoặc rơi mất vì sai định dạng ngày giờ hay dấu tiếng Việt.</p>
+      <p class="source-note">Tham chiếu chuyên môn: Kiến trúc event webhook tiêu chuẩn và kinh nghiệm triển khai luồng nhận Lead tức thì cho chiến dịch chuyển đổi SME.</p>
+      <section class="faq-section">
+        <h2>Câu hỏi thường gặp</h2>
+        <h3>Dùng webhook có tốn phí không?</h3>
+        <p>Bản thân cơ chế webhook không tốn phí. Nhiều nền tảng như LadiPage, Shopify, Google Apps Script hoặc n8n tự host đều hỗ trợ tạo đường link webhook miễn phí.</p>
+        <h3>Đường link webhook bị lộ thì có sao không?</h3>
+        <p>Có thể bị người lạ gửi dữ liệu rác vào bảng tính hoặc nhóm chat của bạn. Nên giữ riêng URL webhook và bật mã xác thực bí mật (secret header) nếu nền tảng hỗ trợ.</p>
+      </section>
+      <section class="related-posts">
+        <h2>Bài viết liên quan cùng chủ đề</h2>
+        <ul>
+          <li><a href="api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html">API là gì? Giải thích bằng quán ăn cho Marketer &amp; chủ shop</a></li>
+          <li><a href="n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html">n8n là gì? So sánh n8n, Make và Zapier</a></li>
+          <li><a href="tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html">Tự động đẩy Lead từ quảng cáo về Google Sheets trong 5 phút</a></li>
+        </ul>
+      </section>
+    </article>
+    <aside class="author-box" aria-label="Thông tin tác giả">
+      <img src="../portrait.png" width="56" height="56" alt="Ảnh chân dung Phong Phạm" loading="lazy">
+      <div>
+        <div class="author-name">Phong Phạm &bull; Digital, Performance Marketing &amp; MarTech</div>
+        <p>Hơn 3 năm thực chiến lập kế hoạch, định hướng nội dung và quản lý hơn 2,5 tỷ VNĐ ngân sách quảng cáo đa kênh tại TP. Hồ Chí Minh. Xem <a href="../">hồ sơ năng lực</a> hoặc <a href="../privacy.html">quy chuẩn biên tập</a>.</p>
+      </div>
+    </aside>
+    <section class="article-cta">
+      <div><h3>Xem bộ tiện ích MarTech miễn phí</h3><p>Trình tạo Link UTM tiếng Việt và máy tính ROAS hòa vốn ngay trên web.</p></div>
+      <a class="cta-btn" href="../tools.html">Mở MarTech Tools &rarr;</a>
+    </section>
+  </main>
+  <script>(function(){var b=document.querySelector('.menu-button'),m=document.getElementById('mobile-menu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('is-open');b.setAttribute('aria-expanded',o?'true':'false');});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('is-open');b.setAttribute('aria-expanded','false');});});})();</script>
+</body>
+</html>
