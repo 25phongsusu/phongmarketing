@@ -32,7 +32,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="blog/blog.css">
   <style>
     .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
@@ -50,7 +50,7 @@
       margin-bottom: 14px;
     }
     .hub-icon svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-    .hub-tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--color-primary-soft); font: 600 0.72rem/1.2 var(--display); color: var(--color-text-on-tint); margin-bottom: 14px; white-space: nowrap; }
+    .hub-tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--color-primary-soft); font: 600 0.75rem/1.2 var(--display); color: var(--color-text-on-tint); margin-bottom: 14px; white-space: nowrap; }
     .hub-card h2 { margin: 0 0 10px; font: 800 1.25rem/1.28 var(--display); letter-spacing: -0.02em; }
     .hub-card p { margin: 0 0 16px; color: var(--muted); font-size: 0.94rem; line-height: 1.6; }
     .hub-points { margin: 0 0 22px; padding-left: 18px; color: var(--ink); font-size: 0.88rem; line-height: 1.65; }
@@ -75,7 +75,7 @@
     .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
     .related-link-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-card); text-decoration: none; transition: border-color .2s; }
     .related-link-card:hover { border-color: var(--accent); }
-    .related-link-card span { display: block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
+    .related-link-card span { display: block; font: 700 0.75rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
     .related-link-card strong { display: block; font: 700 0.92rem/1.35 var(--display); color: var(--ink); }
     .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
   </style>
@@ -293,12 +293,21 @@
 
   <footer>
     <div class="shell footer-inner">
-      <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
-      <a href="tao-link-utm-tieng-viet.html">Tạo Link UTM</a>
-      <a href="tinh-roas-hoa-von-cpa.html">Tính ROAS &amp; Phễu ngược</a>
-      <a href="lay-id-facebook-uid.html">Lấy ID Facebook</a>
-      <a href="blog/">Blog kiến thức</a>
-      <a href="privacy.html">Chính sách bảo mật &amp; Biên tập</a>
+      <nav class="footer-links" aria-label="Liên hệ và liên kết nhanh">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=phongpdt.work@gmail.com&su=Trao%20đổi%20về%20cơ%20hội%20hợp%20tác%20Marketing" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>phongpdt.work@gmail.com</a>
+        <a href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Zalo: 0705.157.813</a>
+        <a href="tel:0813467885"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>0813.467.885</a>
+        <a href="blog/">Blog chia sẻ kiến thức</a>
+        <a href="tools.html">MarTech Tools</a>
+        <a href="dich-vu.html">Làm web</a>
+        <a href="tu-dong-hoa-quy-trinh-ai.html">AI Automation</a>
+        <a href="https://www.linkedin.com/in/phong-pham-marketing/" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+        <a href="https://www.facebook.com/phongphammarketing/" target="_blank" rel="noopener noreferrer">Facebook &nearr;</a>
+      </nav>
+      <div class="footer-meta">
+        <span>Phong Phạm &bull; Nhân sự Digital &amp; Performance Marketing &bull; TP. Hồ Chí Minh</span>
+        <a href="privacy.html">Chính sách bảo mật &amp; Biên tập</a>
+      </div>
     </div>
   </footer>
 

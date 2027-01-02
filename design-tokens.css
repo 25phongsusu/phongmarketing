@@ -144,3 +144,63 @@ h1, .hero h1, .blog-hero h1, .section-head h2, .section-heading h2, .punchline {
   outline: 2px solid var(--color-focus-ring);
   outline-offset: 2px;
 }
+
+/* Global reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Shared 2-row dark footer (Terracotta Luxury) */
+footer {
+  border-top: 1px solid rgba(237, 229, 219, 0.12);
+  padding-block: 36px 32px;
+  background: var(--color-bg-dark);
+  color: var(--color-bg-section);
+  font: 500 0.84rem/1.5 var(--font-ui);
+}
+.footer-inner {
+  display: flex; flex-direction: column; align-items: stretch; gap: 20px;
+  font: 500 0.84rem/1.5 var(--font-ui); color: var(--color-bg-section);
+}
+.footer-links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px;
+  font-family: var(--font-mono); font-size: 0.78rem;
+}
+.footer-links a {
+  color: var(--color-primary-muted); text-decoration: none;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding-block: 4px; transition: color .15s ease;
+}
+.footer-links a:hover {
+  color: var(--color-text-inverse);
+  text-decoration: underline; text-underline-offset: 4px;
+}
+.footer-links svg { width: 14px; height: 14px; flex-shrink: 0; opacity: 0.9; }
+.footer-meta {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px 24px; flex-wrap: wrap; padding-top: 18px;
+  border-top: 1px solid rgba(237, 229, 219, 0.14);
+  color: var(--color-bg-section); opacity: 0.9; font-size: 0.82rem;
+}
+.footer-meta a {
+  color: var(--color-primary-muted); text-decoration: none;
+  padding-block: 4px; transition: color .15s ease;
+}
+.footer-meta a:hover {
+  color: var(--color-text-inverse);
+  text-decoration: underline; text-underline-offset: 4px;
+}
+
+/* Mobile touch-target floor (44px) */
+@media (max-width: 1024px) {
+  .menu-button { min-height: 44px; padding: 10px 18px !important; display: inline-flex; align-items: center; justify-content: center; }
+}
+@media (max-width: 640px) {
+  .footer-links { gap: 4px 18px; }
+  .footer-links a, .footer-meta a { min-height: 40px; }
+}
