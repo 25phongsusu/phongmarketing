@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dịch vụ tự động hóa workflow, thiết kế AI Workflow và AI Automation theo nhu cầu cho doanh nghiệp SME tại TP.HCM. Giảm việc nhập tay, nối mượt dữ liệu và báo cáo tự động. Giá: Liên hệ Zalo.">
+  <meta name="keywords" content="tự động hóa workflow, ai workflow, ai automation doanh nghiệp, tự động hóa quy trình sme, n8n make automation hcm, phong phạm marketing">
+  <meta name="author" content="Phong Phạm">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://phongpham-marketing.online/tu-dong-hoa-quy-trinh-ai.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Phong Phạm Marketing">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tự Động Hóa Workflow, AI Workflow &amp; AI Automation | Phong Phạm">
+  <meta property="og:description" content="Xây dựng luồng tự động hóa quy trình và ứng dụng AI thực tế theo đúng bài toán vận hành của doanh nghiệp SME. Giá: Liên hệ trực tiếp qua Zalo.">
+  <meta property="og:url" content="https://phongpham-marketing.online/tu-dong-hoa-quy-trinh-ai.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/blog/images/workflow-la-gi-cach-ve-va-tu-dong-quy-trinh-cho-team-nho.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="theme-color" content="#FCFAF7">
+  <title>Tự Động Hóa Workflow, AI Workflow &amp; AI Automation | Phong Phạm</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog/blog.css">
+  <style>
+    .svc-shell { max-width: 1040px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
+    .svc-lead { color: var(--muted); max-width: 68ch; font-size: 1rem; line-height: 1.68; margin: 0 0 24px; }
+    .svc-section { padding: 38px 0 42px; border-top: 1px solid var(--line); scroll-margin-top: 88px; }
+    .svc-section h2 { font-family: var(--font-display); font-size: clamp(1.45rem, 2.6vw, 2rem); margin: 0 0 12px; color: var(--ink); font-variant-numeric: lining-nums; }
+    .svc-fig { margin: 22px 0 26px; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line); background: var(--color-bg-surface); box-shadow: var(--shadow-sm); }
+    .svc-fig img { width: 100%; height: auto; aspect-ratio: 1200 / 630; display: block; object-fit: contain; }
+    .svc-fig figcaption { padding: 10px 16px; border-top: 1px solid var(--line); font: 500 0.82rem/1.45 var(--display); color: var(--muted); background: var(--paper); }
+    .pkg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 20px 0 12px; }
+    .pkg-card { display: flex; flex-direction: column; justify-content: space-between; padding: 26px 24px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--color-bg-surface); box-shadow: var(--shadow-sm); }
+    .pkg-card.featured { border: 2px solid var(--color-primary); background: var(--color-primary-subtle); }
+    .pkg-name { font: 700 1.08rem/1.3 var(--display); color: var(--ink); margin: 0 0 6px; }
+    .pkg-price { font: 700 1.38rem/1.2 var(--font-display); color: var(--color-primary); margin: 0 0 12px; }
+    .pkg-card ul { margin: 0 0 20px; padding-left: 18px; display: grid; gap: 7px; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+    .pkg-btn { display: inline-flex; justify-content: center; align-items: center; width: 100%; padding: 11px 16px; border-radius: 10px; font: 600 0.86rem/1 var(--display); text-decoration: none; background: var(--color-primary-soft); color: var(--color-text-on-tint); border: 1px solid var(--color-primary-muted); transition: all .2s ease; }
+    .pkg-card.featured .pkg-btn { background: var(--color-primary); color: var(--color-text-inverse); border-color: var(--color-primary); }
+    .pkg-btn:hover { background: var(--color-primary-hover); color: var(--color-text-inverse); border-color: var(--color-primary-hover); }
+    .geo-table-wrap { overflow-x: auto; margin: 18px 0 12px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--color-bg-surface); }
+    .geo-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; text-align: left; }
+    .geo-table th, .geo-table td { padding: 13px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .geo-table th { background: var(--paper-deep); font: 700 0.78rem/1.3 var(--display); color: var(--ink); }
+    .geo-table tr:last-child td { border-bottom: none; }
+    .faq-list { display: grid; gap: 12px; margin-top: 16px; }
+    .faq-item { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--color-bg-surface); }
+    .faq-item h3 { margin: 0 0 8px; font: 700 1rem/1.35 var(--display); }
+    .faq-item p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.62; }
+    .svc-cta { margin-top: 32px; padding: 30px; border-radius: var(--radius-lg); background: var(--color-bg-section); border: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .svc-cta h2 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.45rem; color: var(--ink); }
+    .svc-cta p { margin: 0; color: var(--color-text-primary); font-size: 0.95rem; max-width: 56ch; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Dịch vụ tự động hóa workflow, AI Workflow & AI Automation",
+        "serviceType": "AI Automation & Workflow Engineering",
+        "provider": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm" },
+        "areaServed": { "@type": "City", "name": "Ho Chi Minh City" },
+        "description": "Thiết kế và triển khai tự động hóa workflow, AI workflow và AI automation theo nhu cầu thực tế cho doanh nghiệp SME: xử lý Lead, báo cáo tự động, phân loại khách hàng và AI Agent nội bộ."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "Dịch vụ", "item": "https://phongpham-marketing.online/dich-vu.html" },
+          { "@type": "ListItem", "position": 3, "name": "Tự động hoá quy trình & AI", "item": "https://phongpham-marketing.online/tu-dong-hoa-quy-trinh-ai.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Workflow automation khác gì AI Workflow và AI Automation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Workflow automation chạy theo luật cố định như cứ có form mới thì đẩy về Google Sheets và nhắn Zalo. AI Workflow kết hợp thêm bước AI để đọc hiểu, tóm tắt, phân loại hoặc soạn nháp nội dung. AI Automation mở rộng thành hệ thống phối hợp nhiều công cụ với bước kiểm soát do người duyệt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Doanh nghiệp nhỏ chưa rành kỹ thuật có tự vận hành được sau khi bàn giao không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Mọi luồng đều được vẽ sơ đồ rõ ràng, ghi chú từng bước và hướng dẫn cách theo dõi khi có sự cố để nhân sự nội bộ dễ sử dụng hàng ngày."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Chi phí triển khai AI Automation được tính như thế nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chi phí phụ thuộc vào số lượng công cụ cần kết nối và độ phức tạp của từng luồng xử lý. Bạn chỉ cần nhắn Zalo mô tả công việc đang làm tay mỗi ngày để nhận phương án gọn nhất và báo giá cụ thể."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="./" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="./">Trang chủ</a>
+        <a href="tools.html">Công cụ</a>
+        <div class="nav-dropdown">
+          <a href="dich-vu.html" class="active nav-dropdown-trigger">Dịch vụ</a>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="dich-vu.html" role="menuitem">Làm web</a>
+            <a href="tu-dong-hoa-quy-trinh-ai.html" role="menuitem">Tự động hoá quy trình &amp; AI</a>
+          </div>
+        </div>
+        <a href="blog/">Blog</a>
+      </nav>
+      <a class="nav-cta-btn" href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer">
+        <span>Nhắn Zalo</span>
+        <span>&rarr;</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="./">Trang chủ</a>
+    <a href="tools.html">Công cụ</a>
+    <a href="dich-vu.html" class="active">Dịch vụ</a>
+    <a href="dich-vu.html" class="mobile-sublink">&mdash; Làm web</a>
+    <a href="tu-dong-hoa-quy-trinh-ai.html" class="mobile-sublink">&mdash; Tự động hoá quy trình &amp; AI</a>
+    <a href="blog/">Blog</a>
+    <a href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">Nhắn Zalo &rarr;</a>
+  </nav>
+
+  <main class="svc-shell">
+    <div class="breadcrumb"><a href="./">Trang chủ</a> / <a href="dich-vu.html">Dịch vụ</a> / Tự động hoá quy trình &amp; AI</div>
+    <p class="eyebrow">Workflow Automation &bull; AI Workflow &bull; AI Automation</p>
+    <h1 style="font-size: clamp(2rem, 3.8vw, 2.85rem); line-height: 1.14; margin: 0 0 14px; color: var(--ink);">Tự động hoá workflow &amp; AI theo đúng bài toán doanh nghiệp.</h1>
+    <p class="svc-lead"><strong>Dịch vụ AI Automation &amp; Workflow</strong> giúp đội ngũ giảm tối đa thao tác sao chép, phân loại khách hàng và làm báo cáo bằng tay. Mọi quy trình đều được vẽ sơ đồ rõ ràng trước khi triển khai để chạy ổn định, dễ kiểm soát và không mua nhầm phần mềm đắt đỏ.</p>
+
+    <figure class="svc-fig">
+      <img src="blog/images/svc-ai-workflow.svg" width="1200" height="630" alt="Sơ đồ kiến trúc một luồng AI Workflow thực tế gồm Trigger, AI xử lý, lưu trữ và hành động tức thì" loading="eager">
+      <figcaption>Một luồng AI Workflow chuẩn luôn tách bạch rõ 4 chặng: kích hoạt, AI xử lý có điều kiện, lưu trữ tập trung và báo người phụ trách.</figcaption>
+    </figure>
+
+    <section class="svc-section" id="lo-trinh-3-cap">
+      <h2>Lộ trình 3 cấp độ để doanh nghiệp SME triển khai hiệu quả</h2>
+      <figure class="svc-fig">
+        <img src="blog/images/svc-automation-roadmap.svg" width="1200" height="630" alt="Lộ trình 3 cấp độ tự động hóa SME từ nối luồng dữ liệu đến AI Workflow và AI Agent" loading="lazy">
+        <figcaption>Làm chắc Cấp 1 giúp tiết kiệm ngay nhiều giờ mỗi tuần trước khi mở rộng lên AI Workflow và AI Agent.</figcaption>
+      </figure>
+    </section>
+
+    <section class="svc-section" id="ung-dung-thuc-te">
+      <h2>Các bài toán AI Workflow &amp; Automation hay triển khai nhất</h2>
+      <div class="geo-table-wrap">
+        <table class="geo-table">
+          <thead>
+            <tr>
+              <th>Hạng mục</th>
+              <th>Luồng xử lý tự động</th>
+              <th>Lợi ích thực tế</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Thu &amp; phân loại Lead bằng AI</td>
+              <td>Nhận khách từ Form / Landing Page → AI tóm tắt nhu cầu &amp; gắn mức ưu tiên → lưu Sheets/CRM → báo nhóm Sales</td>
+              <td>Gọi lại trong vài phút, không bỏ sót khách nóng</td>
+            </tr>
+            <tr>
+              <td>Báo cáo Marketing &amp; vận hành</td>
+              <td>Tự gom số liệu chi phí, số đơn và tỷ lệ chốt theo lịch → AI rút ra 3 điểm bất thường gửi mỗi sáng</td>
+              <td>Chủ doanh nghiệp nắm số nhanh, bớt cộng tay cuối tuần</td>
+            </tr>
+            <tr>
+              <td>Hỗ trợ chăm sóc &amp; nhắc lịch</td>
+              <td>Gửi xác nhận tự động khi khách để lại thông tin, nhắc lịch hẹn và danh sách khách cũ cần chăm lại</td>
+              <td>Giữ nhịp phục vụ đồng đều, giảm phụ thuộc trí nhớ</td>
+            </tr>
+            <tr>
+              <td>AI Workflow nội dung &amp; tài liệu</td>
+              <td>Chuyển ghi chú cuộc họp, tài liệu sản phẩm hoặc câu hỏi khách hàng thành bản nháp đúng giọng thương hiệu</td>
+              <td>Rút ngắn thời gian soạn thảo nhưng vẫn có người duyệt cuối</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="svc-section" id="cac-goi-automation">
+      <h2>3 hướng triển khai theo nhu cầu</h2>
+      <div class="pkg-grid">
+        <article class="pkg-card">
+          <div>
+            <p class="pkg-name">Workflow cơ bản (1 luồng)</p>
+            <p class="pkg-price">Giá: Liên hệ</p>
+            <ul>
+              <li>Tự động hóa đúng 1 khâu đang tốn nhiều giờ nhất</li>
+              <li>Nối form, Google Sheets, CRM hoặc thông báo Zalo</li>
+              <li>Vẽ sơ đồ quy trình &amp; bàn giao hướng dẫn rõ ràng</li>
+            </ul>
+          </div>
+          <a class="pkg-btn" href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn &rarr;</a>
+        </article>
+        <article class="pkg-card featured">
+          <div>
+            <p class="pkg-name">AI Workflow theo phòng ban</p>
+            <p class="pkg-price">Giá: Liên hệ</p>
+            <ul>
+              <li>Thiết kế chuỗi 3–5 luồng phối hợp giữa Marketing &amp; Sales</li>
+              <li>Tích hợp AI phân loại, tóm tắt &amp; soạn nháp tự động</li>
+              <li>Có luật kiểm soát &amp; báo lỗi để vận hành an toàn</li>
+            </ul>
+          </div>
+          <a class="pkg-btn" href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn &rarr;</a>
+        </article>
+        <article class="pkg-card">
+          <div>
+            <p class="pkg-name">AI Automation toàn diện SME</p>
+            <p class="pkg-price">Giá: Liên hệ</p>
+            <ul>
+              <li>Rà soát toàn bộ thao tác lặp &amp; viết lại SOP chuẩn</li>
+              <li>Triển khai hệ thống AI Automation &amp; bảng điều khiển</li>
+              <li>Đồng hành tinh chỉnh trong giai đoạn vận hành đầu</li>
+            </ul>
+          </div>
+          <a class="pkg-btn" href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="svc-section" id="faq">
+      <h2>Câu hỏi thường gặp</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>Workflow automation khác gì AI Workflow và AI Automation?</h3>
+          <p>Workflow automation chạy theo luật cố định như cứ có form mới thì đẩy về Google Sheets và nhắn Zalo. AI Workflow kết hợp thêm bước AI để đọc hiểu, tóm tắt, phân loại hoặc soạn nháp nội dung. AI Automation mở rộng thành hệ thống phối hợp nhiều công cụ với bước kiểm soát do người duyệt.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Doanh nghiệp nhỏ chưa rành kỹ thuật có tự vận hành được sau khi bàn giao không?</h3>
+          <p>Có. Mọi luồng đều được vẽ sơ đồ rõ ràng, ghi chú từng bước và hướng dẫn cách theo dõi khi có sự cố để nhân sự nội bộ dễ sử dụng hàng ngày.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Chi phí triển khai AI Automation được tính như thế nào?</h3>
+          <p>Chi phí phụ thuộc vào số lượng công cụ cần kết nối và độ phức tạp của từng luồng xử lý. Bạn chỉ cần nhắn Zalo mô tả công việc đang làm tay mỗi ngày để nhận phương án gọn nhất và báo giá cụ thể.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="svc-cta">
+      <div>
+        <h2>Bạn đang muốn tự động hoá khâu nào trước?</h2>
+        <p>Nhắn ngắn công việc đội bạn đang lặp đi lặp lại mỗi ngày qua Zalo, tôi sẽ gợi ý sơ đồ luồng gọn nhất và báo giá trực tiếp.</p>
+      </div>
+      <a class="cta-btn" href="https://zalo.me/0705157813" target="_blank" rel="noopener noreferrer">Nhắn Zalo tư vấn ngay &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
+      <a href="./">Trang chủ</a>
+      <a href="tools.html">Công cụ</a>
+      <a href="dich-vu.html">Làm web</a>
+      <a href="tu-dong-hoa-quy-trinh-ai.html">AI Automation</a>
+      <a href="blog/">Blog</a>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var btn = document.querySelector('.menu-button'), menu = document.getElementById('mobile-menu');
+      if (!btn || !menu) return;
+      btn.addEventListener('click', function(){
+        var open = menu.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+</body>
+</html>
