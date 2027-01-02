@@ -90,7 +90,7 @@
 }
 
 /* Luxury editorial display headings (Hero, main page H1, major section H2) */
-h1, .hero h1, .blog-hero h1, .section-head h2, .punchline {
+h1, .hero h1, .blog-hero h1, .section-head h2, .section-heading h2, .punchline {
   font-family: var(--font-display) !important;
   font-variant-numeric: lining-nums;
   letter-spacing: -0.02em;
