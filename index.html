@@ -791,14 +791,14 @@
       display: grid; grid-template-columns: 1fr; align-content: center; gap: 12px;
     }
     .case-visual-preview.two-up {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    @media (max-width: 640px) {
-      .case-visual-preview.two-up { grid-template-columns: 1fr; }
+      grid-template-columns: 1fr;
     }
     .blueprint-preview-box {
       border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden;
-      background: transparent; cursor: pointer; transition: border-color .25s ease;
+      background: var(--color-bg-surface); cursor: pointer; transition: border-color .25s ease, box-shadow .25s ease;
+    }
+    .blueprint-preview-box img {
+      width: 100%; height: auto; aspect-ratio: 1200 / 630; display: block; object-fit: contain;
     }
     .blueprint-preview-box:hover {
       border-color: var(--accent);
