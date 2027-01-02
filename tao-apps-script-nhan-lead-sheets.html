@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tự sinh code Google Apps Script nhận Lead từ Landing Page, Form hoặc Webhook đổ thẳng về Google Sheets kèm mẫu JSON test và code fetch(). Không cần API key, miễn phí 100%.">
+  <meta name="keywords" content="google apps script nhận lead, đổ lead về google sheets, webhook google sheets, code apps script tiếng việt, tự động hóa lead">
+  <meta name="author" content="Phong Phạm">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://phongpham-marketing.online/tao-apps-script-nhan-lead-sheets.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Phong Phạm Marketing">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trình Tạo Google Apps Script Nhận Lead Về Sheets | Phong Phạm">
+  <meta property="og:description" content="Chọn cột dữ liệu bạn cần, sao chép 1 lần đoạn code Google Apps Script + JSON test webhook để tự động đổ Lead từ Landing Page về Google Sheets.">
+  <meta property="og:url" content="https://phongpham-marketing.online/tao-apps-script-nhan-lead-sheets.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/blog/images/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trình Tạo Google Apps Script Nhận Lead Về Sheets | Phong Phạm">
+  <meta name="twitter:description" content="Sinh code Apps Script nhận Lead từ web/webhook về Google Sheets trong 3 phút, không cần server trả phí.">
+  <meta name="twitter:image" content="https://phongpham-marketing.online/blog/images/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.webp">
+  <meta name="theme-color" content="#F7F5EF">
+  <title>Trình Tạo Google Apps Script Nhận Lead Về Sheets | Phong Phạm</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog/blog.css">
+  <style>
+    .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
+    .calc-widget h2, .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
+    .field-checks { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 18px; }
+    .field-check {
+      display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px;
+      border: 1px solid var(--line); border-radius: 999px; background: var(--paper);
+      font: 600 0.82rem/1.2 var(--mono); color: var(--ink); cursor: pointer;
+    }
+    .field-check input { accent-color: var(--accent); margin: 0; }
+    .code-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 10px; }
+    .tab-btn {
+      padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+      background: var(--paper); color: var(--ink); font: 600 0.8rem/1 var(--mono); cursor: pointer;
+    }
+    .tab-btn.active { background: #161616; color: #FFFFFF; border-color: #161616; }
+    .code-box {
+      width: 100%; min-height: 250px; padding: 16px; border-radius: var(--radius-sm);
+      border: 1px solid #2b2a26; background: #161616; color: #f5f3ed;
+      font: 400 0.82rem/1.55 var(--mono); overflow-x: auto; white-space: pre; box-sizing: border-box;
+      resize: vertical;
+    }
+    .copy-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+    .copy-btn {
+      padding: 10px 18px; border-radius: 999px; border: none; background: var(--accent); color: #FFFFFF;
+      font: 600 0.85rem/1 var(--display); cursor: pointer;
+    }
+    .copy-status { font: 500 0.82rem/1 var(--mono); color: var(--accent); }
+    .steps-list { margin: 16px 0 0; padding-left: 20px; color: var(--ink); line-height: 1.75; font-size: 0.94rem; }
+    .steps-list li + li { margin-top: 6px; }
+    .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
+    .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
+    .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
+    .geo-lead { color: var(--muted); max-width: 68ch; margin: 0 0 22px; line-height: 1.68; }
+    .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+    .related-link-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-card); text-decoration: none; }
+    .related-link-card:hover { border-color: var(--accent); }
+    .related-link-card span { display: block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
+    .related-link-card strong { display: block; font: 700 0.92rem/1.35 var(--display); color: var(--ink); }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Trình Tạo Google Apps Script Nhận Lead Về Sheets",
+        "description": "Sinh sẵn đoạn mã Google Apps Script miễn phí để nhận dữ liệu Lead từ Landing Page, Form hoặc Webhook đổ trực tiếp về Google Sheets.",
+        "url": "https://phongpham-marketing.online/tao-apps-script-nhan-lead-sheets.html",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "vi",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" },
+        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "MarTech Tools", "item": "https://phongpham-marketing.online/tools.html" },
+          { "@type": "ListItem", "position": 3, "name": "Tạo Apps Script nhận Lead", "item": "https://phongpham-marketing.online/tao-apps-script-nhan-lead-sheets.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="./" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge"><span class="status-pulse"></span><span>Sẵn sàng công việc</span></div>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="./#hr-summary">Tóm tắt</a>
+        <a href="./#capabilities">Kỹ năng</a>
+        <a href="./#case-studies">Case Study</a>
+        <a href="./#real-data">Số liệu thật</a>
+        <a href="blog/">Blog</a>
+        <a href="./tools.html" class="active">MarTech Tools</a>
+        <a href="./#certifications">Chứng chỉ</a>
+      </nav>
+      <a class="nav-cta-btn" href="./#contact"><span>Liên hệ</span><span>&rarr;</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="./#hr-summary">Tóm tắt nhanh</a>
+    <a href="blog/">Blog</a>
+    <a href="./tools.html" class="active">MarTech Tools</a>
+    <a href="./#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
+
+  <main class="tools-shell">
+    <div class="breadcrumb"><a href="./">Portfolio</a> / <a href="tools.html">MarTech Tools</a> / Tạo Apps Script nhận Lead</div>
+    <p class="eyebrow">Tự động hóa miễn phí &bull; Không cần Make / Zapier trả phí</p>
+    <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Trình tạo Google Apps Script nhận Lead về Sheets</h1>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Chọn các cột bạn muốn lưu, công cụ sẽ tự sinh đoạn code dán 1 lần vào Google Sheets để nhận Lead trực tiếp từ Landing Page, form HTML hoặc n8n. Chạy 100% trên trình duyệt, không cần API key.</p>
+
+    <section class="calc-widget" aria-label="Trình tạo code Apps Script">
+      <h2>Cấu hình bảng Lead của bạn</h2>
+      <div class="calc-grid" style="margin-top:12px;">
+        <div class="calc-field">
+          <label for="s-tab">Tên tab (Sheet) cần ghi</label>
+          <input id="s-tab" type="text" value="Leads">
+        </div>
+        <div class="calc-field">
+          <label for="s-status">Trạng thái mặc định cột cuối</label>
+          <input id="s-status" type="text" value="Mới về - chưa gọi">
+        </div>
+        <div class="calc-field">
+          <label for="s-secret">Mã bảo vệ nhẹ (tùy chọn)</label>
+          <input id="s-secret" type="text" placeholder="Để trống nếu không dùng">
+        </div>
+      </div>
+
+      <p style="margin: 14px 0 4px; font: 700 0.8rem/1.2 var(--mono); color: var(--muted); text-transform: uppercase;">Chọn các trường dữ liệu muốn thu:</p>
+      <div class="field-checks" id="field-checks">
+        <label class="field-check"><input type="checkbox" value="ho_ten" checked> ho_ten</label>
+        <label class="field-check"><input type="checkbox" value="so_dien_thoai" checked> so_dien_thoai</label>
+        <label class="field-check"><input type="checkbox" value="email"> email</label>
+        <label class="field-check"><input type="checkbox" value="nhu_cau" checked> nhu_cau</label>
+        <label class="field-check"><input type="checkbox" value="utm_source" checked> utm_source</label>
+        <label class="field-check"><input type="checkbox" value="utm_campaign" checked> utm_campaign</label>
+        <label class="field-check"><input type="checkbox" value="ghi_chu"> ghi_chu</label>
+      </div>
+
+      <div class="code-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="gs">1. Code.gs (dán vào Sheets)</button>
+        <button type="button" class="tab-btn" data-tab="js">2. fetch() gắn Landing Page</button>
+        <button type="button" class="tab-btn" data-tab="json">3. JSON mẫu test Webhook</button>
+      </div>
+      <textarea id="code-out" class="code-box" readonly aria-label="Mã được sinh tự động"></textarea>
+      <div class="copy-bar">
+        <button type="button" class="copy-btn" id="btn-copy-code">Sao chép đoạn mã này</button>
+        <span class="copy-status" id="copy-status" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <section class="geo-section" id="huong-dan-trien-khai">
+      <h2>3 bước cài đặt trong chưa tới 3 phút</h2>
+      <ol class="steps-list">
+        <li>Mở Google Sheets của bạn → chọn <strong>Tiện ích mở rộng (Extensions) → Apps Script</strong>.</li>
+        <li>Xóa hết code cũ, dán đoạn <strong>Code.gs</strong> ở trên vào → bấm <strong>Lưu (Ctrl+S)</strong>.</li>
+        <li>Bấm <strong>Triển khai (Deploy) → Tùy chọn triển khai mới → Ứng dụng web (Web app)</strong>. Chọn Thực thi với tư cách: <em>Tôi</em>, Ai có quyền truy cập: <em>Bất kỳ ai</em> → sao chép URL nhận được dán vào code <code>fetch()</code> hoặc node HTTP trong n8n/Make.</li>
+      </ol>
+
+      <h3>Bài viết thực chiến liên quan</h3>
+      <div class="related-links">
+        <a class="related-link-card" href="blog/tu-dong-hoa-ban-giao-lead-tu-quang-cao-ve-google-sheets.html">
+          <span>MarTech &amp; Lead</span>
+          <strong>Cách tự động đẩy Lead từ quảng cáo về Google Sheets để Sales gọi trong 5 phút</strong>
+        </a>
+        <a class="related-link-card" href="blog/api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html">
+          <span>Kiến thức cốt lõi</span>
+          <strong>API là gì? Giải thích bằng quán ăn cho Marketer &amp; chủ shop</strong>
+        </a>
+        <a class="related-link-card" href="blog/n8n-la-gi-tu-dong-hoa-mien-phi-hay-dung-make-zapier.html">
+          <span>Công cụ tự động hóa</span>
+          <strong>n8n là gì? So sánh n8n, Make và Zapier cho SME</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="article-cta">
+      <div><h2>Xong bảng Lead? Tự động hóa báo cáo bằng công thức Sheets</h2><p>Dùng ngay Trình tạo công thức SUMIFS, VLOOKUP, IFERROR đúng cú pháp tiếng Việt.</p></div>
+      <a class="cta-btn" href="tao-cong-thuc-google-sheets-marketing.html">Mở Trình tạo công thức &rarr;</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
+      <a href="tools.html">Bộ công cụ MarTech</a>
+      <a href="tao-link-utm-tieng-viet.html">Tạo Link UTM</a>
+      <a href="tao-cong-thuc-google-sheets-marketing.html">Tạo công thức Sheets</a>
+      <a href="blog/">Blog kiến thức</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var activeTab = "gs";
+      var tabIn = document.getElementById("s-tab");
+      var statusIn = document.getElementById("s-status");
+      var secretIn = document.getElementById("s-secret");
+      var out = document.getElementById("code-out");
+      var checks = document.querySelectorAll("#field-checks input[type='checkbox']");
+
+      function getFields() {
+        var list = [];
+        checks.forEach(function (c) { if (c.checked) list.push(c.value); });
+        return list.length ? list : ["ho_ten", "so_dien_thoai"];
+      }
+
+      function buildGS() {
+        var sheetName = (tabIn.value || "Leads").replace(/'/g, "\\'");
+        var defStatus = (statusIn.value || "Mới về").replace(/'/g, "\\'");
+        var secret = (secretIn.value || "").trim().replace(/'/g, "\\'");
+        var fields = getFields();
+        var headers = ["thoi_gian"].concat(fields).concat(["trang_thai"]);
+        var rowLines = fields.map(function (f) { return "      data." + f + " || ''"; }).join(",\n");
+        var secretCheck = secret
+          ? "    if (data.token !== '" + secret + "') {\n      return ContentService.createTextOutput(JSON.stringify({ ok: false, error: 'Sai token' })).setMimeType(ContentService.MimeType.JSON);\n    }\n"
+          : "";
+        return (
+          "function doPost(e) {\n" +
+          "  try {\n" +
+          "    var ss = SpreadsheetApp.getActiveSpreadsheet();\n" +
+          "    var sheet = ss.getSheetByName('" + sheetName + "') || ss.insertSheet('" + sheetName + "');\n" +
+          "    if (sheet.getLastRow() === 0) {\n" +
+          "      sheet.appendRow(" + JSON.stringify(headers) + ");\n" +
+          "    }\n" +
+          "    var data = e.postData && e.postData.contents ? JSON.parse(e.postData.contents) : e.parameter;\n" +
+          secretCheck +
+          "    var now = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'yyyy-MM-dd HH:mm:ss');\n" +
+          "    sheet.appendRow([\n" +
+          "      now,\n" +
+          rowLines + ",\n" +
+          "      data.trang_thai || '" + defStatus + "'\n" +
+          "    ]);\n" +
+          "    return ContentService.createTextOutput(JSON.stringify({ ok: true }))\n" +
+          "      .setMimeType(ContentService.MimeType.JSON);\n" +
+          "  } catch (err) {\n" +
+          "    return ContentService.createTextOutput(JSON.stringify({ ok: false, error: String(err) }))\n" +
+          "      .setMimeType(ContentService.MimeType.JSON);\n" +
+          "  }\n" +
+          "}"
+        );
+      }
+
+      function buildJS() {
+        var fields = getFields();
+        var secret = (secretIn.value || "").trim();
+        var obj = {};
+        fields.forEach(function (f) {
+          obj[f] = f === "so_dien_thoai" ? "0901234567" : (f === "email" ? "khach@example.com" : "Dữ liệu mẫu " + f);
+        });
+        if (secret) obj.token = secret;
+        return (
+          "const WEB_APP_URL = 'DAN_URL_DEPLOY_APPS_SCRIPT_VAO_DAY';\n\n" +
+          "async function guiLead(payload) {\n" +
+          "  await fetch(WEB_APP_URL, {\n" +
+          "    method: 'POST',\n" +
+          "    mode: 'no-cors', // Tránh lỗi CORS khi gửi trực tiếp từ Landing Page\n" +
+          "    headers: { 'Content-Type': 'text/plain;charset=utf-8' },\n" +
+          "    body: JSON.stringify(payload)\n" +
+          "  });\n" +
+          "}\n\n" +
+          "// Ví dụ gọi hàm khi khách bấm Gửi form:\n" +
+          "guiLead(" + JSON.stringify(obj, null, 2) + ");"
+        );
+      }
+
+      function buildJSON() {
+        var fields = getFields();
+        var secret = (secretIn.value || "").trim();
+        var obj = {};
+        fields.forEach(function (f) {
+          obj[f] = f === "so_dien_thoai" ? "0901234567" : (f === "email" ? "khach@example.com" : "Mẫu " + f);
+        });
+        if (secret) obj.token = secret;
+        return JSON.stringify(obj, null, 2);
+      }
+
+      function render() {
+        out.value = activeTab === "gs" ? buildGS() : (activeTab === "js" ? buildJS() : buildJSON());
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.querySelectorAll(".tab-btn").forEach(function (b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          activeTab = btn.dataset.tab;
+          render();
+        });
+      });
+      [tabIn, statusIn, secretIn].forEach(function (i) { i.addEventListener("input", render); });
+      checks.forEach(function (c) { c.addEventListener("change", render); });
+
+      document.getElementById("btn-copy-code").addEventListener("click", function () {
+        var st = document.getElementById("copy-status");
+        navigator.clipboard.writeText(out.value).then(function () {
+          st.textContent = "Đã sao chép!";
+          setTimeout(function () { st.textContent = ""; }, 2000);
+        });
+      });
+
+      var mb = document.querySelector(".menu-button"), mm = document.getElementById("mobile-menu");
+      if (mb && mm) mb.addEventListener("click", function () {
+        var open = mm.classList.toggle("is-open");
+        mb.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>

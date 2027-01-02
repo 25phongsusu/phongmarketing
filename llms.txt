@@ -24,6 +24,8 @@
 - Kết quả nổi bật khác: Thử nghiệm ma trận 12 kịch bản video ngắn giúp doanh thu tháng tăng 150% (Dịch vụ Ô tô); Tái cấu trúc thông điệp 4C đạt ROAS 3.5x và giảm tỷ lệ chi phí/doanh thu từ 32% xuống 22% (Thời trang bán lẻ); Chuẩn hóa lọc form và bàn giao Sales giảm 35% chi phí mỗi lịch hẹn (Thẩm mỹ & Spa).
 
 - [Máy Tính Phễu Doanh Thu Ngược & Tỷ Lệ Chốt Đơn](https://phongpham-marketing.online/tinh-pheu-doanh-thu-nguoc-ty-le-chot.html)
+- [Trình Tạo Google Apps Script Nhận Lead Về Sheets](https://phongpham-marketing.online/tao-apps-script-nhan-lead-sheets.html)
+- [Trình Tạo Công Thức Google Sheets Cho Marketer](https://phongpham-marketing.online/tao-cong-thuc-google-sheets-marketing.html)
 ## Blog & Chia sẻ kiến thức (Kênh chính)
 - [CRM là gì? Chọn Excel, Google Sheets hay phần mềm CRM cho SME?](https://phongpham-marketing.online/blog/crm-la-gi-excel-google-sheets-hay-crm-cho-sme.html)
 - [API là gì? Giải thích bằng quán ăn cho Marketer & chủ shop](https://phongpham-marketing.online/blog/api-la-gi-giai-thich-de-hieu-cho-marketer-va-chu-shop.html)
