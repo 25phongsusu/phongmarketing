@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Chuyển đổi số là gì? Lộ trình thực tế cho doanh nghiệp SME không tốn tiền oan">
+  <rect width="1200" height="630" fill="#F7F5EF"/>
+  <rect x="28" y="28" width="1144" height="574" rx="12" fill="none" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="64" y="76" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600" letter-spacing="1.5">PILLAR 07 • AI &amp; TỰ ĐỘNG HÓA</text>
+  <text x="880" y="76" fill="#55534E" font-family="IBM Plex Mono, Consolas, monospace" font-size="15">phongpham-marketing.online/blog</text>
+  <text x="64" y="128" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Chuyển đổi số cho doanh nghiệp SME:</text>
+  <text x="64" y="172" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="34" font-weight="700">Bắt đầu từ đâu để không mua phần mềm rồi bỏ xó?</text>
+  <rect x="64" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="88" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">01. SỐ HÓA DỮ LIỆU</text>
+  <line x1="88" y1="278" x2="376" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
+  <text x="88" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">Bỏ sổ giấy &amp; chat trôi</text>
+  <text x="88" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Gom danh sách khách, đơn, kho</text>
+  <text x="88" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">về chung Google Drive / Sheets</text>
+  <rect x="432" y="220" width="336" height="296" rx="14" fill="#161616" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="456" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">02. TỐI ƯU QUY TRÌNH</text>
+  <line x1="456" y1="278" x2="744" y2="278" stroke="#2E2D2A" stroke-width="1.5"/>
+  <text x="456" y="320" fill="#F7F5EF" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">SOP gọn + tự động nhỏ</text>
+  <text x="456" y="365" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Nối form khách, nhắc lịch gọi</text>
+  <text x="456" y="395" fill="#D8D4CB" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">và đối soát doanh thu hằng tuần</text>
+  <rect x="800" y="220" width="336" height="296" rx="14" fill="#FAF9F5" stroke="#D8D4CB" stroke-width="2"/>
+  <text x="824" y="260" fill="#B34B2D" font-family="IBM Plex Mono, Consolas, monospace" font-size="16" font-weight="600">03. QUẢN TRỊ BẰNG SỐ</text>
+  <line x1="824" y1="278" x2="1112" y2="278" stroke="#EDEAE2" stroke-width="1.5"/>
+  <text x="824" y="320" fill="#161616" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="22" font-weight="700">CRM / AppSheet / ERP</text>
+  <text x="824" y="365" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Chỉ nâng cấp phần mềm trả phí</text>
+  <text x="824" y="395" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">khi đội ngũ đã dùng quen dữ liệu</text>
+  <path d="M 404 368 L 426 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 772 368 L 794 368" stroke="#B34B2D" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="64" y1="548" x2="1136" y2="548" stroke="#D8D4CB" stroke-width="1.5"/>
+  <text x="64" y="578" fill="#55534E" font-family="Be Vietnam Pro, Segoe UI, sans-serif" font-size="17">Chuyển đổi số thành công nằm ở thói quen dùng số liệu của con người, không phải tiền mua app.</text>
+</svg>
