@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Công cụ lấy ID Facebook (Find FB ID) miễn phí, bảo mật qua máy chủ: tìm nhanh UID cá nhân, ID Fanpage, Post, Group, Reel, Video và link fb.watch chuẩn xác.">
+  <meta name="keywords" content="lấy id facebook, find fb id, tìm uid facebook, lấy id fanpage, lấy id bài viết facebook, tìm id group facebook">
+  <meta name="author" content="Phong Phạm">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://phongpham-marketing.online/lay-id-facebook-uid.html">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="Phong Phạm Marketing">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lấy ID Facebook (UID, Fanpage, Post, Group) Miễn Phí | Phong Phạm">
+  <meta property="og:description" content="Dán link Facebook để lấy ngay UID cá nhân, ID Fanpage, bài viết, nhóm, Reel hoặc video. Xử lý an toàn qua serverless API, không cần đăng nhập.">
+  <meta property="og:url" content="https://phongpham-marketing.online/lay-id-facebook-uid.html">
+  <meta property="og:image" content="https://phongpham-marketing.online/blog/images/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lấy ID Facebook (UID, Fanpage, Post, Group) Miễn Phí | Phong Phạm">
+  <meta name="twitter:description" content="Tìm nhanh UID cá nhân, ID Fanpage, bài viết, nhóm, Reel và video từ link Facebook. Không cần cài extension hay đăng nhập.">
+  <meta name="twitter:image" content="https://phongpham-marketing.online/blog/images/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.webp">
+  <meta name="theme-color" content="#F7F5EF">
+  <title>Lấy ID Facebook (UID, Fanpage, Post, Group) Miễn Phí | Phong Phạm</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="blog/blog.css">
+  <style>
+    .tools-shell { max-width: 960px; margin: 0 auto; padding: clamp(36px, 5vw, 68px) clamp(20px, 4vw, 32px) 84px; }
+    .calc-widget h2, .article-cta h2 { margin: 0 0 6px; font: 800 1.15rem/1.3 var(--display); }
+    .fb-form { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .fb-input {
+      flex: 1 1 320px; padding: 13px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm);
+      background: var(--paper); color: var(--ink); font: 500 0.94rem/1.3 var(--display);
+    }
+    .fb-input:focus { outline: none; border-color: var(--accent); }
+    .fb-submit {
+      padding: 13px 22px; border: none; border-radius: var(--radius-sm); background: #161616; color: #FFFFFF;
+      font: 700 0.9rem/1 var(--display); cursor: pointer; transition: background .2s;
+    }
+    .fb-submit:hover:not(:disabled) { background: #2b2a26; }
+    .fb-submit:disabled { opacity: 0.6; cursor: wait; }
+    .sample-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+    .sample-btn {
+      padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper);
+      color: var(--muted); font: 500 0.78rem/1.2 var(--mono); cursor: pointer;
+    }
+    .sample-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .result-card {
+      margin-top: 20px; padding: 20px; border-radius: var(--radius-md);
+      border: 1px solid var(--line); background: var(--paper); display: none;
+    }
+    .result-card.show { display: block; }
+    .result-card.err { border-left: 4px solid var(--accent); background: var(--accent-soft); }
+    .result-card.ok { border-left: 4px solid #2f6f4e; background: #eef6f1; }
+    .result-id-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 10px 0; }
+    .result-id { font: 700 clamp(1.4rem, 3vw, 2rem)/1.2 var(--mono); color: var(--ink); letter-spacing: 0.02em; word-break: break-all; }
+    .result-badge {
+      padding: 4px 10px; border-radius: 999px; background: #161616; color: #FFFFFF;
+      font: 700 0.72rem/1 var(--mono); text-transform: uppercase;
+    }
+    .copy-btn {
+      padding: 8px 16px; border-radius: 999px; border: none; background: var(--accent); color: #FFFFFF;
+      font: 600 0.82rem/1 var(--display); cursor: pointer;
+    }
+    .result-meta { margin-top: 10px; font: 400 0.82rem/1.55 var(--mono); color: var(--muted); word-break: break-word; }
+    .geo-section { margin-top: 52px; padding-top: 38px; border-top: 1px solid var(--line); }
+    .geo-section h2 { font: 800 clamp(1.35rem, 2.4vw, 1.8rem)/1.22 var(--display); letter-spacing: -0.02em; margin: 0 0 12px; }
+    .geo-section h3 { font: 700 1.05rem/1.35 var(--display); margin: 26px 0 10px; color: var(--ink); }
+    .geo-lead { color: var(--muted); max-width: 68ch; margin: 0 0 22px; line-height: 1.68; }
+    .geo-table-wrap { overflow-x: auto; margin: 18px 0 24px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
+    .geo-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; text-align: left; }
+    .geo-table th, .geo-table td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .geo-table th { background: var(--paper-deep); font: 700 0.76rem/1.3 var(--mono); text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
+    .geo-table tr:last-child td { border-bottom: none; }
+    .faq-list { display: grid; gap: 12px; margin-top: 18px; }
+    .faq-item { padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper-card); }
+    .faq-item h3 { margin: 0 0 8px; font: 700 1rem/1.35 var(--display); }
+    .faq-item p { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.62; }
+    .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 16px; }
+    .related-link-card { display: block; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--paper-card); text-decoration: none; }
+    .related-link-card:hover { border-color: var(--accent); }
+    .related-link-card span { display: block; font: 700 0.72rem/1.2 var(--mono); color: var(--accent); text-transform: uppercase; margin-bottom: 6px; }
+    .related-link-card strong { display: block; font: 700 0.92rem/1.35 var(--display); color: var(--ink); }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Công Cụ Lấy ID Facebook (UID, Fanpage, Post, Group)",
+        "description": "Tìm nhanh dãy số ID/UID từ đường dẫn Facebook (trang cá nhân, fanpage, bài viết, nhóm, Reel, video, ảnh). Xử lý an toàn phía máy chủ Vercel.",
+        "url": "https://phongpham-marketing.online/lay-id-facebook-uid.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "vi",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" },
+        "featureList": [
+          "Lấy UID tài khoản cá nhân và ID Fanpage",
+          "Tách ID bài viết (posts, permalink, story_fbid), ảnh (fbid), video và Reel",
+          "Hỗ trợ link rút gọn fb.com và fb.watch",
+          "Bảo mật xử lý phía máy chủ Vercel, không cần đăng nhập Facebook"
+        ],
+        "author": { "@type": "Person", "@id": "https://phongpham-marketing.online/#person", "name": "Phong Phạm", "url": "https://phongpham-marketing.online/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Portfolio", "item": "https://phongpham-marketing.online/" },
+          { "@type": "ListItem", "position": 2, "name": "MarTech Tools", "item": "https://phongpham-marketing.online/tools.html" },
+          { "@type": "ListItem", "position": 3, "name": "Lấy ID Facebook (UID)", "item": "https://phongpham-marketing.online/lay-id-facebook-uid.html" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ID Facebook (UID) dùng để làm gì trong Marketing & chạy Ads?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ID Facebook là dãy số định danh duy nhất cho mỗi trang cá nhân, Fanpage, bài viết, nhóm hoặc video. Marketer dùng ID để gắn đúng bài viết vào chiến dịch quảng cáo, đối soát dữ liệu trên Google Sheets/CRM và cấu hình automation (n8n, Make, Webhook) không bị nhầm khi tên trang thay đổi."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Công cụ có cần đăng nhập Facebook hay lưu link tôi nhập không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Không. Bạn chỉ cần dán đường dẫn công khai. Yêu cầu được xử lý trực tiếp qua hàm serverless trên Vercel và không lưu trữ lịch sử tra cứu của người dùng."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vì sao một số link Facebook báo không tìm thấy ID?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Các bài viết, nhóm kín hoặc trang cá nhân đặt ở chế độ riêng tư (hoặc yêu cầu đăng nhập để xem) sẽ không trả dữ liệu công khai cho máy chủ tra cứu. Với link dạng số trực tiếp (như /posts/123456...), công cụ vẫn tách được ID ngay lập tức."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3YXTBTCKWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3YXTBTCKWH');
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="brand-wrap">
+        <a class="wordmark" href="./" aria-label="Về trang chủ Phong Phạm Marketing">Phong Phạm Marketing</a>
+        <div class="status-badge"><span class="status-pulse"></span><span>Sẵn sàng công việc</span></div>
+      </div>
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="./#hr-summary">Tóm tắt</a>
+        <a href="./#capabilities">Kỹ năng</a>
+        <a href="./#case-studies">Case Study</a>
+        <a href="./#real-data">Số liệu thật</a>
+        <a href="blog/">Blog</a>
+        <a href="./tools.html" class="active">MarTech Tools</a>
+        <a href="./#certifications">Chứng chỉ</a>
+      </nav>
+      <a class="nav-cta-btn" href="./#contact"><span>Liên hệ</span><span>&rarr;</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Điều hướng di động">
+    <a href="./#hr-summary">Tóm tắt nhanh</a>
+    <a href="blog/">Blog</a>
+    <a href="./tools.html" class="active">MarTech Tools</a>
+    <a href="./#contact" style="color: var(--accent);">Liên hệ phỏng vấn &rarr;</a>
+  </nav>
+
+  <main class="tools-shell">
+    <div class="breadcrumb"><a href="./">Portfolio</a> / <a href="tools.html">MarTech Tools</a> / Lấy ID Facebook (UID)</div>
+    <p class="eyebrow">Tiện ích Meta &amp; Tracking &bull; Xử lý qua Serverless Vercel</p>
+    <h1 style="font: 800 clamp(1.9rem, 3.6vw, 2.75rem)/1.14 var(--display); letter-spacing: -0.03em; margin: 0 0 12px;">Lấy ID Facebook (UID, Fanpage, Post, Group)</h1>
+    <p style="color: var(--muted); max-width: 68ch; margin: 0 0 28px;">Dán đường dẫn Facebook công khai để tách nhanh dãy số ID/UID chuẩn xác. Toàn bộ thuật toán xử lý chạy phía máy chủ Vercel để bảo mật mã nguồn và không cần bạn đăng nhập hay cài tiện ích trình duyệt.</p>
+
+    <section class="calc-widget" aria-label="Tra cứu ID Facebook">
+      <h2>Dán link Facebook cần lấy ID</h2>
+      <form class="fb-form" id="fb-form">
+        <input class="fb-input" id="fb-url" type="url" placeholder="https://www.facebook.com/..." required autocomplete="off" spellcheck="false">
+        <button class="fb-submit" id="fb-submit" type="submit">Lấy ID ngay</button>
+      </form>
+      <div class="sample-row">
+        <span style="font: 600 0.76rem/1 var(--mono); color: var(--muted);">Thử nhanh:</span>
+        <button type="button" class="sample-btn" data-url="https://www.facebook.com/profile.php?id=100000000000001">Profile ID</button>
+        <button type="button" class="sample-btn" data-url="https://www.facebook.com/example/posts/10159876543210123">Post ID</button>
+        <button type="button" class="sample-btn" data-url="https://www.facebook.com/groups/123456789012345/">Group ID</button>
+      </div>
+
+      <div class="result-card" id="result-card" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="geo-section" id="cac-dang-link-ho-tro">
+      <h2>Các định dạng link Facebook được hỗ trợ</h2>
+      <p class="geo-lead">
+        Hệ thống tự động loại bỏ các tham số theo dõi rác (<code>fbclid</code>, <code>mibextid</code>, <code>ref</code>...) và trả về dãy số ID gốc theo từng loại đối tượng trên Meta.
+      </p>
+      <div class="geo-table-wrap">
+        <table class="geo-table">
+          <thead>
+            <tr>
+              <th>Loại đối tượng</th>
+              <th>Ví dụ đường dẫn</th>
+              <th>Ứng dụng thực tế</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Profile / UID cá nhân</td>
+              <td><code>facebook.com/ten-nguoi-dung</code> hoặc <code>profile.php?id=...</code></td>
+              <td>Quản lý tệp khách hàng, đối soát trên CRM/Sheets</td>
+            </tr>
+            <tr>
+              <td>Fanpage</td>
+              <td><code>facebook.com/ten-page</code> hoặc <code>/pages/.../12345</code></td>
+              <td>Kết nối n8n, Make, Webhook hoặc API quảng cáo</td>
+            </tr>
+            <tr>
+              <td>Bài viết (Post)</td>
+              <td><code>/posts/...</code>, <code>/permalink/...</code>, <code>story_fbid=...</code></td>
+              <td>Lấy đúng Post ID để chạy lại quảng cáo giữ nguyên tương tác</td>
+            </tr>
+            <tr>
+              <td>Nhóm (Group)</td>
+              <td><code>facebook.com/groups/123456789</code></td>
+              <td>Theo dõi nguồn seeding và phân loại cộng đồng</td>
+            </tr>
+            <tr>
+              <td>Reel / Video / Ảnh</td>
+              <td><code>/reel/...</code>, <code>/videos/...</code>, <code>fb.watch/...</code>, <code>fbid=...</code></td>
+              <td>Gắn đúng mã sáng tạo (creative) khi báo cáo hiệu suất</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Bài viết thực chiến liên quan</h3>
+      <div class="related-links">
+        <a class="related-link-card" href="blog/meta-pixel-la-gi-va-tai-sao-phai-gan-len-website.html">
+          <span>Tracking Meta</span>
+          <strong>Meta Pixel là gì và tại sao chạy quảng cáo web là phải gắn nó?</strong>
+        </a>
+        <a class="related-link-card" href="blog/chay-ads-tin-nhan-hay-chay-chuyen-doi-web-tot-hon.html">
+          <span>Ngân sách &amp; Ads</span>
+          <strong>Nên chạy quảng cáo tin nhắn (Inbox) hay chuyển đổi về trang đích?</strong>
+        </a>
+        <a class="related-link-card" href="tao-link-utm-tieng-viet.html">
+          <span>Đo lường GA4</span>
+          <strong>Trình tạo Link UTM tiếng Việt chuẩn GA4</strong>
+        </a>
+      </div>
+    </section>
+
+    <section class="geo-section" id="faq-fb-id">
+      <h2>Câu hỏi thường gặp khi lấy ID Facebook</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <h3>ID Facebook (UID) dùng để làm gì trong Marketing &amp; chạy Ads?</h3>
+          <p>ID Facebook là dãy số định danh duy nhất cho mỗi trang cá nhân, Fanpage, bài viết, nhóm hoặc video. Marketer dùng ID để gắn đúng bài viết vào chiến dịch quảng cáo, đối soát dữ liệu trên Google Sheets/CRM và cấu hình automation (n8n, Make, Webhook) không bị nhầm khi tên trang thay đổi.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Công cụ có cần đăng nhập Facebook hay lưu link tôi nhập không?</h3>
+          <p>Không. Bạn chỉ cần dán đường dẫn công khai. Yêu cầu được xử lý trực tiếp qua hàm serverless trên Vercel và không lưu trữ lịch sử tra cứu của người dùng.</p>
+        </article>
+        <article class="faq-item">
+          <h3>Vì sao một số link Facebook báo không tìm thấy ID?</h3>
+          <p>Các bài viết, nhóm kín hoặc trang cá nhân đặt ở chế độ riêng tư (hoặc yêu cầu đăng nhập để xem) sẽ không trả dữ liệu công khai cho máy chủ tra cứu. Với link dạng số trực tiếp, công cụ vẫn tách được ID ngay lập tức.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <span>Phong Phạm &bull; Digital &amp; Performance Marketing</span>
+      <a href="tools.html">Bộ công cụ MarTech</a>
+      <a href="tao-link-utm-tieng-viet.html">Tạo Link UTM</a>
+      <a href="tinh-roas-hoa-von-cpa.html">Tính ROAS hòa vốn</a>
+      <a href="blog/">Blog kiến thức</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById("fb-form");
+      var input = document.getElementById("fb-url");
+      var btn = document.getElementById("fb-submit");
+      var card = document.getElementById("result-card");
+
+      function esc(s) {
+        return String(s || "").replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+
+      async function lookup(rawUrl) {
+        btn.disabled = true;
+        btn.textContent = "Đang tìm...";
+        card.className = "result-card show";
+        card.innerHTML = "<p style='margin:0;color:var(--muted);'>Đang xử lý an toàn qua máy chủ Vercel...</p>";
+        try {
+          var res = await fetch("/api/fb-id", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ url: rawUrl })
+          });
+          var data = await res.json();
+          if (data.ok && data.id) {
+            card.className = "result-card show ok";
+            card.innerHTML =
+              "<div class='result-id-row'>" +
+              "<span class='result-id' id='found-id'>" + esc(data.id) + "</span>" +
+              "<span class='result-badge'>" + esc(data.type || "id") + "</span>" +
+              "<button type='button' class='copy-btn' id='btn-copy-id'>Sao chép ID</button>" +
+              "</div>" +
+              (data.title ? "<div style='font-weight:600;margin-top:4px;'>" + esc(data.title) + "</div>" : "") +
+              "<div class='result-meta'>Nguồn: " + esc(data.source) + " • " + esc(data.elapsedMs) + " ms" + (data.cached ? " (cache)" : "") + "</div>";
+            document.getElementById("btn-copy-id").addEventListener("click", function () {
+              var b = this;
+              navigator.clipboard.writeText(data.id).then(function () {
+                b.textContent = "Đã sao chép!";
+                setTimeout(function () { b.textContent = "Sao chép ID"; }, 1800);
+              });
+            });
+          } else {
+            card.className = "result-card show err";
+            card.innerHTML = "<strong>Không lấy được ID:</strong> " + esc(data.error || "Vui lòng kiểm tra lại đường dẫn công khai.");
+          }
+        } catch (err) {
+          card.className = "result-card show err";
+          card.innerHTML = "<strong>Lỗi kết nối API:</strong> Vui lòng thử lại sau ít giây.";
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Lấy ID ngay";
+        }
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        lookup(input.value.trim());
+      });
+      document.querySelectorAll(".sample-btn").forEach(function (b) {
+        b.addEventListener("click", function () {
+          input.value = b.dataset.url;
+          lookup(b.dataset.url);
+        });
+      });
+
+      var mb = document.querySelector(".menu-button"), mm = document.getElementById("mobile-menu");
+      if (mb && mm) mb.addEventListener("click", function () {
+        var open = mm.classList.toggle("is-open");
+        mb.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    })();
+  </script>
+</body>
+</html>
