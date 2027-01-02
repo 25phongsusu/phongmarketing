@@ -1,47 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
-  <rect width="800" height="450" fill="#121210" rx="8"/>
-  <rect x="0" y="0" width="800" height="50" fill="#1a1a17" rx="8"/>
-  <text x="20" y="32" fill="#e4472f" font-family="monospace" font-size="16" font-weight="bold">GROWTH DASHBOARD v2.0</text>
-  <text x="780" y="32" fill="#696861" font-family="sans-serif" font-size="12" text-anchor="end">Cập nhật: Vừa xong</text>
-
-  <!-- KPI Boxes -->
-  <rect x="20" y="70" width="240" height="90" fill="#1a1a17" rx="6" stroke="#333" stroke-width="1"/>
-  <text x="40" y="100" fill="#a9a79f" font-family="sans-serif" font-size="14">Tổng Chi Phí</text>
-  <text x="40" y="135" fill="#fff" font-family="monospace" font-size="28" font-weight="bold">32,500,000đ</text>
-
-  <rect x="280" y="70" width="240" height="90" fill="#1a1a17" rx="6" stroke="#333" stroke-width="1"/>
-  <text x="300" y="100" fill="#a9a79f" font-family="sans-serif" font-size="14">Tổng Doanh Thu</text>
-  <text x="300" y="135" fill="#4caf50" font-family="monospace" font-size="28" font-weight="bold">185,200,000đ</text>
-
-  <rect x="540" y="70" width="240" height="90" fill="#1a1a17" rx="6" stroke="#333" stroke-width="1"/>
-  <text x="560" y="100" fill="#a9a79f" font-family="sans-serif" font-size="14">CIR (Cost/Income)</text>
-  <text x="560" y="135" fill="#e4472f" font-family="monospace" font-size="28" font-weight="bold">17.5%</text>
-
-  <!-- Line Chart Area -->
-  <rect x="20" y="180" width="760" height="250" fill="#1a1a17" rx="6" stroke="#333" stroke-width="1"/>
-  <text x="40" y="210" fill="#a9a79f" font-family="sans-serif" font-size="14">Doanh Thu vs Chi Phí (30 Ngày)</text>
-  
-  <!-- Grid Lines -->
-  <line x1="40" y1="240" x2="760" y2="240" stroke="#25241f" stroke-width="1"/>
-  <line x1="40" y1="290" x2="760" y2="290" stroke="#25241f" stroke-width="1"/>
-  <line x1="40" y1="340" x2="760" y2="340" stroke="#25241f" stroke-width="1"/>
-  <line x1="40" y1="390" x2="760" y2="390" stroke="#333" stroke-width="1"/>
-
-  <!-- Lines -->
-  <path d="M 40 370 L 150 365 L 260 350 L 370 345 L 480 340 L 590 320 L 760 330" fill="none" stroke="#e4472f" stroke-width="3" opacity="0.6"/>
-  <path d="M 40 300 L 150 320 L 260 250 L 370 280 L 480 200 L 590 190 L 760 170" fill="none" stroke="#4caf50" stroke-width="4"/>
-  
-  <!-- Tooltip Mockup -->
-  <rect x="560" y="155" width="120" height="50" fill="#121210" rx="4" stroke="#e4472f" stroke-width="1"/>
-  <text x="620" y="175" fill="#fff" font-family="monospace" font-size="12" text-anchor="middle">Tăng Ngân Sách</text>
-  <text x="620" y="195" fill="#4caf50" font-family="sans-serif" font-size="12" text-anchor="middle">Doanh thu +45%</text>
-  <circle cx="590" cy="190" r="6" fill="#4caf50"/>
-
-  <!-- Watermark -->
-  <g opacity="0.06" transform="translate(400.0, 225.0) rotate(-20)">
-    <text x="0" y="0" fill="#888" font-family="sans-serif" font-weight="900" font-size="80" text-anchor="middle" letter-spacing="8">PHẠM PHONG</text>
-  </g>
-  <g opacity="0.4">
-    <text x="776" y="426" fill="#888" font-family="monospace" font-weight="600" font-size="14" text-anchor="end">© Phạm Phong</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Từ chi phí 32% doanh thu đến ROAS 3.5x nhờ tối ưu 4C">
+<rect width="1200" height="630" fill="#1C2B1C"/>
+<rect x="0" y="0" width="1200" height="630" fill="none" stroke="#5A4633" stroke-width="24"/>
+<rect x="12" y="12" width="1176" height="606" fill="none" stroke="#2F3B2F" stroke-width="2"/>
+<ellipse cx="495" cy="326" rx="151" ry="37" fill="#FFFFFF" fill-opacity="0.038" transform="rotate(-6 495 326)"/>
+<ellipse cx="581" cy="144" rx="126" ry="31" fill="#FFFFFF" fill-opacity="0.039" transform="rotate(-1 581 144)"/>
+<ellipse cx="565" cy="458" rx="151" ry="42" fill="#FFFFFF" fill-opacity="0.037" transform="rotate(4 565 458)"/>
+<ellipse cx="613" cy="325" rx="158" ry="36" fill="#FFFFFF" fill-opacity="0.046" transform="rotate(-12 613 325)"/>
+<ellipse cx="247" cy="222" rx="161" ry="52" fill="#FFFFFF" fill-opacity="0.033" transform="rotate(7 247 222)"/>
+<circle cx="110" cy="369" r="1.1" fill="#F5F5F5" fill-opacity="0.12"/>
+<circle cx="251" cy="29" r="1.3" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="200" cy="575" r="0.8" fill="#F5F5F5" fill-opacity="0.18"/>
+<circle cx="565" cy="482" r="1.2" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="711" cy="186" r="0.8" fill="#F5F5F5" fill-opacity="0.18"/>
+<circle cx="143" cy="293" r="1.7" fill="#F5F5F5" fill-opacity="0.15"/>
+<circle cx="1072" cy="162" r="1.4" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="1090" cy="110" r="1.4" fill="#F5F5F5" fill-opacity="0.20"/>
+<circle cx="1007" cy="542" r="2.0" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="155" cy="366" r="1.9" fill="#F5F5F5" fill-opacity="0.11"/>
+<circle cx="354" cy="500" r="2.1" fill="#F5F5F5" fill-opacity="0.08"/>
+<circle cx="558" cy="256" r="1.9" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="617" cy="219" r="0.8" fill="#F5F5F5" fill-opacity="0.17"/>
+<circle cx="230" cy="247" r="1.3" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="1005" cy="415" r="2.0" fill="#F5F5F5" fill-opacity="0.09"/>
+<circle cx="328" cy="250" r="1.3" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="856" cy="503" r="1.3" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="1112" cy="421" r="1.6" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="813" cy="509" r="0.9" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="870" cy="246" r="1.8" fill="#F5F5F5" fill-opacity="0.15"/>
+<circle cx="85" cy="307" r="1.8" fill="#F5F5F5" fill-opacity="0.11"/>
+<circle cx="853" cy="389" r="0.9" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="342" cy="414" r="1.2" fill="#F5F5F5" fill-opacity="0.14"/>
+<circle cx="824" cy="510" r="1.5" fill="#F5F5F5" fill-opacity="0.12"/>
+<circle cx="532" cy="517" r="1.4" fill="#F5F5F5" fill-opacity="0.18"/>
+<circle cx="171" cy="279" r="1.3" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="397" cy="175" r="1.8" fill="#F5F5F5" fill-opacity="0.17"/>
+<circle cx="336" cy="47" r="1.6" fill="#F5F5F5" fill-opacity="0.20"/>
+<circle cx="34" cy="193" r="2.0" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="1094" cy="536" r="1.2" fill="#F5F5F5" fill-opacity="0.11"/>
+<circle cx="1118" cy="479" r="0.9" fill="#F5F5F5" fill-opacity="0.22"/>
+<circle cx="856" cy="428" r="1.3" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="802" cy="473" r="2.2" fill="#F5F5F5" fill-opacity="0.20"/>
+<circle cx="947" cy="326" r="1.2" fill="#F5F5F5" fill-opacity="0.09"/>
+<circle cx="1125" cy="390" r="1.8" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="276" cy="165" r="2.1" fill="#F5F5F5" fill-opacity="0.21"/>
+<circle cx="664" cy="221" r="1.5" fill="#F5F5F5" fill-opacity="0.12"/>
+<circle cx="170" cy="582" r="2.1" fill="#F5F5F5" fill-opacity="0.08"/>
+<circle cx="1114" cy="274" r="1.8" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="731" cy="61" r="1.0" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="68" cy="31" r="2.2" fill="#F5F5F5" fill-opacity="0.14"/>
+<circle cx="171" cy="115" r="2.0" fill="#F5F5F5" fill-opacity="0.15"/>
+<circle cx="771" cy="419" r="1.5" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="926" cy="300" r="1.3" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="823" cy="306" r="0.9" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="280" cy="256" r="1.8" fill="#F5F5F5" fill-opacity="0.08"/>
+<circle cx="564" cy="176" r="1.4" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="248" cy="70" r="1.2" fill="#F5F5F5" fill-opacity="0.21"/>
+<circle cx="156" cy="364" r="1.0" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="38" cy="409" r="1.5" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="989" cy="216" r="1.5" fill="#F5F5F5" fill-opacity="0.19"/>
+<circle cx="123" cy="130" r="0.9" fill="#F5F5F5" fill-opacity="0.14"/>
+<circle cx="512" cy="157" r="1.7" fill="#F5F5F5" fill-opacity="0.16"/>
+<circle cx="51" cy="286" r="1.0" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="437" cy="479" r="1.0" fill="#F5F5F5" fill-opacity="0.13"/>
+<circle cx="555" cy="468" r="1.2" fill="#F5F5F5" fill-opacity="0.15"/>
+<circle cx="186" cy="417" r="1.9" fill="#F5F5F5" fill-opacity="0.17"/>
+<circle cx="1083" cy="86" r="2.0" fill="#F5F5F5" fill-opacity="0.18"/>
+<circle cx="1148" cy="47" r="1.8" fill="#F5F5F5" fill-opacity="0.12"/>
+<circle cx="1157" cy="338" r="1.8" fill="#F5F5F5" fill-opacity="0.20"/>
+<circle cx="1055" cy="348" r="1.5" fill="#F5F5F5" fill-opacity="0.17"/>
+<circle cx="554" cy="54" r="1.7" fill="#F5F5F5" fill-opacity="0.09"/>
+<circle cx="261" cy="443" r="1.9" fill="#F5F5F5" fill-opacity="0.20"/>
+<circle cx="1067" cy="174" r="1.8" fill="#F5F5F5" fill-opacity="0.18"/>
+<circle cx="1126" cy="415" r="1.6" fill="#F5F5F5" fill-opacity="0.21"/>
+<circle cx="46" cy="207" r="2.1" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="680" cy="73" r="2.1" fill="#F5F5F5" fill-opacity="0.21"/>
+<circle cx="403" cy="488" r="2.2" fill="#F5F5F5" fill-opacity="0.10"/>
+<circle cx="531" cy="255" r="1.7" fill="#F5F5F5" fill-opacity="0.12"/>
+<circle cx="74" cy="368" r="1.7" fill="#F5F5F5" fill-opacity="0.09"/>
+<path d="M1108 104 L1110 109 L1115 111 L1110 113 L1108 118 L1106 113 L1101 111 L1106 109 Z" fill="#FFE566" fill-opacity="0.45"/>
+<path d="M58 493 L60 498 L65 500 L60 502 L58 507 L56 502 L51 500 L56 498 Z" fill="#FFE566" fill-opacity="0.45"/>
+<path d="M65 498 L67 503 L72 505 L67 507 L65 512 L63 507 L58 505 L63 503 Z" fill="#FFE566" fill-opacity="0.45"/>
+<text x="68" y="72" fill="#FFE566" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="600" letter-spacing="1.6">CASE STUDY 02 • THỜI TRANG &amp; BÁN LẺ</text>
+<text x="1132" y="72" text-anchor="end" fill="#C7CCC7" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="13">phongpham-marketing.online</text>
+<text x="68" y="116" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">Từ chi phí 32% doanh thu đến ROAS 3.5x nhờ</text>
+<text x="68" y="156" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="31" font-weight="700">tối ưu 4C</text>
+<path d="M 68.0 172.2 Q 97.5 173.3 126.4 174.1 Q 155.3 173.2 184.8 171.3 Q 213.7 172.0 243.2 173.0 Q 272.4 171.6 301.6 171.8 Q 331.0 172.2 360.0 172.0" stroke="#FFE566" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85"/>
+<path d="M 68.0 564.1 Q 134.2 563.2 201.0 563.0 Q 267.2 563.6 334.0 564.1 Q 400.2 564.3 467.0 565.0 Q 533.5 563.9 600.0 563.1 Q 666.6 563.6 733.0 563.5 Q 799.3 563.7 866.0 563.5 Q 932.5 564.2 999.0 564.5 Q 1065.2 564.0 1132.0 563.9" stroke="#4B5E4B" stroke-width="1.3" fill="none"/>
+<text x="68" y="588" fill="#C7CCC7" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="15">Ngân sách trên 100 triệu/tháng — chỉ giữ lại nhóm nội dung và kênh tạo doanh thu thật.</text>
+<path d="M 90.5 210.9 Q 311.0 209.1 532.8 210.1 Q 549.0 210.2 550.9 228.6 Q 551.6 360.0 550.8 492.7 Q 551.0 510.9 531.7 510.8 Q 311.0 510.3 89.7 510.7 Q 71.4 510.3 71.8 492.3 Q 73.0 360.0 72.0 228.3 Q 71.7 209.8 90.7 209.5 Z" fill="#233323" stroke="#66B3FF" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="102" y="254" fill="#66B3FF" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1">TRƯỚC TỐI ƯU</text>
+<g transform="translate(484.0,274.0)" fill="none" stroke="#66B3FF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -22.7 L24.2 19.7 H-24.2 Z" fill="none"/><line x1="0" y1="-6.0" x2="0" y2="6.0"/><circle cx="0" cy="12.7" r="1.8" fill="#66B3FF"/></g>
+<text x="102" y="306" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Chi phí / doanh thu</text>
+<text x="102" y="336" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">32%</text>
+<path d="M 102.0 356.0 Q 137.1 356.5 171.7 356.6 Q 206.1 356.7 241.3 356.3 Q 275.8 356.1 311.0 355.9 Q 345.7 356.2 380.7 356.2 Q 415.7 356.2 450.3 356.6 Q 485.2 356.3 520.0 356.2" stroke="#4B5E4B" stroke-width="1.3" fill="none"/>
+<circle cx="110" cy="387" r="5" fill="#66B3FF"/>
+<text x="128" y="392" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Thông điệp bán hàng dàn trải</text>
+<circle cx="110" cy="425" r="5" fill="#66B3FF"/>
+<text x="128" y="430" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Số trên trình quản lý lệch kho</text>
+<circle cx="110" cy="463" r="5" fill="#66B3FF"/>
+<text x="128" y="468" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Khó biết mẫu nào đang lãi thật</text>
+<path d="M 667.8 209.2 Q 889.0 210.7 1109.3 210.1 Q 1127.9 210.3 1128.6 228.4 Q 1128.2 360.0 1127.5 492.7 Q 1127.5 509.0 1110.5 509.7 Q 889.0 511.3 668.3 509.3 Q 649.1 510.1 650.5 491.3 Q 650.5 360.0 649.3 227.8 Q 650.6 209.7 668.3 210.8 Z" fill="#233323" stroke="#90EE90" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="680" y="254" fill="#90EE90" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1">SAU TỐI ƯU 4C</text>
+<g transform="translate(1062.0,274.0)" fill="none" stroke="#90EE90" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="23.0" fill="none"/><path d="M-10.6 0.6 L-2.4 9.1 L12.1 -7.6"/></g>
+<text x="680" y="306" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="24" font-weight="700">Đạt ROAS 3.5x</text>
+<path d="M 680.0 356.2 Q 715.2 356.9 749.7 356.9 Q 784.9 356.3 819.3 355.3 Q 854.2 355.2 889.0 355.1 Q 923.6 355.6 958.7 356.2 Q 993.4 355.9 1028.3 355.3 Q 1062.8 356.1 1098.0 356.3" stroke="#4B5E4B" stroke-width="1.3" fill="none"/>
+<circle cx="688" cy="387" r="5" fill="#90EE90"/>
+<text x="706" y="392" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Tập trung phối đồ theo vóc dáng</text>
+<circle cx="688" cy="425" r="5" fill="#90EE90"/>
+<text x="706" y="430" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Thiết kế gói combo tăng giá đơn</text>
+<circle cx="688" cy="463" r="5" fill="#90EE90"/>
+<text x="706" y="468" fill="#F5F5F5" font-family="'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif" font-size="16">Chuẩn hóa UTM &amp; bảng đối soát</text>
+<circle cx="600" cy="360" r="34" fill="#FFE566" stroke="#1C2B1C" stroke-width="6"/>
+<text x="600" y="367" text-anchor="middle" fill="#1A1A1A" font-family="'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace" font-size="18" font-weight="700">VS</text>
 </svg>
